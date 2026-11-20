@@ -1,16 +1,16 @@
 {
   "game": "DQM4",
   "status": "公開一覧の全モンスター・未公開項目は確認待ち",
-  "checkedAt": "2026-11-03",
+  "checkedAt": "2026-11-20",
   "sourceUrl": "https://gamewith.jp/monsters4/563338",
-  "listedCount": 379,
+  "listedCount": 388,
   "detailCount": 161,
   "monsters": [
     {
       "id": "listed-1",
       "name": "おにぎりスライム",
       "no": null,
-      "rank": "",
+      "rank": "E",
       "family": "スライム系",
       "recipes": [],
       "locations": [],
@@ -21,7 +21,7 @@
       },
       "eggs": [],
       "sourceUrl": "https://gamewith.jp/monsters4/563338",
-      "dataStatus": "announced",
+      "dataStatus": "basic",
       "nameStatus": "",
       "uses": []
     },
@@ -349,7 +349,7 @@
       "id": "listed-6",
       "name": "はぐれメタル",
       "no": null,
-      "rank": "",
+      "rank": "C",
       "family": "スライム系",
       "recipes": [],
       "locations": [],
@@ -360,7 +360,7 @@
       },
       "eggs": [],
       "sourceUrl": "https://gamewith.jp/monsters4/563338",
-      "dataStatus": "announced",
+      "dataStatus": "basic",
       "nameStatus": "",
       "uses": []
     },
@@ -553,7 +553,7 @@
       "id": "listed-10",
       "name": "ゴールデンスライム",
       "no": null,
-      "rank": "",
+      "rank": "A",
       "family": "スライム系",
       "recipes": [],
       "locations": [],
@@ -564,7 +564,7 @@
       },
       "eggs": [],
       "sourceUrl": "https://gamewith.jp/monsters4/563338",
-      "dataStatus": "announced",
+      "dataStatus": "basic",
       "nameStatus": "",
       "uses": []
     },
@@ -2220,7 +2220,7 @@
       "id": "listed-45",
       "name": "コスモキャンディ",
       "no": null,
-      "rank": "",
+      "rank": "B",
       "family": "スライム系",
       "recipes": [],
       "locations": [],
@@ -2231,7 +2231,7 @@
       },
       "eggs": [],
       "sourceUrl": "https://gamewith.jp/monsters4/563338",
-      "dataStatus": "announced",
+      "dataStatus": "basic",
       "nameStatus": "",
       "uses": []
     },
@@ -2312,8 +2312,8 @@
       "uses": []
     },
     {
-      "id": "listed-50",
-      "name": "スライムナイト亜種",
+      "id": "listed-4b039a757cbb",
+      "name": "ファミリナイト",
       "no": null,
       "rank": "",
       "family": "スライム系",
@@ -2325,9 +2325,9 @@
         "L": []
       },
       "eggs": [],
-      "sourceUrl": "https://gamewith.jp/monsters4/563338",
+      "sourceUrl": "https://gamewith.jp/monsters4/588255",
       "dataStatus": "announced",
-      "nameStatus": "仮称・正式名称未確認",
+      "nameStatus": "",
       "uses": []
     },
     {
@@ -2409,6 +2409,25 @@
     {
       "id": "listed-56297d42309f",
       "name": "ダークスライム",
+      "no": null,
+      "rank": "",
+      "family": "スライム系",
+      "recipes": [],
+      "locations": [],
+      "talents": [],
+      "traits": {
+        "S": [],
+        "L": []
+      },
+      "eggs": [],
+      "sourceUrl": "https://gamewith.jp/monsters4/563338",
+      "dataStatus": "announced",
+      "nameStatus": "",
+      "uses": []
+    },
+    {
+      "id": "listed-a84f66880fa9",
+      "name": "ギルティバブル",
       "no": null,
       "rank": "",
       "family": "スライム系",
@@ -2665,7 +2684,7 @@
       "id": "listed-56",
       "name": "じげんりゅう",
       "no": null,
-      "rank": "",
+      "rank": "S",
       "family": "ドラゴン系",
       "recipes": [],
       "locations": [],
@@ -2676,7 +2695,7 @@
       },
       "eggs": [],
       "sourceUrl": "https://gamewith.jp/monsters4/563338",
-      "dataStatus": "announced",
+      "dataStatus": "basic",
       "nameStatus": "",
       "uses": []
     },
@@ -3305,49 +3324,10 @@
           "sourceUrl": "https://gamewith.jp/monsters4/576115"
         }
       ],
-      "talents": [
-        {
-          "name": "巨体",
-          "primary": true
-        },
-        {
-          "name": "守備力アップ1",
-          "primary": false
-        },
-        {
-          "name": "電撃ガード",
-          "primary": false
-        }
-      ],
+      "talents": [],
       "traits": {
-        "S": [
-          {
-            "name": "火のコツ",
-            "level": null
-          },
-          {
-            "name": "ねがえり",
-            "level": null
-          },
-          {
-            "name": "スモールキラー",
-            "level": null
-          }
-        ],
-        "L": [
-          {
-            "name": "1〜3回行動",
-            "level": null
-          },
-          {
-            "name": "地ブレイク大",
-            "level": null
-          },
-          {
-            "name": "プレッシャー",
-            "level": null
-          }
-        ]
+        "S": [],
+        "L": []
       },
       "eggs": [],
       "sourceUrl": "https://gamewith.jp/monsters4/576115",
@@ -4554,6 +4534,25 @@
       "uses": []
     },
     {
+      "id": "listed-320047c9e7a7",
+      "name": "コロコロゴン",
+      "no": null,
+      "rank": "",
+      "family": "ドラゴン系",
+      "recipes": [],
+      "locations": [],
+      "talents": [],
+      "traits": {
+        "S": [],
+        "L": []
+      },
+      "eggs": [],
+      "sourceUrl": "https://gamewith.jp/monsters4/563338",
+      "dataStatus": "announced",
+      "nameStatus": "",
+      "uses": []
+    },
+    {
       "id": "m6",
       "name": "ナスビナーラ",
       "no": null,
@@ -4734,7 +4733,7 @@
       "id": "listed-95",
       "name": "キメラ",
       "no": null,
-      "rank": "",
+      "rank": "E",
       "family": "自然系",
       "recipes": [],
       "locations": [],
@@ -4745,7 +4744,7 @@
       },
       "eggs": [],
       "sourceUrl": "https://gamewith.jp/monsters4/563338",
-      "dataStatus": "announced",
+      "dataStatus": "basic",
       "nameStatus": "",
       "uses": []
     },
@@ -5385,7 +5384,7 @@
       "id": "listed-108",
       "name": "たけのここぞう",
       "no": null,
-      "rank": "",
+      "rank": "E",
       "family": "自然系",
       "recipes": [],
       "locations": [],
@@ -5396,7 +5395,7 @@
       },
       "eggs": [],
       "sourceUrl": "https://gamewith.jp/monsters4/563338",
-      "dataStatus": "announced",
+      "dataStatus": "basic",
       "nameStatus": "",
       "uses": []
     },
@@ -5404,7 +5403,7 @@
       "id": "listed-109",
       "name": "エンバービート",
       "no": null,
-      "rank": "",
+      "rank": "B",
       "family": "自然系",
       "recipes": [],
       "locations": [],
@@ -5415,7 +5414,7 @@
       },
       "eggs": [],
       "sourceUrl": "https://gamewith.jp/monsters4/563338",
-      "dataStatus": "announced",
+      "dataStatus": "basic",
       "nameStatus": "",
       "uses": []
     },
@@ -7102,7 +7101,7 @@
       "id": "listed-146",
       "name": "クリオドラゴ",
       "no": null,
-      "rank": "",
+      "rank": "C",
       "family": "自然系",
       "recipes": [],
       "locations": [],
@@ -7113,7 +7112,7 @@
       },
       "eggs": [],
       "sourceUrl": "https://gamewith.jp/monsters4/563338",
-      "dataStatus": "announced",
+      "dataStatus": "basic",
       "nameStatus": "",
       "uses": []
     },
@@ -7139,6 +7138,44 @@
     {
       "id": "announced-363",
       "name": "むつでエビ",
+      "no": null,
+      "rank": "",
+      "family": "自然系",
+      "recipes": [],
+      "locations": [],
+      "talents": [],
+      "traits": {
+        "S": [],
+        "L": []
+      },
+      "eggs": [],
+      "sourceUrl": "https://gamewith.jp/monsters4/563338",
+      "dataStatus": "announced",
+      "nameStatus": "",
+      "uses": []
+    },
+    {
+      "id": "listed-3a882f167367",
+      "name": "ウパソルジャー",
+      "no": null,
+      "rank": "",
+      "family": "自然系",
+      "recipes": [],
+      "locations": [],
+      "talents": [],
+      "traits": {
+        "S": [],
+        "L": []
+      },
+      "eggs": [],
+      "sourceUrl": "https://gamewith.jp/monsters4/563338",
+      "dataStatus": "announced",
+      "nameStatus": "",
+      "uses": []
+    },
+    {
+      "id": "listed-3ddd21f2a715",
+      "name": "イルカちょうちん",
       "no": null,
       "rank": "",
       "family": "自然系",
@@ -8107,49 +8144,10 @@
           "sourceUrl": "https://gamewith.jp/monsters4/576882"
         }
       ],
-      "talents": [
-        {
-          "name": "あばれんぼう",
-          "primary": true
-        },
-        {
-          "name": "攻撃力アップ1",
-          "primary": false
-        },
-        {
-          "name": "氷結ガード",
-          "primary": false
-        }
-      ],
+      "talents": [],
       "traits": {
-        "S": [
-          {
-            "name": "きょうせんし",
-            "level": null
-          },
-          {
-            "name": "とうそうほんのう",
-            "level": null
-          },
-          {
-            "name": "ピンチで会心",
-            "level": null
-          }
-        ],
-        "L": [
-          {
-            "name": "1〜3回行動",
-            "level": null
-          },
-          {
-            "name": "スモールキラー",
-            "level": null
-          },
-          {
-            "name": "プレッシャー",
-            "level": null
-          }
-        ]
+        "S": [],
+        "L": []
       },
       "eggs": [],
       "sourceUrl": "https://gamewith.jp/monsters4/576882",
@@ -9288,7 +9286,7 @@
       "locations": [],
       "talents": [
         {
-          "name": "しんそく",
+          "name": "神速",
           "primary": true
         }
       ],
@@ -9724,7 +9722,7 @@
       "id": "listed-199",
       "name": "オヤカタきづち",
       "no": null,
-      "rank": "",
+      "rank": "C",
       "family": "魔獣系",
       "recipes": [],
       "locations": [],
@@ -9735,7 +9733,7 @@
       },
       "eggs": [],
       "sourceUrl": "https://gamewith.jp/monsters4/563338",
-      "dataStatus": "announced",
+      "dataStatus": "basic",
       "nameStatus": "",
       "uses": []
     },
@@ -9762,7 +9760,7 @@
       "id": "listed-201",
       "name": "放浪パンダ",
       "no": null,
-      "rank": "",
+      "rank": "D",
       "family": "魔獣系",
       "recipes": [],
       "locations": [],
@@ -9773,7 +9771,7 @@
       },
       "eggs": [],
       "sourceUrl": "https://gamewith.jp/monsters4/563338",
-      "dataStatus": "announced",
+      "dataStatus": "basic",
       "nameStatus": "",
       "uses": []
     },
@@ -9875,6 +9873,44 @@
     {
       "id": "announced-365",
       "name": "ねこまどう",
+      "no": null,
+      "rank": "",
+      "family": "魔獣系",
+      "recipes": [],
+      "locations": [],
+      "talents": [],
+      "traits": {
+        "S": [],
+        "L": []
+      },
+      "eggs": [],
+      "sourceUrl": "https://gamewith.jp/monsters4/563338",
+      "dataStatus": "announced",
+      "nameStatus": "",
+      "uses": []
+    },
+    {
+      "id": "listed-b49998cd2101",
+      "name": "キラーピッケル",
+      "no": null,
+      "rank": "",
+      "family": "魔獣系",
+      "recipes": [],
+      "locations": [],
+      "talents": [],
+      "traits": {
+        "S": [],
+        "L": []
+      },
+      "eggs": [],
+      "sourceUrl": "https://gamewith.jp/monsters4/563338",
+      "dataStatus": "announced",
+      "nameStatus": "",
+      "uses": []
+    },
+    {
+      "id": "listed-b9af6ed30dab",
+      "name": "よくぼうキャット",
       "no": null,
       "rank": "",
       "family": "魔獣系",
@@ -12146,6 +12182,25 @@
       "uses": []
     },
     {
+      "id": "listed-44ae5faceb4c",
+      "name": "やみつきサタン",
+      "no": null,
+      "rank": "",
+      "family": "悪魔系",
+      "recipes": [],
+      "locations": [],
+      "talents": [],
+      "traits": {
+        "S": [],
+        "L": []
+      },
+      "eggs": [],
+      "sourceUrl": "https://gamewith.jp/monsters4/563338",
+      "dataStatus": "announced",
+      "nameStatus": "",
+      "uses": []
+    },
+    {
       "id": "listed-254",
       "name": "ゴースト",
       "no": 464,
@@ -12369,45 +12424,10 @@
           "sourceUrl": "https://gamewith.jp/monsters4/576885"
         }
       ],
-      "talents": [
-        {
-          "name": "カース",
-          "primary": true
-        },
-        {
-          "name": "MPアップ1",
-          "primary": false
-        },
-        {
-          "name": "休みガード",
-          "primary": false
-        }
-      ],
+      "talents": [],
       "traits": {
-        "S": [
-          {
-            "name": "マホトラ攻撃",
-            "level": null
-          },
-          {
-            "name": "魔力暴走率アップ大",
-            "level": null
-          },
-          {
-            "name": "MP吸収ブレイク大",
-            "level": null
-          }
-        ],
-        "L": [
-          {
-            "name": "1〜3回行動",
-            "level": null
-          },
-          {
-            "name": "全体攻撃",
-            "level": null
-          }
-        ]
+        "S": [],
+        "L": []
       },
       "eggs": [],
       "sourceUrl": "https://gamewith.jp/monsters4/576885",
@@ -14660,7 +14680,7 @@
       "id": "listed-302",
       "name": "ゴーレム",
       "no": null,
-      "rank": "",
+      "rank": "B",
       "family": "物質系",
       "recipes": [],
       "locations": [],
@@ -14671,7 +14691,7 @@
       },
       "eggs": [],
       "sourceUrl": "https://gamewith.jp/monsters4/563338",
-      "dataStatus": "announced",
+      "dataStatus": "basic",
       "nameStatus": "",
       "uses": []
     },
@@ -14698,7 +14718,7 @@
       "id": "listed-304",
       "name": "キラーマシン",
       "no": null,
-      "rank": "",
+      "rank": "B",
       "family": "物質系",
       "recipes": [],
       "locations": [],
@@ -14709,7 +14729,7 @@
       },
       "eggs": [],
       "sourceUrl": "https://gamewith.jp/monsters4/563338",
-      "dataStatus": "announced",
+      "dataStatus": "basic",
       "nameStatus": "",
       "uses": []
     },
@@ -15900,7 +15920,7 @@
       "id": "listed-330",
       "name": "サージタウス",
       "no": null,
-      "rank": "",
+      "rank": "A",
       "family": "物質系",
       "recipes": [],
       "locations": [],
@@ -15911,7 +15931,7 @@
       },
       "eggs": [],
       "sourceUrl": "https://gamewith.jp/monsters4/563338",
-      "dataStatus": "announced",
+      "dataStatus": "basic",
       "nameStatus": "",
       "uses": []
     },
@@ -17043,7 +17063,7 @@
       "name": "わたぼう",
       "no": null,
       "rank": "",
-      "family": "？？？系",
+      "family": "???系",
       "recipes": [],
       "locations": [],
       "talents": [],
@@ -17062,7 +17082,7 @@
       "name": "ワルぼう",
       "no": null,
       "rank": "",
-      "family": "？？？系",
+      "family": "???系",
       "recipes": [],
       "locations": [],
       "talents": [],
@@ -17081,7 +17101,7 @@
       "name": "ぴぴぼう",
       "no": null,
       "rank": "",
-      "family": "？？？系",
+      "family": "???系",
       "recipes": [],
       "locations": [],
       "talents": [],
@@ -17100,7 +17120,45 @@
       "name": "カンダタ",
       "no": null,
       "rank": "",
-      "family": "？？？系",
+      "family": "???系",
+      "recipes": [],
+      "locations": [],
+      "talents": [],
+      "traits": {
+        "S": [],
+        "L": []
+      },
+      "eggs": [],
+      "sourceUrl": "https://gamewith.jp/monsters4/563338",
+      "dataStatus": "announced",
+      "nameStatus": "",
+      "uses": []
+    },
+    {
+      "id": "listed-e252a5d1f6d1",
+      "name": "ダークドレアム",
+      "no": null,
+      "rank": "",
+      "family": "???系",
+      "recipes": [],
+      "locations": [],
+      "talents": [],
+      "traits": {
+        "S": [],
+        "L": []
+      },
+      "eggs": [],
+      "sourceUrl": "https://gamewith.jp/monsters4/563338",
+      "dataStatus": "announced",
+      "nameStatus": "",
+      "uses": []
+    },
+    {
+      "id": "listed-93e3591737d2",
+      "name": "ゾーマ",
+      "no": null,
+      "rank": "",
+      "family": "???系",
       "recipes": [],
       "locations": [],
       "talents": [],

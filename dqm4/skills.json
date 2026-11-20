@@ -1,6 +1,6 @@
 {
   "game": "DQM4",
-  "checkedAt": "2026-11-03",
+  "checkedAt": "2026-11-20",
   "sourceUrl": "https://gamewith.jp/monsters4/563338",
   "skills": [
     {
@@ -257,7 +257,7 @@
           "points": 3
         },
         {
-          "name": "マヒャド斬り",
+          "name": "ひょうけつ斬り",
           "points": 10
         },
         {
@@ -552,7 +552,7 @@
       "name": "ブルーソード",
       "abilities": [
         {
-          "name": "マヒャド斬り",
+          "name": "ひょうけつ斬り",
           "points": 3
         },
         {
@@ -1338,7 +1338,7 @@
           "points": 70
         },
         {
-          "name": "セイハーバ",
+          "name": "ミラクルバリア",
           "points": 85
         },
         {
@@ -1994,7 +1994,7 @@
           "points": 20
         },
         {
-          "name": "マヒャド斬り",
+          "name": "ひょうけつ斬り",
           "points": 30
         },
         {
@@ -2225,7 +2225,7 @@
       "sourceUrl": "https://gamewith.jp/monsters4/576350"
     },
     {
-      "name": "しんそく",
+      "name": "神速",
       "abilities": [
         {
           "name": "ピオラ",
@@ -3371,7 +3371,7 @@
           "points": 100
         },
         {
-          "name": "セイハーバ",
+          "name": "ミラクルバリア",
           "points": 120
         }
       ],

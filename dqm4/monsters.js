@@ -371,7 +371,7 @@ function monsterCard(m){
         hidden
       >
         <div class="meta">
-          <span class="badge">${m.dataStatus==='announced'?'登場確認・詳細待ち':'詳細データあり'}</span>
+          <span class="badge">${m.dataStatus==='details'?'詳細データあり':m.dataStatus==='basic'?'基本情報公開・詳細待ち':'登場確認・詳細待ち'}</span>
           ${
             m.no
               ? `<span class="badge">No.${esc(m.no)}</span>`
@@ -390,6 +390,9 @@ function monsterCard(m){
               : ''
           }
         </div>
+
+        ${m.nameStatus?`<div class="small">${esc(m.nameStatus)}</div>`:''}
+        ${sourceLink(m.sourceUrl)}
 
         <h2>\ud83d\udcca \u6700\u5927\u30b9\u30c6\u30fc\u30bf\u30b9</h2>
         ${monsterStatsHtml(m)}

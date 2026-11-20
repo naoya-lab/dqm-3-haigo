@@ -48,7 +48,7 @@ def collect(page):
                    'dataStatus': 'details' if raw else 'announced',
                    'nameStatus': '仮称・正式名称未確認' if '亜種' in name or name == 'コガラッサ' else ''}
         if raw:
-            monster['sourceUrl'] = 'https://gamewith.jp/monsters4/' + raw['aid']
+            monster['sourceUrl'] = 'https://gamewith.jp/monsters4/' + raw['aid'] if raw.get('aid') else URL
             monster['no'] = int(raw['no']) if str(raw.get('no', '')).isdigit() else None
             monster['rank'] = raw.get('r', '')
             monster['family'] = raw['fm'] + '系'
@@ -68,6 +68,7 @@ def collect(page):
                             raise ValueError(f'Unsupported recipe for {name}: {plain}')
                         monster['recipes'].append({'type': '特殊配合' if block['l'] == '特殊' else '通常配合',
                                                    'parents': parents, 'note': plain, 'sourceUrl': monster['sourceUrl']})
+        monster['dataStatus'] = 'details' if (monster['recipes'] or monster['locations'] or monster['talents'] or monster['traits']['S'] or monster['traits']['L']) else 'basic' if monster['rank'] else 'announced'
         monsters.append(monster)
     known = {m['name'] for m in monsters}
     for m in monsters:
@@ -86,7 +87,7 @@ def collect(page):
                               'recipes': [], 'evolvesTo': [], 'sourceUrl': 'https://gamewith.jp/monsters4/' + raw['aid']})
     stamp = datetime.now(ZoneInfo("Asia/Tokyo")).date().isoformat()
     return ({'game': 'DQM4', 'status': '公開一覧の全モンスター・未公開項目は確認待ち', 'checkedAt': stamp,
-             'sourceUrl': URL, 'listedCount': len(monsters), 'detailCount': len(details), 'monsters': monsters},
+             'sourceUrl': URL, 'listedCount': len(monsters), 'detailCount': sum(m['dataStatus'] == 'details' for m in monsters), 'monsters': monsters},
             {'game': 'DQM4', 'checkedAt': stamp, 'sourceUrl': URL, 'skills': skill_entries})
 
 def main():
