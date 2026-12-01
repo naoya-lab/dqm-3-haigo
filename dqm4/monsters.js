@@ -393,6 +393,7 @@ function monsterCard(m){
 
         ${m.nameStatus?`<div class="small">${esc(m.nameStatus)}</div>`:''}
         ${sourceLink(m.sourceUrl)}
+        ${m.verificationStatus?`<div class="small">${esc(m.verificationStatus)}（${esc(m.lastVerifiedAt||'')}確認）</div>`:''}
 
         <h2>\ud83d\udcca \u6700\u5927\u30b9\u30c6\u30fc\u30bf\u30b9</h2>
         ${monsterStatsHtml(m)}
@@ -408,6 +409,7 @@ function monsterCard(m){
 
         <h2>\ud83c\udf0d \u751f\u606f\u5730</h2>
         ${locationsHtml(m)}
+        ${(m.acquisitionNotes||[]).length?`<h2>その他の入手方法・配合条件</h2><div class="small">${m.acquisitionNotes.map(esc).join('<br>')}</div>`:''}
 
         <h2>\ud83e\udd5a \u5375\u304b\u3089\u306e\u5165\u624b</h2>
         ${eggsHtml(m)}

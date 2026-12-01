@@ -22,7 +22,7 @@ def build():
             recipe['result'] = m['name']
             for i, parent in enumerate(parents):
                 if parent not in by_name:
-                    assert parent.endswith('系'), f'Unknown parent: {parent}'
+                    assert parent.endswith('系') or parent in recipe.get('unresolvedParents', []), f'Unknown parent: {parent}'
                     continue
                 by_name[parent]['uses'].append({
                     'type': recipe.get('type', '配合'), 'source': parent,

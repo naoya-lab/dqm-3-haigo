@@ -1,5 +1,5 @@
-const CACHE='dqm4-v7';
-const CORE=['./','./index.html','./style.css?v=7','./common.js?v=7','./monsters.js?v=7','./skills.js?v=7','./recommend.js?v=7','./storage.js?v=7','./plan.js?v=7','./app.js?v=7','./data.json?v=7','./skills.json?v=7','./recommendations.json?v=7','./manifest.webmanifest','./icon-192.png','./icon-512.png'];
+const CACHE='dqm4-v8';
+const CORE=['./','./index.html','./style.css?v=8','./common.js?v=8','./monsters.js?v=8','./skills.js?v=8','./recommend.js?v=8','./storage.js?v=8','./plan.js?v=8','./app.js?v=8','./data.json?v=8','./skills.json?v=8','./recommendations.json?v=8','./manifest.webmanifest','./icon-192.png','./icon-512.png'];
 self.addEventListener('install',event=>{
   event.waitUntil(caches.open(CACHE).then(cache=>cache.addAll(CORE)).then(()=>self.skipWaiting()));
 });
