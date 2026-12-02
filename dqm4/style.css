@@ -1751,3 +1751,5 @@ footer{
 .habitat-area-name{font-weight:700}.habitat-area-marker{font-size:.85em}.habitat-selected h3{font-size:1rem;margin-top:18px}.habitat-selected p{overflow-wrap:anywhere}
 .habitat-source{display:inline-block;margin:6px 8px 6px 0;min-height:32px;color:#075782;text-decoration:underline}
 .habitat-residents{display:grid;gap:8px}.habitat-resident{display:flex;flex-wrap:wrap;gap:6px;align-items:center;padding:8px;border-bottom:1px solid #c9dae2;overflow-wrap:anywhere}.habitat-resident>span{font-size:.85rem}.habitat-resident.is-target{background:#fff3cb;border-radius:8px}.habitat-map button:focus-visible,.habitat-map select:focus-visible,.habitat-viewport:focus-visible{outline:3px solid #176d9d;outline-offset:2px}
+
+.habitat-time-buttons{display:flex;gap:4px;flex-wrap:wrap}.habitat-time-button[aria-pressed="true"]{background:#176d9d;color:#fff;border:2px solid #105378;font-weight:700}.habitat-time-button[aria-pressed="false"]{background:#fff;color:#244251;border:1px solid #7798ad}

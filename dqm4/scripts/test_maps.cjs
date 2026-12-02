@@ -32,6 +32,18 @@ let rendered=0;const canvas={style:{}};const panel={dataset:{},querySelector:()=
 for(let i=0;i<10;i++)context.window.zoomHabitat(button,1);assert.equal(canvas.style.width,'200%');
 for(let i=0;i<10;i++)context.window.zoomHabitat(button,-1);assert.equal(canvas.style.width,'100%');
 context.window.zoomHabitat(button,1);context.window.zoomHabitat(button,0);assert.equal(canvas.style.width,'100%');
-assert(fs.readFileSync(path.join(root,'sw.js'),'utf8').includes("'./maps.js?v=10'"));
-assert(fs.readFileSync(path.join(root,'index.html'),'utf8').indexOf('maps.js?v=10')<fs.readFileSync(path.join(root,'index.html'),'utf8').indexOf('monsters.js?v=10'));
+assert(fs.readFileSync(path.join(root,'sw.js'),'utf8').includes("'./maps.js?v=11'"));
+assert(fs.readFileSync(path.join(root,'index.html'),'utf8').indexOf('maps.js?v=11')<fs.readFileSync(path.join(root,'index.html'),'utf8').indexOf('monsters.js?v=11'));
 console.log('PASS area parsing, condition preservation, day/night residents, unknown map links, escaping, zoom bounds, script order and offline manifest');
+
+assert(!display.includes('<select'));
+assert(display.includes('class="habitat-time-button" data-time="all" aria-pressed="true"'));
+assert(night.includes('class="habitat-time-button" data-time="night" aria-pressed="true"'));
+let focusCount=0;
+const timeButtons=['all','day','night'].map(time=>({dataset:{time},focus:()=>focusCount++}));
+const filterPanel={dataset:{monsterId:'missing'},querySelectorAll:()=>timeButtons};
+const nightButton={dataset:{time:'night'},closest:()=>filterPanel};
+context.window.filterHabitatTime(nightButton);
+assert.equal(filterPanel.dataset.time,'night');assert.equal(focusCount,1);
+context.window.filterHabitatTime(nightButton);assert.equal(focusCount,1);
+console.log('PASS time buttons replace native picker, preserve selection and skip redundant changes');

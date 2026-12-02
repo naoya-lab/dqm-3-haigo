@@ -223,7 +223,7 @@ function habitatMapContent(monster,selectedKey,time='all'){
   const conditions=places.filter(p=>habitatKey(p)===key).map(p=>[p.condition||'時間帯未確認',p.note].filter(Boolean).join(' / '));
   return `<p class="habitat-focus">探しているモンスター：<strong>${esc(monster.name)}</strong></p>
     <p class="small">エリア単位の簡略図です。並び順は地形・方角・道順を表しません。📍は生息エリアの印で、正確な出現地点は未確認です。</p>
-    <div class="habitat-toolbar"><label>時間帯 <select class="habitat-time" onchange="filterHabitatTime(this)"><option value="all" ${time==='all'?'selected':''}>すべて</option><option value="day" ${time==='day'?'selected':''}>昼</option><option value="night" ${time==='night'?'selected':''}>夜</option></select></label>
+    <div class="habitat-toolbar"><div class="habitat-time-buttons" role="group" aria-label="時間帯">${[['all','すべて'],['day','昼'],['night','夜']].map(([value,label])=>`<button type="button" class="habitat-time-button" data-time="${value}" aria-pressed="${time===value}" onclick="filterHabitatTime(this)">${label}</button>`).join('')}</div>
       <div><button type="button" onclick="zoomHabitat(this,-1)" aria-label="生息エリア図を縮小">−</button><button type="button" onclick="zoomHabitat(this,0)">等倍</button><button type="button" onclick="zoomHabitat(this,1)" aria-label="生息エリア図を拡大">＋</button></div>
     </div>
     <div class="habitat-viewport" tabindex="0" role="region" aria-label="${esc(monster.name)}の生息エリア図。拡大後は横にスクロールできます"><div class="habitat-canvas">${sections}</div></div>
@@ -246,7 +246,15 @@ window.chooseHabitat=function(button){
   const panel=button.closest('.habitat-map');panel.dataset.selectedKey=button.dataset.key;renderHabitatPanel(panel);
   [...panel.querySelectorAll('.habitat-area')].find(b=>b.dataset.key===panel.dataset.selectedKey)?.focus({preventScroll:true});
 };
-window.filterHabitatTime=function(select){const panel=select.closest('.habitat-map');panel.dataset.time=select.value;renderHabitatPanel(panel);panel.querySelector('.habitat-time')?.focus({preventScroll:true});};
+window.filterHabitatTime=function(button){
+  const panel=button.closest('.habitat-map');
+  const time=button.dataset.time;
+  if(!['all','day','night'].includes(time)||panel.dataset.time===time)return;
+  panel.dataset.time=time;
+  renderHabitatPanel(panel);
+  // Restore keyboard focus to a plain button; do not reopen a native picker.
+  [...panel.querySelectorAll('.habitat-time-button')].find(item=>item.dataset.time===time)?.focus({preventScroll:true});
+};
 window.zoomHabitat=function(button,direction){
   const panel=button.closest('.habitat-map');const zoom=direction===0?1:Math.max(1,Math.min(2,Number(panel.dataset.zoom||1)+direction*.25));
   panel.dataset.zoom=String(zoom);panel.querySelector('.habitat-canvas').style.width=(zoom*100)+'%';
