@@ -109,10 +109,10 @@ function traitRows(traits){
         </div>
 
         ${
-          trait.description
+          (traitDetail(trait.name)?.description||trait.description)
             ? `
               <div class="trait-description">
-                ${esc(trait.description)}
+                ${esc(traitDetail(trait.name)?.description||trait.description)}
               </div>
             `
             : ''

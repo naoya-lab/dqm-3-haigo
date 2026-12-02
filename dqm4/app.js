@@ -381,13 +381,22 @@ loadAcquiredMonsters();
 loadPlanPanelState();
 loadRecommendPanelState();
 
-Promise.all(['data.json','skills.json','recommendations.json'].map(async file=>{
-  const response=await fetch('./'+file+'?v=8',{cache:'no-store'});
+Promise.all(['data.json','skills.json','recommendations.json','details.json'].map(async file=>{
+  const response=await fetch('./'+file+'?v=9',{cache:'no-store'});
   if(!response.ok)throw new Error(file);
   return response.json();
-})).then(([monsterData,skillData,recommendationData])=>{
+})).then(([monsterData,skillData,recommendationData,detailData])=>{
   if(monsterData.game!=='DQM4'||!Array.isArray(monsterData.monsters)||!Array.isArray(skillData.skills)||!Array.isArray(recommendationData.teams))throw new Error('Invalid DQM4 database');
   DB=monsterData;SKILL_DB=skillData;RECOMMEND_DB=recommendationData;
+  if(detailData.game!=='DQM4'||!detailData.monsters||!detailData.traits||!detailData.abilities)throw new Error('Invalid DQM4 details');
+  ABILITY_DETAILS=detailData.abilities;TRAIT_DETAILS=detailData.traits;
+  DB.monsters.forEach(monster=>{
+    const verified=detailData.monsters[monster.name];
+    for(const size of ['S','L'])for(const trait of monster.traits?.[size]||[]){
+      const match=verified?.traits?.[size]?.find(item=>item.name===trait.name);
+      if(match?.level!=null)trait.level=match.level;
+    }
+  });
   prepareStatThresholds();renderMonsterFilters();
   for(const [key,label] of STAT_FIELDS){
     const option=sortSelect.querySelector('option[value="'+key+'"]');
@@ -404,7 +413,7 @@ Promise.all(['data.json','skills.json','recommendations.json'].map(async file=>{
 
   results.innerHTML=`
     <div class="empty">
-      data.json・skills.json・recommendations.json \u3092\u78ba\u8a8d\u3057\u3066\u304f\u3060\u3055\u3044\u3002
+      data.json・skills.json・recommendations.json・details.json \u3092\u78ba\u8a8d\u3057\u3066\u304f\u3060\u3055\u3044\u3002
     </div>
   `;
 });
@@ -412,7 +421,7 @@ Promise.all(['data.json','skills.json','recommendations.json'].map(async file=>{
 if('serviceWorker' in navigator){
   navigator.serviceWorker
     .register(
-      './sw.js?v=8'
+      './sw.js?v=9'
     )
     .catch(error=>
       console.warn(

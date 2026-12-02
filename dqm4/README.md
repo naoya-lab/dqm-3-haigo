@@ -62,3 +62,12 @@ GitHub Actionsの **Update DQM4 database** → **Run workflow** でも実行で�
 ## コードの構成
 
 common.js、monsters.js、skills.js、recommend.js、storage.js、plan.js、app.js をこの順番で読み込みます。キャッシュには全ファイルを登録します。端末データの保存キーとバックアップ形式はDQM4専用です。
+
+
+## v9：説明・習得条件
+
+`details.json` にDQM4の特技・特性の効果と、モンスター別・S/L別の確認済み習得Lvを保存しています。スキル内の技・効果は必要SP、モンスター固有特性はLvを表示します。DQM3の値は転用しません。個別ページで確認できないLvは「習得Lv未確認」と表示します。
+
+データ更新時は `python dqm4/scripts/enrich_details.py` で個別ページも再確認してください。取得失敗時には前回の確認データを保持し、`failedMonsters` に失敗したモンスター名を記録します。説明とLvは同じDQM4名・サイズに一致する項目だけ表示します。
+
+検証：`node dqm4/scripts/test_details.cjs` は説明・必要SP・S/L別Lv・未確認表示・HTMLエスケープ・サイズと特性名の一致条件・キャッシュ分離・オフラインでの説明読み込みを確認します。

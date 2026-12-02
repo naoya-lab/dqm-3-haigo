@@ -205,10 +205,11 @@ function abilityTable(skill){
               Number(b.points||0)
           )
           .map(ability=>{
-            const isTrait=ability.type==='trait';
+            const isTrait=ability.type==='trait'||!!traitDetail(ability.name);
+            const bonus=ability.name.match(/^(最大HP|最大MP|攻撃力|守備力|すばやさ|かしこさ)\+(\d+)$/);
             const detail=isTrait
               ? traitDetail(ability.name)
-              : ABILITY_DETAILS[ability.name];
+              : (ABILITY_DETAILS[ability.name]||(bonus?{category:'能力上昇',description:bonus[1]+'が'+bonus[2]+'上がる。'}:null));
 
             return `
               <div class="skillability">
@@ -238,7 +239,7 @@ function abilityTable(skill){
                   <div class="ability-description">
                     ${esc(detail.description)}
                   </div>
-                ` : ''}
+                ` : '<div class="ability-description">説明未確認</div>'}
               </div>
             `;
           })
@@ -266,11 +267,11 @@ function skillDescription(skill){
 
   const abilities=skill.abilities||[];
   const active=abilities
-    .filter(x=>x.type==='skill'||!x.type)
+    .filter(x=>x.type!=='trait'&&!traitDetail(x.name)&&!/^.+\+\d+$/.test(x.name))
     .map(x=>x.name)
     .filter(Boolean);
   const passive=abilities
-    .filter(x=>x.type==='trait')
+    .filter(x=>x.type==='trait'||traitDetail(x.name)||/^.+\+\d+$/.test(x.name))
     .map(x=>x.name)
     .filter(Boolean);
 
@@ -379,7 +380,7 @@ function skillCard(name){
         </div>
       </div>
 
-      <h2>\u899a\u3048\u308b\u7279\u6280\u30fb\u52b9\u679c</h2>
+      <h2>覚える特技・効果</h2><div class="small">技・効果は必要SPで習得します。特性の習得Lvはモンスター詳細に表示します。</div>
       ${abilityTable(skill)}
 
       <h2>\u3053\u306e\u30b9\u30ad\u30eb\u306e\u4f5c\u308a\u65b9</h2>
@@ -418,9 +419,7 @@ function renderSkills(){
         (skill?.abilities||[])
           .map(x=>{
             const detail=
-              x.type==='trait'
-                ? traitDetail(x.name)
-                : ABILITY_DETAILS[x.name];
+              traitDetail(x.name)||ABILITY_DETAILS[x.name];
 
             return [
               x.name,
