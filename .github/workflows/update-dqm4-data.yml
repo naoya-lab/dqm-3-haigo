@@ -31,6 +31,7 @@ jobs:
           python dqm4/scripts/build_data.py
           node --check dqm4/app.js
           node dqm4/scripts/test_details.cjs
+          node dqm4/scripts/test_maps.cjs
           python dqm4/scripts/test_details.py
       - name: Commit updated DQM4 databases
         run: |

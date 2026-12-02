@@ -30,6 +30,7 @@ function locationsHtml(monster){
   return `
     <div class="locations">
       ${locations.map(locationText).join('')}
+      ${habitatMapHtml(monster)}
     </div>
   `;
 }

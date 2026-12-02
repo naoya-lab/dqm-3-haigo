@@ -1736,3 +1736,18 @@ footer{
     min-width:240px;
   }
 }
+
+/* Habitat area diagrams: no inferred geography or spawn coordinates. */
+.habitat-map{margin:14px 0;border:1px solid #7798ad;border-radius:12px;background:#f5fafb;color:#173445;overflow:hidden}
+.habitat-map>summary{padding:14px;font-weight:700;cursor:pointer;min-height:44px}
+.habitat-map-body{padding:0 12px 14px;min-width:0}.habitat-focus{font-size:1.05rem}
+.habitat-toolbar{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px;margin:12px 0}
+.habitat-toolbar select,.habitat-toolbar button{min-height:44px;min-width:44px;margin:2px;padding:6px;border-radius:8px}
+.habitat-viewport{overflow:auto;border:1px solid #bdd1dc;border-radius:10px;background:#e5f1f3;max-width:100%}
+.habitat-canvas{box-sizing:border-box;min-width:280px;padding:10px;background-image:radial-gradient(#b6ccd3 1px,transparent 1px);background-size:16px 16px}
+.habitat-region{margin:0 0 14px}.habitat-region h3{margin:5px 0 10px}.habitat-areas{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.habitat-area{display:flex;flex-direction:column;justify-content:center;gap:8px;min-height:100px;min-width:0;padding:10px;border:2px solid #a3bbc5;border-radius:12px;background:#fff;color:#244251;overflow-wrap:anywhere;text-align:center}
+.habitat-area.habitat-target{border-color:#b25b00;background:#fff3cb;color:#643600}.habitat-area[aria-pressed="true"]{outline:3px solid #176d9d;outline-offset:1px}
+.habitat-area-name{font-weight:700}.habitat-area-marker{font-size:.85em}.habitat-selected h3{font-size:1rem;margin-top:18px}.habitat-selected p{overflow-wrap:anywhere}
+.habitat-source{display:inline-block;margin:6px 8px 6px 0;min-height:32px;color:#075782;text-decoration:underline}
+.habitat-residents{display:grid;gap:8px}.habitat-resident{display:flex;flex-wrap:wrap;gap:6px;align-items:center;padding:8px;border-bottom:1px solid #c9dae2;overflow-wrap:anywhere}.habitat-resident>span{font-size:.85rem}.habitat-resident.is-target{background:#fff3cb;border-radius:8px}.habitat-map button:focus-visible,.habitat-map select:focus-visible,.habitat-viewport:focus-visible{outline:3px solid #176d9d;outline-offset:2px}
