@@ -1,6 +1,6 @@
 {
   "game": "DQM4",
-  "checkedAt": "2026-12-01",
+  "checkedAt": "2026-12-02",
   "sourceUrl": "https://gamewith.jp/monsters4/563338",
   "skills": [
     {
@@ -1726,7 +1726,7 @@
       "maxPoints": 100,
       "recipes": [],
       "evolvesTo": [],
-      "sourceUrl": "https://gamewith.jp/monsters4/563338"
+      "sourceUrl": "https://gamewith.jp/monsters4/591698"
     },
     {
       "name": "火炎",
@@ -2595,7 +2595,7 @@
       "maxPoints": 150,
       "recipes": [],
       "evolvesTo": [],
-      "sourceUrl": "https://gamewith.jp/monsters4/563338"
+      "sourceUrl": "https://gamewith.jp/monsters4/591697"
     },
     {
       "name": "ダンサー",
@@ -3344,6 +3344,51 @@
       "sourceUrl": "https://gamewith.jp/monsters4/576316"
     },
     {
+      "name": "ぴぴぼう",
+      "abilities": [
+        {
+          "name": "みかわしきゃく",
+          "points": 10
+        },
+        {
+          "name": "まぶしい光",
+          "points": 20
+        },
+        {
+          "name": "最大HP+16",
+          "points": 30
+        },
+        {
+          "name": "マダンチョ",
+          "points": 50
+        },
+        {
+          "name": "ひゃくれつなめ",
+          "points": 70
+        },
+        {
+          "name": "いやしの雨",
+          "points": 85
+        },
+        {
+          "name": "最大MP+16",
+          "points": 100
+        },
+        {
+          "name": "ひかりのはどう",
+          "points": 120
+        },
+        {
+          "name": "やみのはどう",
+          "points": 150
+        }
+      ],
+      "maxPoints": 150,
+      "recipes": [],
+      "evolvesTo": [],
+      "sourceUrl": "https://gamewith.jp/monsters4/591696"
+    },
+    {
       "name": "封じガード",
       "abilities": [
         {
@@ -3893,6 +3938,55 @@
       "sourceUrl": "https://gamewith.jp/monsters4/576301"
     },
     {
+      "name": "わたぼう",
+      "abilities": [
+        {
+          "name": "キアリク",
+          "points": 10
+        },
+        {
+          "name": "キラキラポーン",
+          "points": 20
+        },
+        {
+          "name": "バイシオン",
+          "points": 30
+        },
+        {
+          "name": "スクルト",
+          "points": 50
+        },
+        {
+          "name": "ルカナン",
+          "points": 70
+        },
+        {
+          "name": "ピオリム",
+          "points": 85
+        },
+        {
+          "name": "インテラ",
+          "points": 100
+        },
+        {
+          "name": "ミラクルバリア",
+          "points": 120
+        },
+        {
+          "name": "いやしの雨",
+          "points": 150
+        },
+        {
+          "name": "ひかりのはどう",
+          "points": 200
+        }
+      ],
+      "maxPoints": 200,
+      "recipes": [],
+      "evolvesTo": [],
+      "sourceUrl": "https://gamewith.jp/monsters4/591695"
+    },
+    {
       "name": "ワルぼう",
       "abilities": [
         {
@@ -3935,7 +4029,7 @@
       "maxPoints": 200,
       "recipes": [],
       "evolvesTo": [],
-      "sourceUrl": "https://gamewith.jp/monsters4/563338"
+      "sourceUrl": "https://gamewith.jp/monsters4/591694"
     },
     {
       "name": "フリースタイル",
@@ -3976,7 +4070,7 @@
       "maxPoints": 100,
       "recipes": [],
       "evolvesTo": [],
-      "sourceUrl": "https://gamewith.jp/monsters4/563338"
+      "sourceUrl": "https://gamewith.jp/monsters4/591693"
     },
     {
       "name": "誘惑の香り",
@@ -4017,7 +4111,7 @@
       "maxPoints": 100,
       "recipes": [],
       "evolvesTo": [],
-      "sourceUrl": "https://gamewith.jp/monsters4/563338"
+      "sourceUrl": "https://gamewith.jp/monsters4/591692"
     },
     {
       "name": "悪魔のとりこ",
@@ -4058,7 +4152,7 @@
       "maxPoints": 100,
       "recipes": [],
       "evolvesTo": [],
-      "sourceUrl": "https://gamewith.jp/monsters4/563338"
+      "sourceUrl": "https://gamewith.jp/monsters4/591691"
     },
     {
       "name": "Vパワー",
@@ -4099,7 +4193,7 @@
       "maxPoints": 100,
       "recipes": [],
       "evolvesTo": [],
-      "sourceUrl": "https://gamewith.jp/monsters4/563338"
+      "sourceUrl": "https://gamewith.jp/monsters4/591690"
     },
     {
       "name": "おたすけヒーロー",
@@ -4140,7 +4234,7 @@
       "maxPoints": 100,
       "recipes": [],
       "evolvesTo": [],
-      "sourceUrl": "https://gamewith.jp/monsters4/563338"
+      "sourceUrl": "https://gamewith.jp/monsters4/591689"
     },
     {
       "name": "まごころ戦士",
@@ -4181,7 +4275,7 @@
       "maxPoints": 100,
       "recipes": [],
       "evolvesTo": [],
-      "sourceUrl": "https://gamewith.jp/monsters4/563338"
+      "sourceUrl": "https://gamewith.jp/monsters4/591688"
     },
     {
       "name": "剣闘士",
@@ -4324,7 +4418,7 @@
       "maxPoints": 120,
       "recipes": [],
       "evolvesTo": [],
-      "sourceUrl": "https://gamewith.jp/monsters4/563338"
+      "sourceUrl": "https://gamewith.jp/monsters4/591687"
     },
     {
       "name": "奇襲",
@@ -4365,7 +4459,7 @@
       "maxPoints": 100,
       "recipes": [],
       "evolvesTo": [],
-      "sourceUrl": "https://gamewith.jp/monsters4/563338"
+      "sourceUrl": "https://gamewith.jp/monsters4/591686"
     },
     {
       "name": "ストーム",
@@ -4414,7 +4508,7 @@
       "maxPoints": 150,
       "recipes": [],
       "evolvesTo": [],
-      "sourceUrl": "https://gamewith.jp/monsters4/563338"
+      "sourceUrl": "https://gamewith.jp/monsters4/591685"
     },
     {
       "name": "キラーマジンガ",
@@ -4463,7 +4557,7 @@
       "maxPoints": 200,
       "recipes": [],
       "evolvesTo": [],
-      "sourceUrl": "https://gamewith.jp/monsters4/563338"
+      "sourceUrl": "https://gamewith.jp/monsters4/591684"
     },
     {
       "name": "マッドキラー",
@@ -4512,7 +4606,7 @@
       "maxPoints": 150,
       "recipes": [],
       "evolvesTo": [],
-      "sourceUrl": "https://gamewith.jp/monsters4/563338"
+      "sourceUrl": "https://gamewith.jp/monsters4/591683"
     },
     {
       "name": "和心",
@@ -4557,7 +4651,7 @@
       "maxPoints": 120,
       "recipes": [],
       "evolvesTo": [],
-      "sourceUrl": "https://gamewith.jp/monsters4/563338"
+      "sourceUrl": "https://gamewith.jp/monsters4/591682"
     },
     {
       "name": "プレデター",
@@ -4606,7 +4700,7 @@
       "maxPoints": 150,
       "recipes": [],
       "evolvesTo": [],
-      "sourceUrl": "https://gamewith.jp/monsters4/563338"
+      "sourceUrl": "https://gamewith.jp/monsters4/591681"
     },
     {
       "name": "つめたいまなざし",
@@ -4655,7 +4749,7 @@
       "maxPoints": 150,
       "recipes": [],
       "evolvesTo": [],
-      "sourceUrl": "https://gamewith.jp/monsters4/563338"
+      "sourceUrl": "https://gamewith.jp/monsters4/591680"
     },
     {
       "name": "王道",
@@ -4704,7 +4798,7 @@
       "maxPoints": 150,
       "recipes": [],
       "evolvesTo": [],
-      "sourceUrl": "https://gamewith.jp/monsters4/563338"
+      "sourceUrl": "https://gamewith.jp/monsters4/591679"
     },
     {
       "name": "カリスマ",
@@ -4753,7 +4847,7 @@
       "maxPoints": 150,
       "recipes": [],
       "evolvesTo": [],
-      "sourceUrl": "https://gamewith.jp/monsters4/563338"
+      "sourceUrl": "https://gamewith.jp/monsters4/591678"
     },
     {
       "name": "武術",
@@ -4798,7 +4892,7 @@
       "maxPoints": 120,
       "recipes": [],
       "evolvesTo": [],
-      "sourceUrl": "https://gamewith.jp/monsters4/563338"
+      "sourceUrl": "https://gamewith.jp/monsters4/591677"
     },
     {
       "name": "自然児",
@@ -4843,7 +4937,7 @@
       "maxPoints": 120,
       "recipes": [],
       "evolvesTo": [],
-      "sourceUrl": "https://gamewith.jp/monsters4/563338"
+      "sourceUrl": "https://gamewith.jp/monsters4/591676"
     },
     {
       "name": "皇帝",
@@ -4884,7 +4978,7 @@
       "maxPoints": 200,
       "recipes": [],
       "evolvesTo": [],
-      "sourceUrl": "https://gamewith.jp/monsters4/563338"
+      "sourceUrl": "https://gamewith.jp/monsters4/591675"
     },
     {
       "name": "プリンス",
@@ -4929,7 +5023,7 @@
       "maxPoints": 120,
       "recipes": [],
       "evolvesTo": [],
-      "sourceUrl": "https://gamewith.jp/monsters4/563338"
+      "sourceUrl": "https://gamewith.jp/monsters4/591674"
     },
     {
       "name": "一番槍",
@@ -4970,7 +5064,7 @@
       "maxPoints": 100,
       "recipes": [],
       "evolvesTo": [],
-      "sourceUrl": "https://gamewith.jp/monsters4/563338"
+      "sourceUrl": "https://gamewith.jp/monsters4/591673"
     },
     {
       "name": "スタン",
@@ -5011,7 +5105,7 @@
       "maxPoints": 100,
       "recipes": [],
       "evolvesTo": [],
-      "sourceUrl": "https://gamewith.jp/monsters4/563338"
+      "sourceUrl": "https://gamewith.jp/monsters4/591672"
     },
     {
       "name": "パワぷる",
@@ -5056,7 +5150,7 @@
       "maxPoints": 120,
       "recipes": [],
       "evolvesTo": [],
-      "sourceUrl": "https://gamewith.jp/monsters4/563338"
+      "sourceUrl": "https://gamewith.jp/monsters4/591671"
     },
     {
       "name": "魔の手",
@@ -5101,7 +5195,7 @@
       "maxPoints": 120,
       "recipes": [],
       "evolvesTo": [],
-      "sourceUrl": "https://gamewith.jp/monsters4/563338"
+      "sourceUrl": "https://gamewith.jp/monsters4/591670"
     },
     {
       "name": "悪霊",
@@ -5146,7 +5240,7 @@
       "maxPoints": 120,
       "recipes": [],
       "evolvesTo": [],
-      "sourceUrl": "https://gamewith.jp/monsters4/563338"
+      "sourceUrl": "https://gamewith.jp/monsters4/591669"
     },
     {
       "name": "まどう",
@@ -5191,7 +5285,7 @@
       "maxPoints": 120,
       "recipes": [],
       "evolvesTo": [],
-      "sourceUrl": "https://gamewith.jp/monsters4/563338"
+      "sourceUrl": "https://gamewith.jp/monsters4/591668"
     },
     {
       "name": "闇戦士",
@@ -5240,7 +5334,7 @@
       "maxPoints": 150,
       "recipes": [],
       "evolvesTo": [],
-      "sourceUrl": "https://gamewith.jp/monsters4/563338"
+      "sourceUrl": "https://gamewith.jp/monsters4/591667"
     },
     {
       "name": "インテリ",
@@ -5289,7 +5383,7 @@
       "maxPoints": 150,
       "recipes": [],
       "evolvesTo": [],
-      "sourceUrl": "https://gamewith.jp/monsters4/563338"
+      "sourceUrl": "https://gamewith.jp/monsters4/591666"
     },
     {
       "name": "破天荒",
@@ -5334,7 +5428,7 @@
       "maxPoints": 120,
       "recipes": [],
       "evolvesTo": [],
-      "sourceUrl": "https://gamewith.jp/monsters4/563338"
+      "sourceUrl": "https://gamewith.jp/monsters4/591665"
     },
     {
       "name": "ごうけつ",
@@ -5383,7 +5477,7 @@
       "maxPoints": 150,
       "recipes": [],
       "evolvesTo": [],
-      "sourceUrl": "https://gamewith.jp/monsters4/563338"
+      "sourceUrl": "https://gamewith.jp/monsters4/591664"
     },
     {
       "name": "クラッシャー",
@@ -5432,7 +5526,7 @@
       "maxPoints": 150,
       "recipes": [],
       "evolvesTo": [],
-      "sourceUrl": "https://gamewith.jp/monsters4/563338"
+      "sourceUrl": "https://gamewith.jp/monsters4/591663"
     },
     {
       "name": "マッスル",
@@ -5481,7 +5575,7 @@
       "maxPoints": 150,
       "recipes": [],
       "evolvesTo": [],
-      "sourceUrl": "https://gamewith.jp/monsters4/563338"
+      "sourceUrl": "https://gamewith.jp/monsters4/591662"
     },
     {
       "name": "ジェネラル",
@@ -5530,7 +5624,7 @@
       "maxPoints": 150,
       "recipes": [],
       "evolvesTo": [],
-      "sourceUrl": "https://gamewith.jp/monsters4/563338"
+      "sourceUrl": "https://gamewith.jp/monsters4/591661"
     },
     {
       "name": "スレイヤー",
@@ -5579,7 +5673,7 @@
       "maxPoints": 150,
       "recipes": [],
       "evolvesTo": [],
-      "sourceUrl": "https://gamewith.jp/monsters4/563338"
+      "sourceUrl": "https://gamewith.jp/monsters4/591660"
     },
     {
       "name": "デストロイ",
@@ -5628,7 +5722,7 @@
       "maxPoints": 150,
       "recipes": [],
       "evolvesTo": [],
-      "sourceUrl": "https://gamewith.jp/monsters4/563338"
+      "sourceUrl": "https://gamewith.jp/monsters4/591659"
     },
     {
       "name": "フレア",
@@ -5677,7 +5771,7 @@
       "maxPoints": 150,
       "recipes": [],
       "evolvesTo": [],
-      "sourceUrl": "https://gamewith.jp/monsters4/563338"
+      "sourceUrl": "https://gamewith.jp/monsters4/591658"
     },
     {
       "name": "アイスバーン",
@@ -5726,7 +5820,7 @@
       "maxPoints": 150,
       "recipes": [],
       "evolvesTo": [],
-      "sourceUrl": "https://gamewith.jp/monsters4/563338"
+      "sourceUrl": "https://gamewith.jp/monsters4/591657"
     },
     {
       "name": "きりきり舞",
@@ -5771,7 +5865,7 @@
       "maxPoints": 120,
       "recipes": [],
       "evolvesTo": [],
-      "sourceUrl": "https://gamewith.jp/monsters4/563338"
+      "sourceUrl": "https://gamewith.jp/monsters4/591656"
     },
     {
       "name": "カーニバル",
@@ -5816,7 +5910,7 @@
       "maxPoints": 120,
       "recipes": [],
       "evolvesTo": [],
-      "sourceUrl": "https://gamewith.jp/monsters4/563338"
+      "sourceUrl": "https://gamewith.jp/monsters4/591655"
     },
     {
       "name": "ロックスター",
@@ -5865,7 +5959,7 @@
       "maxPoints": 150,
       "recipes": [],
       "evolvesTo": [],
-      "sourceUrl": "https://gamewith.jp/monsters4/563338"
+      "sourceUrl": "https://gamewith.jp/monsters4/591654"
     },
     {
       "name": "ポップスター",
@@ -5914,7 +6008,7 @@
       "maxPoints": 150,
       "recipes": [],
       "evolvesTo": [],
-      "sourceUrl": "https://gamewith.jp/monsters4/563338"
+      "sourceUrl": "https://gamewith.jp/monsters4/591653"
     },
     {
       "name": "烈火",
@@ -5959,7 +6053,7 @@
       "maxPoints": 120,
       "recipes": [],
       "evolvesTo": [],
-      "sourceUrl": "https://gamewith.jp/monsters4/563338"
+      "sourceUrl": "https://gamewith.jp/monsters4/591652"
     },
     {
       "name": "熱狂",
@@ -6004,7 +6098,7 @@
       "maxPoints": 120,
       "recipes": [],
       "evolvesTo": [],
-      "sourceUrl": "https://gamewith.jp/monsters4/563338"
+      "sourceUrl": "https://gamewith.jp/monsters4/591651"
     },
     {
       "name": "バーニング",
@@ -6053,7 +6147,7 @@
       "maxPoints": 150,
       "recipes": [],
       "evolvesTo": [],
-      "sourceUrl": "https://gamewith.jp/monsters4/563338"
+      "sourceUrl": "https://gamewith.jp/monsters4/591650"
     },
     {
       "name": "業火",
@@ -6102,7 +6196,7 @@
       "maxPoints": 150,
       "recipes": [],
       "evolvesTo": [],
-      "sourceUrl": "https://gamewith.jp/monsters4/563338"
+      "sourceUrl": "https://gamewith.jp/monsters4/591649"
     },
     {
       "name": "フリーズ",
@@ -6151,7 +6245,7 @@
       "maxPoints": 150,
       "recipes": [],
       "evolvesTo": [],
-      "sourceUrl": "https://gamewith.jp/monsters4/563338"
+      "sourceUrl": "https://gamewith.jp/monsters4/591648"
     },
     {
       "name": "魔氷壁",
@@ -6200,7 +6294,7 @@
       "maxPoints": 150,
       "recipes": [],
       "evolvesTo": [],
-      "sourceUrl": "https://gamewith.jp/monsters4/563338"
+      "sourceUrl": "https://gamewith.jp/monsters4/591647"
     },
     {
       "name": "暗闇",
@@ -6249,7 +6343,7 @@
       "maxPoints": 150,
       "recipes": [],
       "evolvesTo": [],
-      "sourceUrl": "https://gamewith.jp/monsters4/563338"
+      "sourceUrl": "https://gamewith.jp/monsters4/591646"
     },
     {
       "name": "ダークホース",
@@ -6298,7 +6392,7 @@
       "maxPoints": 150,
       "recipes": [],
       "evolvesTo": [],
-      "sourceUrl": "https://gamewith.jp/monsters4/563338"
+      "sourceUrl": "https://gamewith.jp/monsters4/591645"
     },
     {
       "name": "邪悪",
@@ -6347,7 +6441,7 @@
       "maxPoints": 150,
       "recipes": [],
       "evolvesTo": [],
-      "sourceUrl": "https://gamewith.jp/monsters4/563338"
+      "sourceUrl": "https://gamewith.jp/monsters4/591644"
     },
     {
       "name": "カオス",
@@ -6392,7 +6486,7 @@
       "maxPoints": 120,
       "recipes": [],
       "evolvesTo": [],
-      "sourceUrl": "https://gamewith.jp/monsters4/563338"
+      "sourceUrl": "https://gamewith.jp/monsters4/591643"
     },
     {
       "name": "スパークル",
@@ -6437,7 +6531,7 @@
       "maxPoints": 120,
       "recipes": [],
       "evolvesTo": [],
-      "sourceUrl": "https://gamewith.jp/monsters4/563338"
+      "sourceUrl": "https://gamewith.jp/monsters4/591642"
     },
     {
       "name": "ヒーロー",
@@ -6486,7 +6580,7 @@
       "maxPoints": 150,
       "recipes": [],
       "evolvesTo": [],
-      "sourceUrl": "https://gamewith.jp/monsters4/563338"
+      "sourceUrl": "https://gamewith.jp/monsters4/591641"
     },
     {
       "name": "ライトニング",
@@ -6535,7 +6629,7 @@
       "maxPoints": 150,
       "recipes": [],
       "evolvesTo": [],
-      "sourceUrl": "https://gamewith.jp/monsters4/563338"
+      "sourceUrl": "https://gamewith.jp/monsters4/591640"
     },
     {
       "name": "風の加護",
@@ -6584,7 +6678,7 @@
       "maxPoints": 150,
       "recipes": [],
       "evolvesTo": [],
-      "sourceUrl": "https://gamewith.jp/monsters4/563338"
+      "sourceUrl": "https://gamewith.jp/monsters4/591639"
     },
     {
       "name": "風来坊",
@@ -6633,7 +6727,7 @@
       "maxPoints": 150,
       "recipes": [],
       "evolvesTo": [],
-      "sourceUrl": "https://gamewith.jp/monsters4/563338"
+      "sourceUrl": "https://gamewith.jp/monsters4/591638"
     },
     {
       "name": "暴風",
@@ -6678,7 +6772,7 @@
       "maxPoints": 120,
       "recipes": [],
       "evolvesTo": [],
-      "sourceUrl": "https://gamewith.jp/monsters4/563338"
+      "sourceUrl": "https://gamewith.jp/monsters4/591637"
     },
     {
       "name": "ボマー",
@@ -6727,7 +6821,7 @@
       "maxPoints": 150,
       "recipes": [],
       "evolvesTo": [],
-      "sourceUrl": "https://gamewith.jp/monsters4/563338"
+      "sourceUrl": "https://gamewith.jp/monsters4/591636"
     },
     {
       "name": "水の安らぎ",
@@ -6776,7 +6870,7 @@
       "maxPoints": 150,
       "recipes": [],
       "evolvesTo": [],
-      "sourceUrl": "https://gamewith.jp/monsters4/563338"
+      "sourceUrl": "https://gamewith.jp/monsters4/591635"
     },
     {
       "name": "深海",
@@ -6821,7 +6915,7 @@
       "maxPoints": 120,
       "recipes": [],
       "evolvesTo": [],
-      "sourceUrl": "https://gamewith.jp/monsters4/563338"
+      "sourceUrl": "https://gamewith.jp/monsters4/591634"
     },
     {
       "name": "一文字",
@@ -6870,7 +6964,7 @@
       "maxPoints": 150,
       "recipes": [],
       "evolvesTo": [],
-      "sourceUrl": "https://gamewith.jp/monsters4/563338"
+      "sourceUrl": "https://gamewith.jp/monsters4/591633"
     },
     {
       "name": "ミステリアス",
@@ -6919,7 +7013,7 @@
       "maxPoints": 150,
       "recipes": [],
       "evolvesTo": [],
-      "sourceUrl": "https://gamewith.jp/monsters4/563338"
+      "sourceUrl": "https://gamewith.jp/monsters4/591632"
     },
     {
       "name": "アクロバット",
@@ -6964,7 +7058,7 @@
       "maxPoints": 120,
       "recipes": [],
       "evolvesTo": [],
-      "sourceUrl": "https://gamewith.jp/monsters4/563338"
+      "sourceUrl": "https://gamewith.jp/monsters4/591631"
     },
     {
       "name": "ジャスティス",
@@ -7013,7 +7107,7 @@
       "maxPoints": 150,
       "recipes": [],
       "evolvesTo": [],
-      "sourceUrl": "https://gamewith.jp/monsters4/563338"
+      "sourceUrl": "https://gamewith.jp/monsters4/591630"
     },
     {
       "name": "怨念",
@@ -7062,7 +7156,7 @@
       "maxPoints": 150,
       "recipes": [],
       "evolvesTo": [],
-      "sourceUrl": "https://gamewith.jp/monsters4/563338"
+      "sourceUrl": "https://gamewith.jp/monsters4/591629"
     },
     {
       "name": "ワイルド",
@@ -7111,7 +7205,7 @@
       "maxPoints": 150,
       "recipes": [],
       "evolvesTo": [],
-      "sourceUrl": "https://gamewith.jp/monsters4/563338"
+      "sourceUrl": "https://gamewith.jp/monsters4/591628"
     },
     {
       "name": "ヘビー級",
@@ -7160,7 +7254,7 @@
       "maxPoints": 150,
       "recipes": [],
       "evolvesTo": [],
-      "sourceUrl": "https://gamewith.jp/monsters4/563338"
+      "sourceUrl": "https://gamewith.jp/monsters4/591627"
     },
     {
       "name": "くせもの",
@@ -7209,7 +7303,7 @@
       "maxPoints": 150,
       "recipes": [],
       "evolvesTo": [],
-      "sourceUrl": "https://gamewith.jp/monsters4/563338"
+      "sourceUrl": "https://gamewith.jp/monsters4/591626"
     },
     {
       "name": "慈愛",
@@ -7254,7 +7348,7 @@
       "maxPoints": 120,
       "recipes": [],
       "evolvesTo": [],
-      "sourceUrl": "https://gamewith.jp/monsters4/563338"
+      "sourceUrl": "https://gamewith.jp/monsters4/591625"
     },
     {
       "name": "全体回復",
@@ -7299,7 +7393,7 @@
       "maxPoints": 120,
       "recipes": [],
       "evolvesTo": [],
-      "sourceUrl": "https://gamewith.jp/monsters4/563338"
+      "sourceUrl": "https://gamewith.jp/monsters4/591315"
     },
     {
       "name": "呪縛",
@@ -7348,7 +7442,7 @@
       "maxPoints": 150,
       "recipes": [],
       "evolvesTo": [],
-      "sourceUrl": "https://gamewith.jp/monsters4/563338"
+      "sourceUrl": "https://gamewith.jp/monsters4/591624"
     },
     {
       "name": "かく乱",
@@ -7397,7 +7491,7 @@
       "maxPoints": 150,
       "recipes": [],
       "evolvesTo": [],
-      "sourceUrl": "https://gamewith.jp/monsters4/563338"
+      "sourceUrl": "https://gamewith.jp/monsters4/591623"
     },
     {
       "name": "デビルスマイル",
@@ -7446,7 +7540,7 @@
       "maxPoints": 150,
       "recipes": [],
       "evolvesTo": [],
-      "sourceUrl": "https://gamewith.jp/monsters4/563338"
+      "sourceUrl": "https://gamewith.jp/monsters4/591622"
     },
     {
       "name": "おじゃま虫",
@@ -7495,7 +7589,7 @@
       "maxPoints": 150,
       "recipes": [],
       "evolvesTo": [],
-      "sourceUrl": "https://gamewith.jp/monsters4/563338"
+      "sourceUrl": "https://gamewith.jp/monsters4/591621"
     },
     {
       "name": "護身術",
@@ -7544,7 +7638,7 @@
       "maxPoints": 150,
       "recipes": [],
       "evolvesTo": [],
-      "sourceUrl": "https://gamewith.jp/monsters4/563338"
+      "sourceUrl": "https://gamewith.jp/monsters4/591620"
     },
     {
       "name": "プロテクト",
@@ -7593,7 +7687,7 @@
       "maxPoints": 150,
       "recipes": [],
       "evolvesTo": [],
-      "sourceUrl": "https://gamewith.jp/monsters4/563338"
+      "sourceUrl": "https://gamewith.jp/monsters4/591619"
     },
     {
       "name": "ガーディアン",
@@ -7642,7 +7736,7 @@
       "maxPoints": 150,
       "recipes": [],
       "evolvesTo": [],
-      "sourceUrl": "https://gamewith.jp/monsters4/563338"
+      "sourceUrl": "https://gamewith.jp/monsters4/591618"
     },
     {
       "name": "ドラゴンレイジ",
@@ -7687,7 +7781,7 @@
       "maxPoints": 120,
       "recipes": [],
       "evolvesTo": [],
-      "sourceUrl": "https://gamewith.jp/monsters4/563338"
+      "sourceUrl": "https://gamewith.jp/monsters4/591617"
     },
     {
       "name": "戦鬼",
@@ -7736,7 +7830,7 @@
       "maxPoints": 200,
       "recipes": [],
       "evolvesTo": [],
-      "sourceUrl": "https://gamewith.jp/monsters4/563338"
+      "sourceUrl": "https://gamewith.jp/monsters4/591616"
     },
     {
       "name": "武芸百般",
@@ -7785,7 +7879,7 @@
       "maxPoints": 200,
       "recipes": [],
       "evolvesTo": [],
-      "sourceUrl": "https://gamewith.jp/monsters4/563338"
+      "sourceUrl": "https://gamewith.jp/monsters4/591615"
     },
     {
       "name": "暴君",
@@ -7830,7 +7924,7 @@
       "maxPoints": 200,
       "recipes": [],
       "evolvesTo": [],
-      "sourceUrl": "https://gamewith.jp/monsters4/563338"
+      "sourceUrl": "https://gamewith.jp/monsters4/591614"
     },
     {
       "name": "守護神",
@@ -7871,7 +7965,7 @@
       "maxPoints": 200,
       "recipes": [],
       "evolvesTo": [],
-      "sourceUrl": "https://gamewith.jp/monsters4/563338"
+      "sourceUrl": "https://gamewith.jp/monsters4/591613"
     },
     {
       "name": "サージタウス",
@@ -7920,7 +8014,7 @@
       "maxPoints": 200,
       "recipes": [],
       "evolvesTo": [],
-      "sourceUrl": "https://gamewith.jp/monsters4/563338"
+      "sourceUrl": "https://gamewith.jp/monsters4/591612"
     },
     {
       "name": "サムライ",
@@ -7965,7 +8059,7 @@
       "maxPoints": 120,
       "recipes": [],
       "evolvesTo": [],
-      "sourceUrl": "https://gamewith.jp/monsters4/563338"
+      "sourceUrl": "https://gamewith.jp/monsters4/591611"
     },
     {
       "name": "ターミネーター",
@@ -8014,7 +8108,7 @@
       "maxPoints": 200,
       "recipes": [],
       "evolvesTo": [],
-      "sourceUrl": "https://gamewith.jp/monsters4/563338"
+      "sourceUrl": "https://gamewith.jp/monsters4/591610"
     },
     {
       "name": "竜王",
@@ -8063,7 +8157,7 @@
       "maxPoints": 200,
       "recipes": [],
       "evolvesTo": [],
-      "sourceUrl": "https://gamewith.jp/monsters4/563338"
+      "sourceUrl": "https://gamewith.jp/monsters4/591609"
     },
     {
       "name": "ヘルブレス",
@@ -8104,7 +8198,7 @@
       "maxPoints": 200,
       "recipes": [],
       "evolvesTo": [],
-      "sourceUrl": "https://gamewith.jp/monsters4/563338"
+      "sourceUrl": "https://gamewith.jp/monsters4/591608"
     },
     {
       "name": "ケイローン",
@@ -8153,7 +8247,7 @@
       "maxPoints": 200,
       "recipes": [],
       "evolvesTo": [],
-      "sourceUrl": "https://gamewith.jp/monsters4/563338"
+      "sourceUrl": "https://gamewith.jp/monsters4/591607"
     },
     {
       "name": "神さま",
@@ -8202,7 +8296,7 @@
       "maxPoints": 200,
       "recipes": [],
       "evolvesTo": [],
-      "sourceUrl": "https://gamewith.jp/monsters4/563338"
+      "sourceUrl": "https://gamewith.jp/monsters4/591606"
     },
     {
       "name": "エスターク",
@@ -8251,7 +8345,7 @@
       "maxPoints": 200,
       "recipes": [],
       "evolvesTo": [],
-      "sourceUrl": "https://gamewith.jp/monsters4/563338"
+      "sourceUrl": "https://gamewith.jp/monsters4/591605"
     },
     {
       "name": "デスピサロ",
@@ -8300,7 +8394,7 @@
       "maxPoints": 200,
       "recipes": [],
       "evolvesTo": [],
-      "sourceUrl": "https://gamewith.jp/monsters4/563338"
+      "sourceUrl": "https://gamewith.jp/monsters4/591604"
     },
     {
       "name": "ランディオル大帝",
@@ -8349,7 +8443,7 @@
       "maxPoints": 200,
       "recipes": [],
       "evolvesTo": [],
-      "sourceUrl": "https://gamewith.jp/monsters4/563338"
+      "sourceUrl": "https://gamewith.jp/monsters4/591603"
     },
     {
       "name": "ミルドラース",
@@ -8398,7 +8492,7 @@
       "maxPoints": 200,
       "recipes": [],
       "evolvesTo": [],
-      "sourceUrl": "https://gamewith.jp/monsters4/563338"
+      "sourceUrl": "https://gamewith.jp/monsters4/591602"
     },
     {
       "name": "ゆうき",
@@ -8447,7 +8541,7 @@
       "maxPoints": 150,
       "recipes": [],
       "evolvesTo": [],
-      "sourceUrl": "https://gamewith.jp/monsters4/563338"
+      "sourceUrl": "https://gamewith.jp/monsters4/591601"
     },
     {
       "name": "呼吸術",
@@ -8496,7 +8590,7 @@
       "maxPoints": 150,
       "recipes": [],
       "evolvesTo": [],
-      "sourceUrl": "https://gamewith.jp/monsters4/563338"
+      "sourceUrl": "https://gamewith.jp/monsters4/591600"
     },
     {
       "name": "エスパー",
@@ -8545,7 +8639,7 @@
       "maxPoints": 150,
       "recipes": [],
       "evolvesTo": [],
-      "sourceUrl": "https://gamewith.jp/monsters4/563338"
+      "sourceUrl": "https://gamewith.jp/monsters4/591599"
     },
     {
       "name": "ましょう",
@@ -8594,7 +8688,7 @@
       "maxPoints": 150,
       "recipes": [],
       "evolvesTo": [],
-      "sourceUrl": "https://gamewith.jp/monsters4/563338"
+      "sourceUrl": "https://gamewith.jp/monsters4/591598"
     },
     {
       "name": "神秘",
@@ -8643,7 +8737,7 @@
       "maxPoints": 200,
       "recipes": [],
       "evolvesTo": [],
-      "sourceUrl": "https://gamewith.jp/monsters4/563338"
+      "sourceUrl": "https://gamewith.jp/monsters4/591597"
     },
     {
       "name": "イリュージョン",
@@ -8692,7 +8786,7 @@
       "maxPoints": 150,
       "recipes": [],
       "evolvesTo": [],
-      "sourceUrl": "https://gamewith.jp/monsters4/563338"
+      "sourceUrl": "https://gamewith.jp/monsters4/591596"
     },
     {
       "name": "ゴージャス",
@@ -8741,7 +8835,7 @@
       "maxPoints": 150,
       "recipes": [],
       "evolvesTo": [],
-      "sourceUrl": "https://gamewith.jp/monsters4/563338"
+      "sourceUrl": "https://gamewith.jp/monsters4/591595"
     },
     {
       "name": "神芸",
@@ -8790,7 +8884,7 @@
       "maxPoints": 200,
       "recipes": [],
       "evolvesTo": [],
-      "sourceUrl": "https://gamewith.jp/monsters4/563338"
+      "sourceUrl": "https://gamewith.jp/monsters4/591594"
     },
     {
       "name": "てんのめぐみ",
@@ -8835,7 +8929,7 @@
       "maxPoints": 200,
       "recipes": [],
       "evolvesTo": [],
-      "sourceUrl": "https://gamewith.jp/monsters4/563338"
+      "sourceUrl": "https://gamewith.jp/monsters4/591593"
     },
     {
       "name": "禁術",
@@ -8880,7 +8974,7 @@
       "maxPoints": 200,
       "recipes": [],
       "evolvesTo": [],
-      "sourceUrl": "https://gamewith.jp/monsters4/563338"
+      "sourceUrl": "https://gamewith.jp/monsters4/591346"
     },
     {
       "name": "海王",
@@ -8929,7 +9023,7 @@
       "maxPoints": 200,
       "recipes": [],
       "evolvesTo": [],
-      "sourceUrl": "https://gamewith.jp/monsters4/563338"
+      "sourceUrl": "https://gamewith.jp/monsters4/591592"
     },
     {
       "name": "オルゴ・デミーラ",
@@ -8978,7 +9072,7 @@
       "maxPoints": 200,
       "recipes": [],
       "evolvesTo": [],
-      "sourceUrl": "https://gamewith.jp/monsters4/563338"
+      "sourceUrl": "https://gamewith.jp/monsters4/591591"
     },
     {
       "name": "神の使い",
@@ -9027,7 +9121,7 @@
       "maxPoints": 150,
       "recipes": [],
       "evolvesTo": [],
-      "sourceUrl": "https://gamewith.jp/monsters4/563338"
+      "sourceUrl": "https://gamewith.jp/monsters4/591590"
     },
     {
       "name": "神獣カシャル",
@@ -9076,7 +9170,7 @@
       "maxPoints": 200,
       "recipes": [],
       "evolvesTo": [],
-      "sourceUrl": "https://gamewith.jp/monsters4/563338"
+      "sourceUrl": "https://gamewith.jp/monsters4/591589"
     },
     {
       "name": "仙術",
@@ -9125,7 +9219,7 @@
       "maxPoints": 200,
       "recipes": [],
       "evolvesTo": [],
-      "sourceUrl": "https://gamewith.jp/monsters4/563338"
+      "sourceUrl": "https://gamewith.jp/monsters4/591588"
     },
     {
       "name": "闘神",
@@ -9174,7 +9268,7 @@
       "maxPoints": 200,
       "recipes": [],
       "evolvesTo": [],
-      "sourceUrl": "https://gamewith.jp/monsters4/563338"
+      "sourceUrl": "https://gamewith.jp/monsters4/591587"
     },
     {
       "name": "エビルプリースト",
@@ -9223,7 +9317,7 @@
       "maxPoints": 200,
       "recipes": [],
       "evolvesTo": [],
-      "sourceUrl": "https://gamewith.jp/monsters4/563338"
+      "sourceUrl": "https://gamewith.jp/monsters4/591586"
     },
     {
       "name": "じげんりゅう",
@@ -9272,7 +9366,812 @@
       "maxPoints": 200,
       "recipes": [],
       "evolvesTo": [],
-      "sourceUrl": "https://gamewith.jp/monsters4/563338"
+      "sourceUrl": "https://gamewith.jp/monsters4/591585"
+    },
+    {
+      "name": "アイドル",
+      "abilities": [
+        {
+          "name": "さそう踊り",
+          "points": 3
+        },
+        {
+          "name": "まぶしい光",
+          "points": 10
+        },
+        {
+          "name": "マホトラ踊り",
+          "points": 20
+        },
+        {
+          "name": "最大MP+24",
+          "points": 30
+        },
+        {
+          "name": "つるぎのまい",
+          "points": 50
+        },
+        {
+          "name": "キラキラポーン",
+          "points": 70
+        },
+        {
+          "name": "ミラーステップ",
+          "points": 85
+        },
+        {
+          "name": "ハッスルダンス",
+          "points": 100
+        },
+        {
+          "name": "流星",
+          "points": 120
+        },
+        {
+          "name": "アゲハ乱舞",
+          "points": 150
+        }
+      ],
+      "maxPoints": 150,
+      "recipes": [],
+      "evolvesTo": [],
+      "sourceUrl": "https://gamewith.jp/monsters4/591584"
+    },
+    {
+      "name": "イブール",
+      "abilities": [
+        {
+          "name": "フール",
+          "points": 10
+        },
+        {
+          "name": "こごえる吹雪",
+          "points": 20
+        },
+        {
+          "name": "メダパーニャ",
+          "points": 30
+        },
+        {
+          "name": "イオナズン",
+          "points": 50
+        },
+        {
+          "name": "ミラクルバリア",
+          "points": 70
+        },
+        {
+          "name": "かがやく息",
+          "points": 85
+        },
+        {
+          "name": "マホカンタ",
+          "points": 100
+        },
+        {
+          "name": "ギガ・マホトラ",
+          "points": 120
+        },
+        {
+          "name": "イオグランデ",
+          "points": 150
+        },
+        {
+          "name": "いてつくはどう",
+          "points": 200
+        }
+      ],
+      "maxPoints": 200,
+      "recipes": [],
+      "evolvesTo": [],
+      "sourceUrl": "https://gamewith.jp/monsters4/591583"
+    },
+    {
+      "name": "ゲマ",
+      "abilities": [
+        {
+          "name": "シビー",
+          "points": 10
+        },
+        {
+          "name": "マグマ",
+          "points": 20
+        },
+        {
+          "name": "まじん斬り",
+          "points": 30
+        },
+        {
+          "name": "やけつく息",
+          "points": 50
+        },
+        {
+          "name": "シビリーニョ",
+          "points": 70
+        },
+        {
+          "name": "かしこさ+16",
+          "points": 85
+        },
+        {
+          "name": "メラガイアー",
+          "points": 100
+        },
+        {
+          "name": "自動HP回復",
+          "points": 120
+        },
+        {
+          "name": "マホカンタ",
+          "points": 150
+        },
+        {
+          "name": "絶対零度",
+          "points": 200
+        }
+      ],
+      "maxPoints": 200,
+      "recipes": [],
+      "evolvesTo": [],
+      "sourceUrl": "https://gamewith.jp/monsters4/591582"
+    },
+    {
+      "name": "ゴッドブレス",
+      "abilities": [
+        {
+          "name": "まぶしい光",
+          "points": 10
+        },
+        {
+          "name": "あまい息",
+          "points": 20
+        },
+        {
+          "name": "息をすいこむ",
+          "points": 30
+        },
+        {
+          "name": "ひかりの息",
+          "points": 50
+        },
+        {
+          "name": "かがやく息",
+          "points": 75
+        },
+        {
+          "name": "サンドブレス",
+          "points": 100
+        },
+        {
+          "name": "絶対零度",
+          "points": 150
+        },
+        {
+          "name": "ひかりのはどう",
+          "points": 200
+        }
+      ],
+      "maxPoints": 200,
+      "recipes": [],
+      "evolvesTo": [],
+      "sourceUrl": "https://gamewith.jp/monsters4/591347"
+    },
+    {
+      "name": "シドー",
+      "abilities": [
+        {
+          "name": "ねむりこうげき",
+          "points": 10
+        },
+        {
+          "name": "スクルト",
+          "points": 20
+        },
+        {
+          "name": "ルカナン",
+          "points": 30
+        },
+        {
+          "name": "攻撃力+8",
+          "points": 50
+        },
+        {
+          "name": "守備力+16",
+          "points": 70
+        },
+        {
+          "name": "ベホイム",
+          "points": 85
+        },
+        {
+          "name": "ドルマドン",
+          "points": 100
+        },
+        {
+          "name": "ジゴスパーク",
+          "points": 120
+        },
+        {
+          "name": "煉獄火炎",
+          "points": 150
+        },
+        {
+          "name": "やみのはどう",
+          "points": 200
+        }
+      ],
+      "maxPoints": 200,
+      "recipes": [],
+      "evolvesTo": [],
+      "sourceUrl": "https://gamewith.jp/monsters4/591581"
+    },
+    {
+      "name": "ディザスター",
+      "abilities": [
+        {
+          "name": "流星",
+          "points": 10
+        },
+        {
+          "name": "火炎竜",
+          "points": 20
+        },
+        {
+          "name": "つなみ",
+          "points": 30
+        },
+        {
+          "name": "がんせきおとし",
+          "points": 50
+        },
+        {
+          "name": "トルネード",
+          "points": 75
+        },
+        {
+          "name": "ジゴスパーク",
+          "points": 100
+        },
+        {
+          "name": "ビッグバン",
+          "points": 150
+        },
+        {
+          "name": "アビスハンド",
+          "points": 200
+        }
+      ],
+      "maxPoints": 200,
+      "recipes": [],
+      "evolvesTo": [],
+      "sourceUrl": "https://gamewith.jp/monsters4/591580"
+    },
+    {
+      "name": "デスタムーア",
+      "abilities": [
+        {
+          "name": "しっぷうづき",
+          "points": 10
+        },
+        {
+          "name": "こごえる吹雪",
+          "points": 20
+        },
+        {
+          "name": "だいぼうぎょ",
+          "points": 30
+        },
+        {
+          "name": "バイキルト",
+          "points": 50
+        },
+        {
+          "name": "メラゾーマ",
+          "points": 70
+        },
+        {
+          "name": "めいそう",
+          "points": 85
+        },
+        {
+          "name": "イオナズン",
+          "points": 100
+        },
+        {
+          "name": "マホカンタ",
+          "points": 120
+        },
+        {
+          "name": "いてつくはどう",
+          "points": 150
+        },
+        {
+          "name": "マダンテ",
+          "points": 200
+        }
+      ],
+      "maxPoints": 200,
+      "recipes": [],
+      "evolvesTo": [],
+      "sourceUrl": "https://gamewith.jp/monsters4/591579"
+    },
+    {
+      "name": "ドルマゲス",
+      "abilities": [
+        {
+          "name": "しんくうは",
+          "points": 10
+        },
+        {
+          "name": "おたけび",
+          "points": 20
+        },
+        {
+          "name": "ベホマラー",
+          "points": 30
+        },
+        {
+          "name": "かしこさ+16",
+          "points": 50
+        },
+        {
+          "name": "マヒャド",
+          "points": 70
+        },
+        {
+          "name": "ベギラゴン",
+          "points": 85
+        },
+        {
+          "name": "がんせきおとし",
+          "points": 100
+        },
+        {
+          "name": "ザバトローム",
+          "points": 120
+        },
+        {
+          "name": "煉獄火炎",
+          "points": 150
+        },
+        {
+          "name": "いてつくはどう",
+          "points": 200
+        }
+      ],
+      "maxPoints": 200,
+      "recipes": [],
+      "evolvesTo": [],
+      "sourceUrl": "https://gamewith.jp/monsters4/591578"
+    },
+    {
+      "name": "ハーゴン",
+      "abilities": [
+        {
+          "name": "ラリホー",
+          "points": 10
+        },
+        {
+          "name": "ベギラゴン",
+          "points": 20
+        },
+        {
+          "name": "あまい息",
+          "points": 30
+        },
+        {
+          "name": "ベホイム",
+          "points": 50
+        },
+        {
+          "name": "かしこさ+8",
+          "points": 70
+        },
+        {
+          "name": "かしこさ+16",
+          "points": 85
+        },
+        {
+          "name": "ザオラル",
+          "points": 100
+        },
+        {
+          "name": "ベホマラー",
+          "points": 120
+        },
+        {
+          "name": "イオグランデ",
+          "points": 150
+        },
+        {
+          "name": "煉獄火炎",
+          "points": 200
+        }
+      ],
+      "maxPoints": 200,
+      "recipes": [],
+      "evolvesTo": [],
+      "sourceUrl": "https://gamewith.jp/monsters4/591577"
+    },
+    {
+      "name": "バラモス",
+      "abilities": [
+        {
+          "name": "メダパニ",
+          "points": 10
+        },
+        {
+          "name": "メラゾーマ",
+          "points": 20
+        },
+        {
+          "name": "かしこさ+16",
+          "points": 30
+        },
+        {
+          "name": "がんせきおとし",
+          "points": 50
+        },
+        {
+          "name": "メダパーニャ",
+          "points": 70
+        },
+        {
+          "name": "ジゴスパーク",
+          "points": 85
+        },
+        {
+          "name": "イオグランデ",
+          "points": 100
+        },
+        {
+          "name": "自動HP回復",
+          "points": 120
+        },
+        {
+          "name": "煉獄火炎",
+          "points": 150
+        },
+        {
+          "name": "いてつくはどう",
+          "points": 200
+        }
+      ],
+      "maxPoints": 200,
+      "recipes": [],
+      "evolvesTo": [],
+      "sourceUrl": "https://gamewith.jp/monsters4/591576"
+    },
+    {
+      "name": "ムドー",
+      "abilities": [
+        {
+          "name": "ルカナン",
+          "points": 10
+        },
+        {
+          "name": "どくの息",
+          "points": 20
+        },
+        {
+          "name": "かしこさ+8",
+          "points": 30
+        },
+        {
+          "name": "まぶしい光",
+          "points": 50
+        },
+        {
+          "name": "いなずま",
+          "points": 70
+        },
+        {
+          "name": "かしこさ+16",
+          "points": 85
+        },
+        {
+          "name": "はかいのひとみ",
+          "points": 100
+        },
+        {
+          "name": "ジゴデイン",
+          "points": 120
+        },
+        {
+          "name": "最大MP+16",
+          "points": 150
+        },
+        {
+          "name": "絶対零度",
+          "points": 200
+        }
+      ],
+      "maxPoints": 200,
+      "recipes": [],
+      "evolvesTo": [],
+      "sourceUrl": "https://gamewith.jp/monsters4/591575"
+    },
+    {
+      "name": "ヴェノム",
+      "abilities": [
+        {
+          "name": "どくこうげき",
+          "points": 3
+        },
+        {
+          "name": "マヌーサ",
+          "points": 10
+        },
+        {
+          "name": "どくの息",
+          "points": 20
+        },
+        {
+          "name": "ひゃくれつなめ",
+          "points": 30
+        },
+        {
+          "name": "アサシンアタック",
+          "points": 50
+        },
+        {
+          "name": "邪悪なひかり",
+          "points": 70
+        },
+        {
+          "name": "やけつく息",
+          "points": 85
+        },
+        {
+          "name": "おぞましいおたけび",
+          "points": 100
+        },
+        {
+          "name": "やみの息",
+          "points": 120
+        }
+      ],
+      "maxPoints": 120,
+      "recipes": [],
+      "evolvesTo": [],
+      "sourceUrl": "https://gamewith.jp/monsters4/591574"
+    },
+    {
+      "name": "大魔王ウルノーガ",
+      "abilities": [
+        {
+          "name": "マヒャド",
+          "points": 10
+        },
+        {
+          "name": "邪悪なひかり",
+          "points": 20
+        },
+        {
+          "name": "おぞましいおたけび",
+          "points": 30
+        },
+        {
+          "name": "かしこさ+16",
+          "points": 50
+        },
+        {
+          "name": "イオナズン",
+          "points": 70
+        },
+        {
+          "name": "シルバースパーク",
+          "points": 85
+        },
+        {
+          "name": "ギガ・マホトラ",
+          "points": 100
+        },
+        {
+          "name": "ドルマドン",
+          "points": 120
+        },
+        {
+          "name": "絶対零度",
+          "points": 150
+        },
+        {
+          "name": "いてつくはどう",
+          "points": 200
+        }
+      ],
+      "maxPoints": 200,
+      "recipes": [],
+      "evolvesTo": [],
+      "sourceUrl": "https://gamewith.jp/monsters4/591573"
+    },
+    {
+      "name": "妖魔軍王ブギー",
+      "abilities": [
+        {
+          "name": "さそう踊り",
+          "points": 10
+        },
+        {
+          "name": "みかわしきゃく",
+          "points": 20
+        },
+        {
+          "name": "ラリホーマ",
+          "points": 30
+        },
+        {
+          "name": "ねむりガード大",
+          "points": 50
+        },
+        {
+          "name": "百花繚乱",
+          "points": 70
+        },
+        {
+          "name": "メラガイアー",
+          "points": 85
+        },
+        {
+          "name": "おぞましいおたけび",
+          "points": 100
+        },
+        {
+          "name": "ギガ・マホトラ",
+          "points": 120
+        },
+        {
+          "name": "トルネード",
+          "points": 150
+        }
+      ],
+      "maxPoints": 150,
+      "recipes": [],
+      "evolvesTo": [],
+      "sourceUrl": "https://gamewith.jp/monsters4/591572"
+    },
+    {
+      "name": "守護者ラズバーン",
+      "abilities": [
+        {
+          "name": "たぎる",
+          "points": 10
+        },
+        {
+          "name": "まわしげり",
+          "points": 20
+        },
+        {
+          "name": "必中拳",
+          "points": 30
+        },
+        {
+          "name": "メラガイアー",
+          "points": 50
+        },
+        {
+          "name": "ゴールドフィンガー",
+          "points": 70
+        },
+        {
+          "name": "守備力+8",
+          "points": 85
+        },
+        {
+          "name": "煉獄火炎",
+          "points": 100
+        },
+        {
+          "name": "攻撃力+12",
+          "points": 120
+        },
+        {
+          "name": "いてつくはどう",
+          "points": 150
+        },
+        {
+          "name": "ひかりのはどう",
+          "points": 200
+        }
+      ],
+      "maxPoints": 200,
+      "recipes": [],
+      "evolvesTo": [],
+      "sourceUrl": "https://gamewith.jp/monsters4/591571"
+    },
+    {
+      "name": "屍騎軍王ゾルデ",
+      "abilities": [
+        {
+          "name": "バイキルト",
+          "points": 10
+        },
+        {
+          "name": "ルカナン",
+          "points": 20
+        },
+        {
+          "name": "はやぶさ斬り",
+          "points": 30
+        },
+        {
+          "name": "キングダムソード",
+          "points": 50
+        },
+        {
+          "name": "フリーズブレード",
+          "points": 70
+        },
+        {
+          "name": "ドルマドン",
+          "points": 85
+        },
+        {
+          "name": "闇ガード大",
+          "points": 100
+        },
+        {
+          "name": "幻惑ガード大",
+          "points": 120
+        },
+        {
+          "name": "ダークブレイク",
+          "points": 150
+        }
+      ],
+      "maxPoints": 150,
+      "recipes": [],
+      "evolvesTo": [],
+      "sourceUrl": "https://gamewith.jp/monsters4/591570"
+    },
+    {
+      "name": "暗黒神ラプソーン",
+      "abilities": [
+        {
+          "name": "はげしい炎",
+          "points": 10
+        },
+        {
+          "name": "まぶしい光",
+          "points": 20
+        },
+        {
+          "name": "流星",
+          "points": 30
+        },
+        {
+          "name": "めいそう",
+          "points": 50
+        },
+        {
+          "name": "かがやく息",
+          "points": 70
+        },
+        {
+          "name": "メラガイアー",
+          "points": 85
+        },
+        {
+          "name": "邪悪なひかり",
+          "points": 100
+        },
+        {
+          "name": "イオグランデ",
+          "points": 120
+        },
+        {
+          "name": "いてつくはどう",
+          "points": 150
+        },
+        {
+          "name": "マダンテ",
+          "points": 200
+        }
+      ],
+      "maxPoints": 200,
+      "recipes": [],
+      "evolvesTo": [],
+      "sourceUrl": "https://gamewith.jp/monsters4/591569"
     },
     {
       "name": "死の誘い",
@@ -9321,7 +10220,105 @@
       "maxPoints": 150,
       "recipes": [],
       "evolvesTo": [],
-      "sourceUrl": "https://gamewith.jp/monsters4/563338"
+      "sourceUrl": "https://gamewith.jp/monsters4/591568"
+    },
+    {
+      "name": "水兵",
+      "abilities": [
+        {
+          "name": "ひょうけつ斬り",
+          "points": 3
+        },
+        {
+          "name": "ザバラ",
+          "points": 10
+        },
+        {
+          "name": "ベホイミ",
+          "points": 20
+        },
+        {
+          "name": "最大MP+8",
+          "points": 30
+        },
+        {
+          "name": "ザバラーン",
+          "points": 50
+        },
+        {
+          "name": "アンカーナックル",
+          "points": 70
+        },
+        {
+          "name": "ベホイム",
+          "points": 85
+        },
+        {
+          "name": "海波斬",
+          "points": 100
+        },
+        {
+          "name": "つなみ",
+          "points": 120
+        },
+        {
+          "name": "ザバトローム",
+          "points": 150
+        }
+      ],
+      "maxPoints": 150,
+      "recipes": [],
+      "evolvesTo": [],
+      "sourceUrl": "https://gamewith.jp/monsters4/591567"
+    },
+    {
+      "name": "神聖",
+      "abilities": [
+        {
+          "name": "ミラクルソード",
+          "points": 3
+        },
+        {
+          "name": "ベホイミ",
+          "points": 10
+        },
+        {
+          "name": "最大MP+16",
+          "points": 20
+        },
+        {
+          "name": "ライデイン",
+          "points": 30
+        },
+        {
+          "name": "キラキラポーン",
+          "points": 50
+        },
+        {
+          "name": "ベホマラー",
+          "points": 70
+        },
+        {
+          "name": "リザオラル",
+          "points": 85
+        },
+        {
+          "name": "ゴッドスマッシュ",
+          "points": 100
+        },
+        {
+          "name": "ギガデイン",
+          "points": 120
+        },
+        {
+          "name": "ひかりのはどう",
+          "points": 150
+        }
+      ],
+      "maxPoints": 150,
+      "recipes": [],
+      "evolvesTo": [],
+      "sourceUrl": "https://gamewith.jp/monsters4/591566"
     },
     {
       "name": "絶望",
@@ -9370,7 +10367,52 @@
       "maxPoints": 200,
       "recipes": [],
       "evolvesTo": [],
-      "sourceUrl": "https://gamewith.jp/monsters4/563338"
+      "sourceUrl": "https://gamewith.jp/monsters4/591565"
+    },
+    {
+      "name": "覇海軍王ジャコラ",
+      "abilities": [
+        {
+          "name": "ボミオス",
+          "points": 10
+        },
+        {
+          "name": "水ガード大",
+          "points": 20
+        },
+        {
+          "name": "幻惑ガード大",
+          "points": 30
+        },
+        {
+          "name": "海波斬",
+          "points": 50
+        },
+        {
+          "name": "つなみ",
+          "points": 70
+        },
+        {
+          "name": "息をすいこむ",
+          "points": 85
+        },
+        {
+          "name": "しゃくねつ",
+          "points": 100
+        },
+        {
+          "name": "絶対零度",
+          "points": 120
+        },
+        {
+          "name": "メイルストロム",
+          "points": 150
+        }
+      ],
+      "maxPoints": 150,
+      "recipes": [],
+      "evolvesTo": [],
+      "sourceUrl": "https://gamewith.jp/monsters4/591564"
     },
     {
       "name": "賢者",
@@ -9419,7 +10461,97 @@
       "maxPoints": 200,
       "recipes": [],
       "evolvesTo": [],
-      "sourceUrl": "https://gamewith.jp/monsters4/563338"
+      "sourceUrl": "https://gamewith.jp/monsters4/591348"
+    },
+    {
+      "name": "邪竜軍王ガリンガ",
+      "abilities": [
+        {
+          "name": "マヒャデドス",
+          "points": 10
+        },
+        {
+          "name": "はやぶさ斬り",
+          "points": 20
+        },
+        {
+          "name": "灼熱斬",
+          "points": 30
+        },
+        {
+          "name": "氷結ガード大",
+          "points": 50
+        },
+        {
+          "name": "ギガブレイク",
+          "points": 70
+        },
+        {
+          "name": "弱体化ガード大",
+          "points": 85
+        },
+        {
+          "name": "ビッグバン",
+          "points": 100
+        },
+        {
+          "name": "絶対零度",
+          "points": 120
+        },
+        {
+          "name": "いてつくはどう",
+          "points": 150
+        }
+      ],
+      "maxPoints": 150,
+      "recipes": [],
+      "evolvesTo": [],
+      "sourceUrl": "https://gamewith.jp/monsters4/591563"
+    },
+    {
+      "name": "鉄鬼軍王キラゴルド",
+      "abilities": [
+        {
+          "name": "ピオリム",
+          "points": 10
+        },
+        {
+          "name": "スクルト",
+          "points": 20
+        },
+        {
+          "name": "ばくれつけん",
+          "points": 30
+        },
+        {
+          "name": "バイキルト",
+          "points": 50
+        },
+        {
+          "name": "アンカーナックル",
+          "points": 70
+        },
+        {
+          "name": "ゴールドフィンガー",
+          "points": 85
+        },
+        {
+          "name": "光ガード大",
+          "points": 100
+        },
+        {
+          "name": "こんらんガード大",
+          "points": 120
+        },
+        {
+          "name": "ゴッドスマッシュ",
+          "points": 150
+        }
+      ],
+      "maxPoints": 150,
+      "recipes": [],
+      "evolvesTo": [],
+      "sourceUrl": "https://gamewith.jp/monsters4/591562"
     },
     {
       "name": "闇討ち",
@@ -9464,7 +10596,342 @@
       "maxPoints": 120,
       "recipes": [],
       "evolvesTo": [],
-      "sourceUrl": "https://gamewith.jp/monsters4/563338"
+      "sourceUrl": "https://gamewith.jp/monsters4/591561"
+    },
+    {
+      "name": "魔戦士ルギウス",
+      "abilities": [
+        {
+          "name": "ギガスラッシュ",
+          "points": 10
+        },
+        {
+          "name": "弱体化ガード大",
+          "points": 20
+        },
+        {
+          "name": "息をすいこむ",
+          "points": 30
+        },
+        {
+          "name": "かがやく息",
+          "points": 50
+        },
+        {
+          "name": "キングダムソード",
+          "points": 70
+        },
+        {
+          "name": "どくガード大",
+          "points": 85
+        },
+        {
+          "name": "魔神乱打",
+          "points": 100
+        },
+        {
+          "name": "煉獄火炎",
+          "points": 120
+        },
+        {
+          "name": "ギガクロスブレイク",
+          "points": 150
+        }
+      ],
+      "maxPoints": 150,
+      "recipes": [],
+      "evolvesTo": [],
+      "sourceUrl": "https://gamewith.jp/monsters4/591560"
+    },
+    {
+      "name": "魔軍司令ホメロス",
+      "abilities": [
+        {
+          "name": "ばくれつけん",
+          "points": 10
+        },
+        {
+          "name": "せいけんづき",
+          "points": 20
+        },
+        {
+          "name": "マホトーン",
+          "points": 30
+        },
+        {
+          "name": "かしこさ+8",
+          "points": 50
+        },
+        {
+          "name": "シルバースパーク",
+          "points": 70
+        },
+        {
+          "name": "暗黒斬",
+          "points": 85
+        },
+        {
+          "name": "かしこさ+16",
+          "points": 100
+        },
+        {
+          "name": "ぎゃくふう",
+          "points": 120
+        },
+        {
+          "name": "黒くかがやく炎",
+          "points": 150
+        },
+        {
+          "name": "やみのはどう",
+          "points": 200
+        }
+      ],
+      "maxPoints": 200,
+      "recipes": [],
+      "evolvesTo": [],
+      "sourceUrl": "https://gamewith.jp/monsters4/591559"
+    },
+    {
+      "name": "はくりゅうおう",
+      "abilities": [
+        {
+          "name": "ライデイン",
+          "points": 10
+        },
+        {
+          "name": "ベホマラー",
+          "points": 20
+        },
+        {
+          "name": "ギガスラッシュ",
+          "points": 30
+        },
+        {
+          "name": "ギガデイン",
+          "points": 50
+        },
+        {
+          "name": "グランドクロス",
+          "points": 70
+        },
+        {
+          "name": "電撃ガード大",
+          "points": 85
+        },
+        {
+          "name": "ギガブレイク",
+          "points": 100
+        },
+        {
+          "name": "ベホマズン",
+          "points": 120
+        },
+        {
+          "name": "絶対零度",
+          "points": 150
+        }
+      ],
+      "maxPoints": 150,
+      "recipes": [],
+      "evolvesTo": [],
+      "sourceUrl": "https://gamewith.jp/monsters4/591558"
+    },
+    {
+      "name": "グレイナル",
+      "abilities": [
+        {
+          "name": "マグマ",
+          "points": 10
+        },
+        {
+          "name": "ひかりの息",
+          "points": 20
+        },
+        {
+          "name": "おぞましいおたけび",
+          "points": 30
+        },
+        {
+          "name": "攻撃力+8",
+          "points": 50
+        },
+        {
+          "name": "ジゴデイン",
+          "points": 70
+        },
+        {
+          "name": "ギガ・マホトラ",
+          "points": 85
+        },
+        {
+          "name": "攻撃力+12",
+          "points": 100
+        },
+        {
+          "name": "煉獄火炎",
+          "points": 120
+        },
+        {
+          "name": "ひかりのはどう",
+          "points": 150
+        },
+        {
+          "name": "マダンテ",
+          "points": 200
+        }
+      ],
+      "maxPoints": 200,
+      "recipes": [],
+      "evolvesTo": [],
+      "sourceUrl": "https://gamewith.jp/monsters4/591557"
+    },
+    {
+      "name": "冥獣王ネルゲル",
+      "abilities": [
+        {
+          "name": "まわしげり",
+          "points": 10
+        },
+        {
+          "name": "バイキルト",
+          "points": 20
+        },
+        {
+          "name": "流星",
+          "points": 30
+        },
+        {
+          "name": "めいそう",
+          "points": 50
+        },
+        {
+          "name": "攻撃力+12",
+          "points": 70
+        },
+        {
+          "name": "メラガイアー",
+          "points": 85
+        },
+        {
+          "name": "ドルマドン",
+          "points": 100
+        },
+        {
+          "name": "マヒャデドス",
+          "points": 120
+        },
+        {
+          "name": "イオグランデ",
+          "points": 150
+        },
+        {
+          "name": "いてつくはどう",
+          "points": 200
+        }
+      ],
+      "maxPoints": 200,
+      "recipes": [],
+      "evolvesTo": [],
+      "sourceUrl": "https://gamewith.jp/monsters4/591556"
+    },
+    {
+      "name": "堕天使エルギオス",
+      "abilities": [
+        {
+          "name": "やけつく息",
+          "points": 10
+        },
+        {
+          "name": "たぎる",
+          "points": 20
+        },
+        {
+          "name": "めいそう",
+          "points": 30
+        },
+        {
+          "name": "ばくれつけん",
+          "points": 50
+        },
+        {
+          "name": "かしこさ+16",
+          "points": 70
+        },
+        {
+          "name": "ジゴスパーク",
+          "points": 85
+        },
+        {
+          "name": "黒くかがやく炎",
+          "points": 100
+        },
+        {
+          "name": "メラガイアー",
+          "points": 120
+        },
+        {
+          "name": "マダンテ",
+          "points": 150
+        },
+        {
+          "name": "絶対零度",
+          "points": 200
+        }
+      ],
+      "maxPoints": 200,
+      "recipes": [],
+      "evolvesTo": [],
+      "sourceUrl": "https://gamewith.jp/monsters4/591555"
+    },
+    {
+      "name": "闇竜バルボロス",
+      "abilities": [
+        {
+          "name": "やみの息",
+          "points": 10
+        },
+        {
+          "name": "おぞましいおたけび",
+          "points": 20
+        },
+        {
+          "name": "まわしげり",
+          "points": 30
+        },
+        {
+          "name": "ハートブレイク",
+          "points": 50
+        },
+        {
+          "name": "かしこさ+8",
+          "points": 70
+        },
+        {
+          "name": "ドルマドン",
+          "points": 85
+        },
+        {
+          "name": "黒くかがやく炎",
+          "points": 100
+        },
+        {
+          "name": "最大HP+12",
+          "points": 120
+        },
+        {
+          "name": "絶対零度",
+          "points": 150
+        },
+        {
+          "name": "やみのはどう",
+          "points": 200
+        }
+      ],
+      "maxPoints": 200,
+      "recipes": [],
+      "evolvesTo": [],
+      "sourceUrl": "https://gamewith.jp/monsters4/591554"
     },
     {
       "name": "ブオーン",
@@ -9513,7 +10980,7 @@
       "maxPoints": 200,
       "recipes": [],
       "evolvesTo": [],
-      "sourceUrl": "https://gamewith.jp/monsters4/563338"
+      "sourceUrl": "https://gamewith.jp/monsters4/591553"
     },
     {
       "name": "かたぶつ",
@@ -9558,7 +11025,203 @@
       "maxPoints": 120,
       "recipes": [],
       "evolvesTo": [],
-      "sourceUrl": "https://gamewith.jp/monsters4/563338"
+      "sourceUrl": "https://gamewith.jp/monsters4/591552"
+    },
+    {
+      "name": "邪黒鳥テペル",
+      "abilities": [
+        {
+          "name": "やみの息",
+          "points": 10
+        },
+        {
+          "name": "サンドブレス",
+          "points": 20
+        },
+        {
+          "name": "ウィングブロウ",
+          "points": 30
+        },
+        {
+          "name": "イオグランデ",
+          "points": 50
+        },
+        {
+          "name": "邪悪なひかり",
+          "points": 70
+        },
+        {
+          "name": "ギガ・マホトラ",
+          "points": 85
+        },
+        {
+          "name": "死の踊り",
+          "points": 100
+        },
+        {
+          "name": "黒くかがやく炎",
+          "points": 120
+        },
+        {
+          "name": "絶対零度",
+          "points": 150
+        },
+        {
+          "name": "やみのはどう",
+          "points": 200
+        }
+      ],
+      "maxPoints": 200,
+      "recipes": [],
+      "evolvesTo": [],
+      "sourceUrl": "https://gamewith.jp/monsters4/591551"
+    },
+    {
+      "name": "聖鳥テペル",
+      "abilities": [
+        {
+          "name": "フバーハ",
+          "points": 10
+        },
+        {
+          "name": "シャイニングボウ",
+          "points": 20
+        },
+        {
+          "name": "ベホマズン",
+          "points": 30
+        },
+        {
+          "name": "ザオリク",
+          "points": 50
+        },
+        {
+          "name": "ゴールドフィンガー",
+          "points": 70
+        },
+        {
+          "name": "メガザル",
+          "points": 85
+        },
+        {
+          "name": "百花繚乱",
+          "points": 100
+        },
+        {
+          "name": "トルネード",
+          "points": 120
+        },
+        {
+          "name": "ジゴスパーク",
+          "points": 150
+        },
+        {
+          "name": "次元の嵐",
+          "points": 200
+        }
+      ],
+      "maxPoints": 200,
+      "recipes": [],
+      "evolvesTo": [],
+      "sourceUrl": "https://gamewith.jp/monsters4/591550"
+    },
+    {
+      "name": "グルゴーマ",
+      "abilities": [
+        {
+          "name": "マホトーン",
+          "points": 10
+        },
+        {
+          "name": "ヴェレノーマ",
+          "points": 20
+        },
+        {
+          "name": "タナトスムーチョ",
+          "points": 30
+        },
+        {
+          "name": "シビリーニョ",
+          "points": 50
+        },
+        {
+          "name": "ドルマドン",
+          "points": 70
+        },
+        {
+          "name": "メイルストロム",
+          "points": 85
+        },
+        {
+          "name": "トルネード",
+          "points": 100
+        },
+        {
+          "name": "火炎竜",
+          "points": 120
+        },
+        {
+          "name": "ジバルンバ",
+          "points": 150
+        },
+        {
+          "name": "トリックボール",
+          "points": 200
+        }
+      ],
+      "maxPoints": 200,
+      "recipes": [],
+      "evolvesTo": [],
+      "sourceUrl": "https://gamewith.jp/monsters4/591549"
+    },
+    {
+      "name": "凶座長グルゴーマ",
+      "abilities": [
+        {
+          "name": "メダパーニャ",
+          "points": 10
+        },
+        {
+          "name": "やみの息",
+          "points": 20
+        },
+        {
+          "name": "ザラキ",
+          "points": 30
+        },
+        {
+          "name": "ヒュプノスムーチョ",
+          "points": 50
+        },
+        {
+          "name": "氷結のじゅばく",
+          "points": 70
+        },
+        {
+          "name": "おぞましいおたけび",
+          "points": 85
+        },
+        {
+          "name": "やみのはどう",
+          "points": 100
+        },
+        {
+          "name": "アビスハンド",
+          "points": 120
+        },
+        {
+          "name": "トリックボール",
+          "points": 150
+        },
+        {
+          "name": "凶喜乱舞",
+          "points": 200
+        }
+      ],
+      "maxPoints": 200,
+      "recipes": [],
+      "evolvesTo": [],
+      "sourceUrl": "https://gamewith.jp/monsters4/591548"
     }
   ]
 }
