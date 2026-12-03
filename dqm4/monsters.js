@@ -508,6 +508,25 @@ function renderMonsterFilters(){
         </label>
       `)
       .join('');
+  const rankSelect=document.getElementById('rankOnlyFilter');
+  const familySelect=document.getElementById('familyOnlyFilter');
+  rankSelect.innerHTML='<option value="">すべてのランク</option><option value="__multiple" disabled hidden>複数ランクを選択中</option>'+rankOrder.filter(rank=>availableRanks.has(rank)).map(rank=>`<option value="${esc(rank)}">${esc(rank)}ランクのみ</option>`).join('');
+  familySelect.innerHTML='<option value="">すべての系統</option><option value="__multiple" disabled hidden>複数系統を選択中</option>'+families.map(family=>`<option value="${esc(family)}">${esc(family)}のみ</option>`).join('');
+  syncQuickMonsterFilters();
+}
+
+function syncQuickMonsterFilters(){
+  for(const [id,container] of [['rankOnlyFilter',rankFilters],['familyOnlyFilter',familyFilters]]){
+    const values=selectedFilterValues(container);
+    document.getElementById(id).value=values.length>1?'__multiple':values[0]||'';
+  }
+}
+function setQuickMonsterFilter(container,value){
+  for(const input of container.querySelectorAll('input[type="checkbox"]')){
+    input.checked=Boolean(value)&&input.value===value;
+  }
+  syncQuickMonsterFilters();
+  render();
 }
 
 function monsterMatchesFilters(monster){
