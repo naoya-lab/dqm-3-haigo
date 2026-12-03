@@ -47,7 +47,7 @@ console.log('PASS total-view occurrence checks, undo, current/saved sync, rank s
 // Prepared parent stays available for undo; descendants and their conditions vanish.
 context.saveSavedPlans=()=>true;
 context.savedPlans=[{target:'デビルアーマー',routes:{},checked:{'デビルアーマー::0':true}}];
-checklist=context.savedMaterialChecklistHtml();assert(checklist.includes('デビルアーマー（E）'));assert(!checklist.includes('物質系'));assert(!checklist.includes('親の条件：'));
+checklist=context.savedMaterialChecklistHtml();assert(checklist.includes('デビルアーマー（E）'));assert(!checklist.includes('物質系のランク')); assert(!checklist.includes('親の条件：'));
 context.window.toggleSavedMaterial(0,'デビルアーマー::0','デビルアーマー',false);assert(context.savedMaterialChecklistHtml().includes('物質系'));
 // Route changes sync without another save, and invalidate only descendants.
 context.planState={target:'ルート切替テスト',routes:{},checked:{'ルート切替テスト::0.0':true,unrelated:true},materialRanks:{'ルート切替テスト::0.0':'E'},minRankEnabled:false,minRank:'D'};

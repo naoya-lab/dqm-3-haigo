@@ -262,6 +262,7 @@ function planNodeHtml(node,depth=0){
             : ''
         }
 
+        ${planFamilyBadgeHtml(node)}
         ${node.generic&&node.name.endsWith('系')?materialRankSelectHtml(node):''}
         ${acquiredMonsters.has(node.name) ? '<span class="mini-badge acquired-badge">✓ 入手済み</span>' : ''}
         ${manualChecked && !autoChecked ? '<span class="mini-badge manual-check-badge">✓ 作成済み</span>' : ''}
@@ -1098,7 +1099,7 @@ function savedMaterialChecklistHtml(){
       const ranks=node.children.map(child=>saved.materialRanks?.[child.key]||child.defaultMaterialRank||child.monster?.rank||'');
       const satisfied=required&&ranks.some(value=>value&&(required[2]==='以上'?PLAN_RANK_ORDER[value]>=PLAN_RANK_ORDER[required[1]]:required[2]==='以下'?PLAN_RANK_ORDER[value]<=PLAN_RANK_ORDER[required[1]]:value===required[1]));
       const assessment=required?(satisfied?' ✓ 選択ランクで条件達成':ranks.every(Boolean)?' ⚠ 選択ランクでは条件を満たしません':' ／ 親のランクを選んでください'):'';
-      return `<div id="${esc(materialProgressRowId(index,node.key))}" class="material-progress-row" style="margin-left:${Math.min(depth,5)*12}px"><label><input type="checkbox" ${checked||auto?'checked':''} ${auto?'disabled':''} onchange='toggleSavedMaterial(${index},${JSON.stringify(node.key)},${JSON.stringify(node.name)},this.checked)'> ${esc(node.name)}${node.monster?.rank?'（'+esc(node.monster.rank)+'）':''} ${checked?'✓ 入手・作成済み':''}</label> ${select}${condition&&!checked&&!auto?`<div class="small">親の条件：${esc(condition)}${esc(assessment)}</div>`:''}</div>`+(!checked&&!auto?node.children.map(child=>row(child,depth+1)).join(''):'');
+      return `<div id="${esc(materialProgressRowId(index,node.key))}" class="material-progress-row" style="margin-left:${Math.min(depth,5)*12}px"><label><input type="checkbox" ${checked||auto?'checked':''} ${auto?'disabled':''} onchange='toggleSavedMaterial(${index},${JSON.stringify(node.key)},${JSON.stringify(node.name)},this.checked)'> ${esc(node.name)}${node.monster?.rank?'（'+esc(node.monster.rank)+'）':''} ${planFamilyBadgeHtml(node)} ${checked?'✓ 入手・作成済み':''}</label> ${select}${condition&&!checked&&!auto?`<div class="small">親の条件：${esc(condition)}${esc(assessment)}</div>`:''}</div>`+(!checked&&!auto?node.children.map(child=>row(child,depth+1)).join(''):'');
     }
     html+=`<details class="material-progress-route" open><summary>${esc(saved.target)}</summary>${row(root)}</details>`;
   });}finally{planState=original;}
@@ -1151,4 +1152,9 @@ function renderPlanSuggestions(){
   const matches=planSearchCandidates(query);
   panel.hidden=!query;
   panel.innerHTML=matches.length?`<div class="small">候補 ${matches.length}体${matches.length>30?'（先頭30体を表示。続けて入力すると絞れます）':''}</div>`+matches.slice(0,30).map(m=>`<button type="button" data-plan-candidate="${esc(m.name)}">${esc(m.name)} <span>${esc(m.rank||'')} ${esc(m.family||'')}</span></button>`).join(''):'<div class="small">該当するモンスターがいません</div>';
+}
+
+function planFamilyBadgeHtml(node){
+  const family=node.monster?.family;
+  return family?`<span class="mini-badge plan-family-badge">${esc(family)}</span>`:'';
 }
