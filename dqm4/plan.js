@@ -1143,7 +1143,7 @@ window.setPlanMaterialRank=function(key,rank){
 function planSearchCandidates(query){
   const term=norm(query);
   if(!term)return [];
-  return DB.monsters.filter(m=>norm(m.name).includes(term)||norm(m.reading).includes(term))
+  return DB.monsters.filter(m=>norm(m.name).includes(term)||norm(monsterSearchReading(m)).includes(term))
     .sort((a,b)=>searchScore(a.name,term)-searchScore(b.name,term)||a.name.localeCompare(b.name,'ja'));
 }
 function renderPlanSuggestions(){

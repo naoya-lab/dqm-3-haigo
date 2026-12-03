@@ -384,7 +384,7 @@ loadPlanPanelState();
 loadRecommendPanelState();
 
 Promise.all(['data.json','skills.json','recommendations.json','details.json','recipe_conditions.json'].map(async file=>{
-  const response=await fetch('./'+file+'?v=24',{cache:'no-store'});
+  const response=await fetch('./'+file+'?v=25',{cache:'no-store'});
   if(!response.ok)throw new Error(file);
   return response.json();
 })).then(([monsterData,skillData,recommendationData,detailData,conditionData])=>{
@@ -425,7 +425,7 @@ Promise.all(['data.json','skills.json','recommendations.json','details.json','re
 if('serviceWorker' in navigator){
   navigator.serviceWorker
     .register(
-      './sw.js?v=24'
+      './sw.js?v=25'
     )
     .catch(error=>
       console.warn(

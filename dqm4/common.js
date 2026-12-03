@@ -170,3 +170,26 @@ function recipeRankConditionHtml(recipe){
   const condition=recipeRankCondition(recipe);
   return condition?`<div class="recipe-rank-condition">親の条件：${esc(condition)}</div>`:'';
 }
+
+// Search-only aliases. Display names and saved-plan identifiers remain unchanged.
+const MONSTER_KANJI_SEARCH_WORDS={
+  '石炭':'せきたん','邪竜軍王':'じゃりゅうぐんおう','覇海軍王':'はかいぐんおう',
+  '魔戦士':'ませんし','闇竜':'あんりゅう','竜神王':'りゅうじんおう','竜王':'りゅうおう',
+  '騎兵':'きへい','枯れ':'かれ','荒野':'こうや','神獣':'しんじゅう','放浪':'ほうろう',
+  '天馬':'てんま','黒竜丸':'こくりゅうまる','心眼':'しんがん','魔犬':'まけん',
+  '鉄鬼軍王':'てっきぐんおう','童子':'どうじ','将軍':'しょうぐん','妖魔軍王':'ようまぐんおう',
+  '邪神':'じゃしん','死体':'したい','王子':'おうじ','剣士':'けんし','悪鬼丸':'あっきまる',
+  '御前':'ごぜん','暴霊':'ぼうれい','黄泉':'よみ','番人':'ばんにん','屍騎軍王':'しきぐんおう',
+  '暗黒神':'あんこくしん','凶座長':'きょうざちょう','邪黒鳥':'じゃこくちょう',
+  '守護者':'しゅごしゃ','聖鳥':'せいちょう','大魔王':'だいまおう','堕天使':'だてんし',
+  '魔軍司令':'まぐんしれい','冥獣王':'めいじゅうおう','大帝':'たいてい',
+  '神さま':'かみさま','亜種':'あしゅ','大王':'だいおう','竜':'りゅう','王':'おう','子':'こ','真':'しん'
+};
+function monsterSearchReading(monster){
+  if(monster.reading)return monster.reading;
+  let name=monster.name||'';
+  for(const [word,reading] of Object.entries(MONSTER_KANJI_SEARCH_WORDS).sort((a,b)=>b[0].length-a[0].length)){
+    name=name.split(word).join(reading);
+  }
+  return name;
+}

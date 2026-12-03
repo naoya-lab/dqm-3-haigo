@@ -619,7 +619,7 @@ function renderMonsters(){
 
     const text=[
       m.name,
-      m.reading,
+      monsterSearchReading(m),
       m.rank,
       m.family,
       m.no,

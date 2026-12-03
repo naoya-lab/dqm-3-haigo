@@ -92,3 +92,8 @@ assert.equal(context.planSearchCandidates('').length,0);assert.equal(context.pla
 context.planTarget=elements.planTarget;elements.planTarget.value='らいむ';context.renderPlanSuggestions();assert(elements.planSuggestions.innerHTML.includes('data-plan-candidate="スライム"'));assert.equal(elements.planSuggestions.hidden,false);
 elements.planTarget.value='';context.renderPlanSuggestions();assert.equal(elements.planSuggestions.hidden,true);
 console.log('PASS partial name candidates, kana/half-width normalization, empty/no-match queries, candidate display and clearing');
+
+// Kanji names remain searchable by their displayed spelling and by kana aliases.
+for(const [query,name] of [['りゅうおう','竜王'],['リュウオウ','竜王'],['せきたん','石炭つむり'],['しょうぐん','ギュメイ将軍'],['したい','くさった死体'],['りゅう','いっかく竜'],['竜王','竜王']]){assert(context.planSearchCandidates(query).some(m=>m.name===name),query);}
+assert.equal(context.monsterSearchReading({name:'竜王',reading:'登録済みの読み'}),'登録済みの読み');
+console.log('PASS kanji spelling, kana aliases, partial readings, and existing reading precedence');
