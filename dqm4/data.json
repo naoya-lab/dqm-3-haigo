@@ -1,12 +1,12 @@
 {
   "game": "DQM4",
   "status": "公開一覧の全モンスター・未公開項目は確認待ち",
-  "checkedAt": "2026-12-02",
+  "checkedAt": "2026-12-03",
   "sourceUrl": "https://gamewith.jp/monsters4/563338",
-  "listedCount": 583,
-  "currentSourceCount": 576,
+  "listedCount": 587,
+  "currentSourceCount": 580,
   "retainedCount": 7,
-  "detailCount": 573,
+  "detailCount": 580,
   "monsters": [
     {
       "id": "listed-2",
@@ -1992,7 +1992,12 @@
           "result": "たまねぎスライム"
         }
       ],
-      "locations": [],
+      "locations": [
+        {
+          "name": "タイジュ地方-リョクオー平野(昼夜)",
+          "sourceUrl": "https://gamewith.jp/monsters4/575972"
+        }
+      ],
       "talents": [
         {
           "name": "ナチュラル",
@@ -2310,7 +2315,12 @@
           "result": "ぶちスライム"
         }
       ],
-      "locations": [],
+      "locations": [
+        {
+          "name": "タイジュ地方-ネクタリア湖(昼夜)",
+          "sourceUrl": "https://gamewith.jp/monsters4/575909"
+        }
+      ],
       "talents": [
         {
           "name": "イエローソード",
@@ -2684,7 +2694,12 @@
           "result": "おにぎりスライム"
         }
       ],
-      "locations": [],
+      "locations": [
+        {
+          "name": "タイボク地方-からくり庭園(昼夜)",
+          "sourceUrl": "https://gamewith.jp/monsters4/590804"
+        }
+      ],
       "talents": [
         {
           "name": "和心",
@@ -2876,7 +2891,12 @@
           "result": "しびれくらげ"
         }
       ],
-      "locations": [],
+      "locations": [
+        {
+          "name": "ジュヒョウ地方-ガチゴチ氷河(昼夜)",
+          "sourceUrl": "https://gamewith.jp/monsters4/590935"
+        }
+      ],
       "talents": [
         {
           "name": "スタン",
@@ -2987,7 +3007,12 @@
           "result": "ストーンスライム"
         }
       ],
-      "locations": [],
+      "locations": [
+        {
+          "name": "タイボク地方-シデン棚田(昼夜)",
+          "sourceUrl": "https://gamewith.jp/monsters4/591444"
+        }
+      ],
       "talents": [
         {
           "name": "地の心",
@@ -3098,7 +3123,16 @@
           "result": "スピンスライム"
         }
       ],
-      "locations": [],
+      "locations": [
+        {
+          "name": "ジュヒョウ地方-シバレル雪原(昼夜)",
+          "sourceUrl": "https://gamewith.jp/monsters4/591429"
+        },
+        {
+          "name": "ジュヒョウ地方-ゴウセツ岳(昼夜)",
+          "sourceUrl": "https://gamewith.jp/monsters4/591429"
+        }
+      ],
       "talents": [
         {
           "name": "きりきり舞",
@@ -3259,7 +3293,32 @@
           "result": "ダークスライム"
         }
       ],
-      "locations": [],
+      "locations": [
+        {
+          "name": "タイジュ地方-愁嘆の魔巣_2階(昼夜)",
+          "sourceUrl": "https://gamewith.jp/monsters4/590884"
+        },
+        {
+          "name": "タイジュ地方-愁嘆の魔巣_3階(昼夜)",
+          "sourceUrl": "https://gamewith.jp/monsters4/590884"
+        },
+        {
+          "name": "タイジュ地方-愁嘆の魔巣_5階(昼夜)",
+          "sourceUrl": "https://gamewith.jp/monsters4/590884"
+        },
+        {
+          "name": "タイジュ地方-愁嘆の魔巣_6階(昼夜)",
+          "sourceUrl": "https://gamewith.jp/monsters4/590884"
+        },
+        {
+          "name": "タイジュ地方-愁嘆の魔巣_8階(昼夜)",
+          "sourceUrl": "https://gamewith.jp/monsters4/590884"
+        },
+        {
+          "name": "タイジュ地方-愁嘆の魔巣_12階(昼夜)",
+          "sourceUrl": "https://gamewith.jp/monsters4/590884"
+        }
+      ],
       "talents": [
         {
           "name": "いたずら",
@@ -3380,7 +3439,16 @@
           "result": "トマトマーレ"
         }
       ],
-      "locations": [],
+      "locations": [
+        {
+          "name": "タイジュ地方-ネクタリア湖(昼夜)",
+          "sourceUrl": "https://gamewith.jp/monsters4/590817"
+        },
+        {
+          "name": "タイジュ地方-豊作の神殿_1階(昼夜)",
+          "sourceUrl": "https://gamewith.jp/monsters4/590817"
+        }
+      ],
       "talents": [
         {
           "name": "ナチュラル",
@@ -3469,6 +3537,22 @@
         },
         {
           "name": "タイボク地方-シデン棚田(昼夜)",
+          "sourceUrl": "https://gamewith.jp/monsters4/590797"
+        },
+        {
+          "name": "タイボク地方-からくり庭園(昼夜)",
+          "sourceUrl": "https://gamewith.jp/monsters4/590797"
+        },
+        {
+          "name": "ジュヒョウ地方-ガチゴチ氷河(昼夜)",
+          "sourceUrl": "https://gamewith.jp/monsters4/590797"
+        },
+        {
+          "name": "ジュヒョウ地方-シバレル雪原(昼夜)",
+          "sourceUrl": "https://gamewith.jp/monsters4/590797"
+        },
+        {
+          "name": "タイジュ地方-リョクオー平野(昼夜)",
           "sourceUrl": "https://gamewith.jp/monsters4/590797"
         }
       ],
@@ -3867,7 +3951,12 @@
           "result": "スライムファング"
         }
       ],
-      "locations": [],
+      "locations": [
+        {
+          "name": "タイジュ地方-もぎもぎ台地(昼夜)",
+          "sourceUrl": "https://gamewith.jp/monsters4/590929"
+        }
+      ],
       "talents": [
         {
           "name": "パワぷる",
@@ -3988,7 +4077,12 @@
           "result": "スライムブレス"
         }
       ],
-      "locations": [],
+      "locations": [
+        {
+          "name": "ジュヒョウ地方-ゴウセツ岳(夜)",
+          "sourceUrl": "https://gamewith.jp/monsters4/591236"
+        }
+      ],
       "talents": [
         {
           "name": "息吹",
@@ -4079,7 +4173,28 @@
           "result": "スライムボーグ"
         }
       ],
-      "locations": [],
+      "locations": [
+        {
+          "name": "タイジュ地方-愁嘆の魔巣_10階(昼夜)",
+          "sourceUrl": "https://gamewith.jp/monsters4/591249"
+        },
+        {
+          "name": "タイジュ地方-愁嘆の魔巣_11階(昼夜)",
+          "sourceUrl": "https://gamewith.jp/monsters4/591249"
+        },
+        {
+          "name": "タイジュ地方-愁嘆の魔巣_12階(昼夜)",
+          "sourceUrl": "https://gamewith.jp/monsters4/591249"
+        },
+        {
+          "name": "タイジュ地方-愁嘆の魔巣_14階(昼夜)",
+          "sourceUrl": "https://gamewith.jp/monsters4/591249"
+        },
+        {
+          "name": "タイジュ地方-愁嘆の魔巣_15階(昼夜)",
+          "sourceUrl": "https://gamewith.jp/monsters4/591249"
+        }
+      ],
       "talents": [
         {
           "name": "スパークル",
@@ -4170,7 +4285,20 @@
           "result": "スラッピー"
         }
       ],
-      "locations": [],
+      "locations": [
+        {
+          "name": "タイボク地方-ヒガンノ竹林(昼夜/タケノコ限定)",
+          "sourceUrl": "https://gamewith.jp/monsters4/591457"
+        },
+        {
+          "name": "タイボク地方-シデン棚田(昼夜/地蔵限定)",
+          "sourceUrl": "https://gamewith.jp/monsters4/591457"
+        },
+        {
+          "name": "タイボク地方-からくり庭園(昼夜/地蔵限定)",
+          "sourceUrl": "https://gamewith.jp/monsters4/591457"
+        }
+      ],
       "talents": [
         {
           "name": "パワぷる",
@@ -4354,7 +4482,12 @@
           "result": "つららスライム"
         }
       ],
-      "locations": [],
+      "locations": [
+        {
+          "name": "ジュヒョウ地方-ガチゴチ氷河(昼夜)",
+          "sourceUrl": "https://gamewith.jp/monsters4/591413"
+        }
+      ],
       "talents": [
         {
           "name": "吹雪",
@@ -4475,7 +4608,16 @@
           "result": "ピエロスライム"
         }
       ],
-      "locations": [],
+      "locations": [
+        {
+          "name": "ジュヒョウ地方-わざわいの塔_2階(昼夜)",
+          "sourceUrl": "https://gamewith.jp/monsters4/591467"
+        },
+        {
+          "name": "ジュヒョウ地方-わざわいの塔_3階(昼夜)",
+          "sourceUrl": "https://gamewith.jp/monsters4/591467"
+        }
+      ],
       "talents": [
         {
           "name": "ポップスター",
@@ -4940,7 +5082,16 @@
           "result": "スライムフェアリー"
         }
       ],
-      "locations": [],
+      "locations": [
+        {
+          "name": "タイジュ地方-パインパレス_上層(昼夜)",
+          "sourceUrl": "https://gamewith.jp/monsters4/591506"
+        },
+        {
+          "name": "タイジュ地方-パインパレス_下層(昼夜)",
+          "sourceUrl": "https://gamewith.jp/monsters4/591506"
+        }
+      ],
       "talents": [
         {
           "name": "全体回復",
@@ -5187,7 +5338,19 @@
           "sourceUrl": "https://gamewith.jp/monsters4/590796"
         },
         {
+          "name": "ジュヒョウ地方-シバレル雪原(昼夜)",
+          "sourceUrl": "https://gamewith.jp/monsters4/590796"
+        },
+        {
           "name": "ジュヒョウ地方-ゴウセツ岳(昼夜)",
+          "sourceUrl": "https://gamewith.jp/monsters4/590796"
+        },
+        {
+          "name": "タイジュ地方-ネクタリア湖(昼夜)",
+          "sourceUrl": "https://gamewith.jp/monsters4/590796"
+        },
+        {
+          "name": "タイジュ地方-もぎもぎ台地(昼夜)",
           "sourceUrl": "https://gamewith.jp/monsters4/590796"
         }
       ],
@@ -5374,7 +5537,12 @@
           "result": "ぶちキング"
         }
       ],
-      "locations": [],
+      "locations": [
+        {
+          "name": "タイジュ地方-ネクタリア湖(昼夜)",
+          "sourceUrl": "https://gamewith.jp/monsters4/591414"
+        }
+      ],
       "talents": [
         {
           "name": "ワイルド",
@@ -5920,7 +6088,12 @@
           "result": "スライムジェネラル"
         }
       ],
-      "locations": [],
+      "locations": [
+        {
+          "name": "タイジュ地方-ネクタリア湖(昼夜/強敵)",
+          "sourceUrl": "https://gamewith.jp/monsters4/591430"
+        }
+      ],
       "talents": [
         {
           "name": "ジェネラル",
@@ -6356,7 +6529,20 @@
           "result": "メタルキング"
         }
       ],
-      "locations": [],
+      "locations": [
+        {
+          "name": "タイジュ地方-リョクオー平野(昼夜)",
+          "sourceUrl": "https://gamewith.jp/monsters4/590816"
+        },
+        {
+          "name": "タイジュ地方-ネクタリア湖(昼夜)",
+          "sourceUrl": "https://gamewith.jp/monsters4/590816"
+        },
+        {
+          "name": "タイジュ地方-もぎもぎ台地(昼夜)",
+          "sourceUrl": "https://gamewith.jp/monsters4/590816"
+        }
+      ],
       "talents": [
         {
           "name": "王道",
@@ -7190,7 +7376,20 @@
           "result": "とさかへび"
         }
       ],
-      "locations": [],
+      "locations": [
+        {
+          "name": "タイジュ地方-リョクオー平野(昼)",
+          "sourceUrl": "https://gamewith.jp/monsters4/575977"
+        },
+        {
+          "name": "タイジュ地方-ネクタリア湖(昼)",
+          "sourceUrl": "https://gamewith.jp/monsters4/575977"
+        },
+        {
+          "name": "タイジュ地方-もぎもぎ台地(昼)",
+          "sourceUrl": "https://gamewith.jp/monsters4/575977"
+        }
+      ],
       "talents": [
         {
           "name": "ダウナー",
@@ -8777,7 +8976,7 @@
             "おどるほうせき"
           ],
           "result": "ギガントヒルズ",
-          "sourceUrl": "https://gamewith.jp/monsters4/576115",
+          "sourceUrl": "https://gamewith.jp/monsters4/591758",
           "note": "デンデン竜×おどるほうせき"
         },
         {
@@ -9210,18 +9409,14 @@
             "おどるほうせき"
           ],
           "note": "デンデン竜×おどるほうせき",
-          "sourceUrl": "https://gamewith.jp/monsters4/576115",
+          "sourceUrl": "https://gamewith.jp/monsters4/591758",
           "result": "ギガントヒルズ"
         }
       ],
       "locations": [
         {
           "name": "カレキ地方-カラット荒野(昼夜/強敵)",
-          "sourceUrl": "https://gamewith.jp/monsters4/576115"
-        },
-        {
-          "name": "※体験版ではスカウト不可",
-          "sourceUrl": "https://gamewith.jp/monsters4/576115"
+          "sourceUrl": "https://gamewith.jp/monsters4/591758"
         }
       ],
       "talents": [
@@ -9270,7 +9465,7 @@
         ]
       },
       "eggs": [],
-      "sourceUrl": "https://gamewith.jp/monsters4/576115",
+      "sourceUrl": "https://gamewith.jp/monsters4/591758",
       "dataStatus": "details",
       "nameStatus": "",
       "stats": {
@@ -9781,7 +9976,12 @@
           "result": "ベビーニュート"
         }
       ],
-      "locations": [],
+      "locations": [
+        {
+          "name": "ジュヒョウ地方-ゴウセツ岳(昼夜)",
+          "sourceUrl": "https://gamewith.jp/monsters4/591441"
+        }
+      ],
       "talents": [
         {
           "name": "吹雪",
@@ -9872,7 +10072,12 @@
           "result": "リザードマン"
         }
       ],
-      "locations": [],
+      "locations": [
+        {
+          "name": "タイボク地方-からくり庭園(昼夜)",
+          "sourceUrl": "https://gamewith.jp/monsters4/591134"
+        }
+      ],
       "talents": [
         {
           "name": "プリンス",
@@ -9983,7 +10188,12 @@
           "result": "アックスドラゴン"
         }
       ],
-      "locations": [],
+      "locations": [
+        {
+          "name": "タイジュ地方-リョクオー平野(昼夜)",
+          "sourceUrl": "https://gamewith.jp/monsters4/590866"
+        }
+      ],
       "talents": [
         {
           "name": "レッドソード",
@@ -10291,7 +10501,12 @@
           "result": "スノードラゴン"
         }
       ],
-      "locations": [],
+      "locations": [
+        {
+          "name": "ジュヒョウ地方-ゴウセツ岳(昼夜)",
+          "sourceUrl": "https://gamewith.jp/monsters4/591426"
+        }
+      ],
       "talents": [
         {
           "name": "吹雪",
@@ -10341,7 +10556,20 @@
         "agility": 510,
         "wisdom": 670
       },
-      "uses": []
+      "uses": [
+        {
+          "type": "4体配合",
+          "source": "スノードラゴン",
+          "otherParents": [
+            "竜神王",
+            "グレイナル",
+            "ほうおう"
+          ],
+          "result": "しんりゅう",
+          "sourceUrl": "https://gamewith.jp/monsters4/592084",
+          "note": "竜神王×グレイナル×ほうおう×スノードラゴン / ※Dクラス闘技場クリア後から配合可能"
+        }
+      ]
     },
     {
       "id": "listed-90",
@@ -10361,7 +10589,16 @@
           "result": "せつげんりゅう"
         }
       ],
-      "locations": [],
+      "locations": [
+        {
+          "name": "ジュヒョウ地方-ガチゴチ氷河(昼)",
+          "sourceUrl": "https://gamewith.jp/monsters4/591421"
+        },
+        {
+          "name": "ジュヒョウ地方-シバレル雪原(昼)",
+          "sourceUrl": "https://gamewith.jp/monsters4/591421"
+        }
+      ],
       "talents": [
         {
           "name": "ドラゴンレイジ",
@@ -10553,7 +10790,12 @@
           "result": "バルンバ"
         }
       ],
-      "locations": [],
+      "locations": [
+        {
+          "name": "タイジュ地方-パインパレス_上層(昼夜)",
+          "sourceUrl": "https://gamewith.jp/monsters4/591252"
+        }
+      ],
       "talents": [
         {
           "name": "ボマー",
@@ -10816,7 +11058,12 @@
           "result": "ワイバーンドッグ"
         }
       ],
-      "locations": [],
+      "locations": [
+        {
+          "name": "タイボク地方-シデン棚田(昼夜/強敵)",
+          "sourceUrl": "https://gamewith.jp/monsters4/590846"
+        }
+      ],
       "talents": [
         {
           "name": "ドラゴンレイジ",
@@ -11119,7 +11366,24 @@
           "result": "キングリザード"
         }
       ],
-      "locations": [],
+      "locations": [
+        {
+          "name": "タイジュ地方-愁嘆の魔巣_11階(昼夜)",
+          "sourceUrl": "https://gamewith.jp/monsters4/591140"
+        },
+        {
+          "name": "タイジュ地方-愁嘆の魔巣_12階(昼夜)",
+          "sourceUrl": "https://gamewith.jp/monsters4/591140"
+        },
+        {
+          "name": "タイジュ地方-愁嘆の魔巣_14階(昼夜)",
+          "sourceUrl": "https://gamewith.jp/monsters4/591140"
+        },
+        {
+          "name": "タイジュ地方-愁嘆の魔巣_15階(昼夜)",
+          "sourceUrl": "https://gamewith.jp/monsters4/591140"
+        }
+      ],
       "talents": [
         {
           "name": "業火",
@@ -11432,7 +11696,12 @@
           "result": "シャンタク"
         }
       ],
-      "locations": [],
+      "locations": [
+        {
+          "name": "ジュヒョウ地方-ガチゴチ氷河(昼夜/強敵)",
+          "sourceUrl": "https://gamewith.jp/monsters4/591197"
+        }
+      ],
       "talents": [
         {
           "name": "暴風",
@@ -11604,7 +11873,20 @@
           "result": "ボスガルム"
         }
       ],
-      "locations": [],
+      "locations": [
+        {
+          "name": "タイジュ地方-リョクオー平野(昼夜/かぼちゃ限定)",
+          "sourceUrl": "https://gamewith.jp/monsters4/591466"
+        },
+        {
+          "name": "タイジュ地方-ネクタリア湖(昼夜/スイカ限定)",
+          "sourceUrl": "https://gamewith.jp/monsters4/591466"
+        },
+        {
+          "name": "タイジュ地方-もぎもぎ台地(昼夜/リンゴ限定)",
+          "sourceUrl": "https://gamewith.jp/monsters4/591466"
+        }
+      ],
       "talents": [
         {
           "name": "ワイルド",
@@ -11705,7 +11987,12 @@
           "result": "ボボンガー"
         }
       ],
-      "locations": [],
+      "locations": [
+        {
+          "name": "タイジュ地方-もぎもぎ台地(昼夜)",
+          "sourceUrl": "https://gamewith.jp/monsters4/591491"
+        }
+      ],
       "talents": [
         {
           "name": "フレア",
@@ -12370,7 +12657,20 @@
           "result": "ハデスナイト"
         }
       ],
-      "locations": [],
+      "locations": [
+        {
+          "name": "タイジュ地方-愁嘆の魔巣_12階(昼夜)",
+          "sourceUrl": "https://gamewith.jp/monsters4/591436"
+        },
+        {
+          "name": "タイジュ地方-愁嘆の魔巣_14階(昼夜)",
+          "sourceUrl": "https://gamewith.jp/monsters4/591436"
+        },
+        {
+          "name": "タイジュ地方-愁嘆の魔巣_15階(昼夜)",
+          "sourceUrl": "https://gamewith.jp/monsters4/591436"
+        }
+      ],
       "talents": [
         {
           "name": "闇戦士",
@@ -12958,7 +13258,20 @@
         "agility": 500,
         "wisdom": 360
       },
-      "uses": []
+      "uses": [
+        {
+          "type": "4体配合",
+          "source": "キングヒドラ",
+          "otherParents": [
+            "邪神ニズゼルファ",
+            "シドー",
+            "バラモスゾンビ"
+          ],
+          "result": "ゾーマ",
+          "sourceUrl": "https://gamewith.jp/monsters4/592086",
+          "note": "邪神ニズゼルファ×シドー×キングヒドラ×バラモスゾンビ / ※Dクラス闘技場クリア後から配合可能"
+        }
+      ]
     },
     {
       "id": "listed-3a6e547b5ad5",
@@ -13038,6 +13351,18 @@
           "result": "魔軍司令ホメロス",
           "sourceUrl": "https://gamewith.jp/monsters4/591369",
           "note": "邪竜軍王ガリンガ×屍騎軍王ゾルデ"
+        },
+        {
+          "type": "4体配合",
+          "source": "邪竜軍王ガリンガ",
+          "otherParents": [
+            "デスタムーア",
+            "竜神王",
+            "デスピサロ"
+          ],
+          "result": "ダークドレアム",
+          "sourceUrl": "https://gamewith.jp/monsters4/592087",
+          "note": "デスタムーア×竜神王×邪竜軍王ガリンガ×デスピサロ / ※Dクラス闘技場クリア後から配合可能"
         }
       ]
     },
@@ -13283,6 +13608,18 @@
           "result": "グレイナル",
           "sourceUrl": "https://gamewith.jp/monsters4/591300",
           "note": "はくりゅうおう×ゴッドライダー"
+        },
+        {
+          "type": "4体配合",
+          "source": "はくりゅうおう",
+          "otherParents": [
+            "竜王",
+            "暗黒神ラプソーン",
+            "神さま"
+          ],
+          "result": "竜神王",
+          "sourceUrl": "https://gamewith.jp/monsters4/592082",
+          "note": "竜王×はくりゅうおう×暗黒神ラプソーン×神さま / ※Dクラス闘技場クリア後から配合可能"
         }
       ]
     },
@@ -13698,6 +14035,18 @@
           "result": "闇竜バルボロス",
           "sourceUrl": "https://gamewith.jp/monsters4/591306",
           "note": "グレイナル×黒竜丸"
+        },
+        {
+          "type": "4体配合",
+          "source": "グレイナル",
+          "otherParents": [
+            "竜神王",
+            "ほうおう",
+            "スノードラゴン"
+          ],
+          "result": "しんりゅう",
+          "sourceUrl": "https://gamewith.jp/monsters4/592084",
+          "note": "竜神王×グレイナル×ほうおう×スノードラゴン / ※Dクラス闘技場クリア後から配合可能"
         }
       ]
     },
@@ -13957,6 +14306,18 @@
       },
       "uses": [
         {
+          "type": "4体配合",
+          "source": "竜王",
+          "otherParents": [
+            "はくりゅうおう",
+            "暗黒神ラプソーン",
+            "神さま"
+          ],
+          "result": "竜神王",
+          "sourceUrl": "https://gamewith.jp/monsters4/592082",
+          "note": "竜王×はくりゅうおう×暗黒神ラプソーン×神さま / ※Dクラス闘技場クリア後から配合可能"
+        },
+        {
           "type": "特殊配合",
           "source": "竜王",
           "otherParents": [
@@ -13965,6 +14326,190 @@
           "result": "シドー",
           "sourceUrl": "https://gamewith.jp/monsters4/591268",
           "note": "ハーゴン×竜王"
+        }
+      ]
+    },
+    {
+      "id": "listed-d403a8a70bb7",
+      "name": "しんりゅう",
+      "no": 142,
+      "rank": "X",
+      "family": "ドラゴン系",
+      "recipes": [
+        {
+          "type": "4体配合",
+          "parents": [
+            "竜神王",
+            "グレイナル",
+            "ほうおう",
+            "スノードラゴン"
+          ],
+          "note": "竜神王×グレイナル×ほうおう×スノードラゴン / ※Dクラス闘技場クリア後から配合可能",
+          "sourceUrl": "https://gamewith.jp/monsters4/592084",
+          "result": "しんりゅう"
+        }
+      ],
+      "locations": [],
+      "talents": [
+        {
+          "name": "しんりゅう",
+          "primary": true
+        }
+      ],
+      "acquisitionNotes": [
+        "※Dクラス闘技場クリア後から配合可能"
+      ],
+      "traits": {
+        "S": [
+          {
+            "name": "ふっかつの祈り",
+            "level": null
+          },
+          {
+            "name": "電撃ブレイク大",
+            "level": null
+          },
+          {
+            "name": "秘めたるチカラ",
+            "level": null
+          }
+        ],
+        "L": [
+          {
+            "name": "2〜3回行動",
+            "level": null
+          },
+          {
+            "name": "聖なる護り",
+            "level": null
+          },
+          {
+            "name": "いてつくはどう",
+            "level": null
+          }
+        ]
+      },
+      "eggs": [],
+      "sourceUrl": "https://gamewith.jp/monsters4/592084",
+      "dataStatus": "details",
+      "nameStatus": "",
+      "stats": {
+        "hp": 1440,
+        "mp": 390,
+        "attack": 630,
+        "defence": 560,
+        "agility": 460,
+        "wisdom": 610
+      },
+      "uses": [
+        {
+          "type": "特殊配合",
+          "source": "しんりゅう",
+          "otherParents": [
+            "聖鳥テペル"
+          ],
+          "result": "ラーミア",
+          "sourceUrl": "https://gamewith.jp/monsters4/592085",
+          "note": "しんりゅう×聖鳥テペル / ※Dクラス闘技場クリア後から配合可能"
+        }
+      ]
+    },
+    {
+      "id": "listed-6963918315b3",
+      "name": "竜神王",
+      "no": 143,
+      "rank": "X",
+      "family": "ドラゴン系",
+      "recipes": [
+        {
+          "type": "4体配合",
+          "parents": [
+            "竜王",
+            "はくりゅうおう",
+            "暗黒神ラプソーン",
+            "神さま"
+          ],
+          "note": "竜王×はくりゅうおう×暗黒神ラプソーン×神さま / ※Dクラス闘技場クリア後から配合可能",
+          "sourceUrl": "https://gamewith.jp/monsters4/592082",
+          "result": "竜神王"
+        }
+      ],
+      "locations": [],
+      "talents": [
+        {
+          "name": "竜神王",
+          "primary": true
+        }
+      ],
+      "acquisitionNotes": [
+        "※Dクラス闘技場クリア後から配合可能"
+      ],
+      "traits": {
+        "S": [
+          {
+            "name": "会心率アップ超",
+            "level": null
+          },
+          {
+            "name": "火ブレイク大",
+            "level": null
+          },
+          {
+            "name": "プレッシャー",
+            "level": null
+          }
+        ],
+        "L": [
+          {
+            "name": "2回行動",
+            "level": null
+          },
+          {
+            "name": "光ブレイク大",
+            "level": null
+          },
+          {
+            "name": "ひかりのはどう",
+            "level": null
+          }
+        ]
+      },
+      "eggs": [],
+      "sourceUrl": "https://gamewith.jp/monsters4/592082",
+      "dataStatus": "details",
+      "nameStatus": "",
+      "stats": {
+        "hp": 1460,
+        "mp": 300,
+        "attack": 650,
+        "defence": 660,
+        "agility": 480,
+        "wisdom": 440
+      },
+      "uses": [
+        {
+          "type": "4体配合",
+          "source": "竜神王",
+          "otherParents": [
+            "グレイナル",
+            "ほうおう",
+            "スノードラゴン"
+          ],
+          "result": "しんりゅう",
+          "sourceUrl": "https://gamewith.jp/monsters4/592084",
+          "note": "竜神王×グレイナル×ほうおう×スノードラゴン / ※Dクラス闘技場クリア後から配合可能"
+        },
+        {
+          "type": "4体配合",
+          "source": "竜神王",
+          "otherParents": [
+            "デスタムーア",
+            "邪竜軍王ガリンガ",
+            "デスピサロ"
+          ],
+          "result": "ダークドレアム",
+          "sourceUrl": "https://gamewith.jp/monsters4/592087",
+          "note": "デスタムーア×竜神王×邪竜軍王ガリンガ×デスピサロ / ※Dクラス闘技場クリア後から配合可能"
         }
       ]
     },
@@ -14329,7 +14874,12 @@
           "result": "カバシラー"
         }
       ],
-      "locations": [],
+      "locations": [
+        {
+          "name": "タイボク地方-シデン棚田(昼夜)",
+          "sourceUrl": "https://gamewith.jp/monsters4/575979"
+        }
+      ],
       "talents": [
         {
           "name": "ダウナー",
@@ -15509,7 +16059,12 @@
           "result": "あばれうしどり"
         }
       ],
-      "locations": [],
+      "locations": [
+        {
+          "name": "タイボク地方-シデン棚田(昼夜)",
+          "sourceUrl": "https://gamewith.jp/monsters4/575918"
+        }
+      ],
       "talents": [
         {
           "name": "あばれんぼう",
@@ -15607,7 +16162,7 @@
             "とらおとこ"
           ],
           "result": "グリズリー",
-          "sourceUrl": "https://gamewith.jp/monsters4/576882",
+          "sourceUrl": "https://gamewith.jp/monsters4/591757",
           "note": "とらおとこ×あばれうしどり"
         }
       ]
@@ -15919,7 +16474,7 @@
             "きりかぶおばけ"
           ],
           "result": "じんめんじゅ",
-          "sourceUrl": "https://gamewith.jp/monsters4/576885",
+          "sourceUrl": "https://gamewith.jp/monsters4/591759",
           "note": "きりかぶおばけ×ガップリン"
         }
       ]
@@ -15942,7 +16497,12 @@
           "result": "かまいたち"
         }
       ],
-      "locations": [],
+      "locations": [
+        {
+          "name": "タイボク地方-ヒガンノ竹林(昼夜)",
+          "sourceUrl": "https://gamewith.jp/monsters4/575952"
+        }
+      ],
       "talents": [
         {
           "name": "風の心",
@@ -16053,7 +16613,16 @@
           "result": "キラーコーン"
         }
       ],
-      "locations": [],
+      "locations": [
+        {
+          "name": "タイジュ地方-リョクオー平野(昼夜)",
+          "sourceUrl": "https://gamewith.jp/monsters4/575953"
+        },
+        {
+          "name": "タイジュ地方-ネクタリア湖(昼夜)",
+          "sourceUrl": "https://gamewith.jp/monsters4/575953"
+        }
+      ],
       "talents": [
         {
           "name": "サポーター",
@@ -17037,7 +17606,12 @@
           "result": "ガルーダ"
         }
       ],
-      "locations": [],
+      "locations": [
+        {
+          "name": "タイボク地方-シデン棚田(昼夜)",
+          "sourceUrl": "https://gamewith.jp/monsters4/591443"
+        }
+      ],
       "talents": [
         {
           "name": "光の心",
@@ -17269,7 +17843,12 @@
           "result": "たけのここぞう"
         }
       ],
-      "locations": [],
+      "locations": [
+        {
+          "name": "タイボク地方-ヒガンノ竹林(昼夜)",
+          "sourceUrl": "https://gamewith.jp/monsters4/590822"
+        }
+      ],
       "talents": [
         {
           "name": "自然児",
@@ -17885,7 +18464,16 @@
           "result": "エビルアップル"
         }
       ],
-      "locations": [],
+      "locations": [
+        {
+          "name": "タイジュ地方-もぎもぎ台地(昼夜)",
+          "sourceUrl": "https://gamewith.jp/monsters4/591412"
+        },
+        {
+          "name": "タイジュ地方-パインパレス_下層(昼夜)",
+          "sourceUrl": "https://gamewith.jp/monsters4/591412"
+        }
+      ],
       "talents": [
         {
           "name": "マッドキラー",
@@ -18271,7 +18859,12 @@
           "result": "スノーグリフォン"
         }
       ],
-      "locations": [],
+      "locations": [
+        {
+          "name": "ジュヒョウ地方-ゴウセツ岳(昼)",
+          "sourceUrl": "https://gamewith.jp/monsters4/591125"
+        }
+      ],
       "talents": [
         {
           "name": "アイスバーン",
@@ -18473,7 +19066,16 @@
           "result": "ビーライダー"
         }
       ],
-      "locations": [],
+      "locations": [
+        {
+          "name": "タイジュ地方-豊作の神殿_1階(昼夜)",
+          "sourceUrl": "https://gamewith.jp/monsters4/591263"
+        },
+        {
+          "name": "タイジュ地方-豊作の神殿_地下1階(昼夜)",
+          "sourceUrl": "https://gamewith.jp/monsters4/591263"
+        }
+      ],
       "talents": [
         {
           "name": "奇襲",
@@ -19089,7 +19691,12 @@
           "result": "じごくのたまねぎ"
         }
       ],
-      "locations": [],
+      "locations": [
+        {
+          "name": "タイジュ地方-ネクタリア湖(昼)",
+          "sourceUrl": "https://gamewith.jp/monsters4/591174"
+        }
+      ],
       "talents": [
         {
           "name": "邪悪",
@@ -19502,7 +20109,12 @@
           "result": "ブラックベジター"
         }
       ],
-      "locations": [],
+      "locations": [
+        {
+          "name": "タイジュ地方-リョクオー平野(昼夜)",
+          "sourceUrl": "https://gamewith.jp/monsters4/591463"
+        }
+      ],
       "talents": [
         {
           "name": "インテリ",
@@ -19684,7 +20296,16 @@
           "result": "ブルベリーノ"
         }
       ],
-      "locations": [],
+      "locations": [
+        {
+          "name": "タイジュ地方-ネクタリア湖(昼夜)",
+          "sourceUrl": "https://gamewith.jp/monsters4/591493"
+        },
+        {
+          "name": "タイジュ地方-豊作の神殿_1階(昼夜)",
+          "sourceUrl": "https://gamewith.jp/monsters4/591493"
+        }
+      ],
       "talents": [
         {
           "name": "カーニバル",
@@ -20735,7 +21356,20 @@
           "result": "ホークブリザード"
         }
       ],
-      "locations": [],
+      "locations": [
+        {
+          "name": "タイジュ地方-愁嘆の魔巣_12階(昼夜)",
+          "sourceUrl": "https://gamewith.jp/monsters4/591342"
+        },
+        {
+          "name": "タイジュ地方-愁嘆の魔巣_14階(昼夜)",
+          "sourceUrl": "https://gamewith.jp/monsters4/591342"
+        },
+        {
+          "name": "タイジュ地方-愁嘆の魔巣_15階(昼夜)",
+          "sourceUrl": "https://gamewith.jp/monsters4/591342"
+        }
+      ],
       "talents": [
         {
           "name": "アイスバーン",
@@ -20818,7 +21452,12 @@
           "result": "マダムコーン"
         }
       ],
-      "locations": [],
+      "locations": [
+        {
+          "name": "タイジュ地方-豊作の神殿_1階(昼夜)",
+          "sourceUrl": "https://gamewith.jp/monsters4/591344"
+        }
+      ],
       "talents": [
         {
           "name": "ゴージャス",
@@ -20919,7 +21558,24 @@
           "result": "マンイーター"
         }
       ],
-      "locations": [],
+      "locations": [
+        {
+          "name": "タイジュ地方-愁嘆の魔巣_8階(昼夜)",
+          "sourceUrl": "https://gamewith.jp/monsters4/590805"
+        },
+        {
+          "name": "タイジュ地方-愁嘆の魔巣_10階(昼夜)",
+          "sourceUrl": "https://gamewith.jp/monsters4/590805"
+        },
+        {
+          "name": "タイジュ地方-愁嘆の魔巣_11階(昼夜)",
+          "sourceUrl": "https://gamewith.jp/monsters4/590805"
+        },
+        {
+          "name": "タイジュ地方-愁嘆の魔巣_12階(昼夜)",
+          "sourceUrl": "https://gamewith.jp/monsters4/590805"
+        }
+      ],
       "talents": [
         {
           "name": "プレデター",
@@ -21380,6 +22036,18 @@
           "type": "4体配合",
           "source": "ほうおう",
           "otherParents": [
+            "竜神王",
+            "グレイナル",
+            "スノードラゴン"
+          ],
+          "result": "しんりゅう",
+          "sourceUrl": "https://gamewith.jp/monsters4/592084",
+          "note": "竜神王×グレイナル×ほうおう×スノードラゴン / ※Dクラス闘技場クリア後から配合可能"
+        },
+        {
+          "type": "4体配合",
+          "source": "ほうおう",
+          "otherParents": [
             "ひくいどり",
             "ホークブリザード",
             "ロックちょう"
@@ -21824,7 +22492,16 @@
           "result": "いたずらもぐら"
         }
       ],
-      "locations": [],
+      "locations": [
+        {
+          "name": "ジュヒョウ地方-ガチゴチ氷河(昼夜)",
+          "sourceUrl": "https://gamewith.jp/monsters4/575910"
+        },
+        {
+          "name": "ジュヒョウ地方-シバレル雪原(昼夜)",
+          "sourceUrl": "https://gamewith.jp/monsters4/575910"
+        }
+      ],
       "talents": [
         {
           "name": "いたずら",
@@ -22630,7 +23307,12 @@
           "result": "ファーラット"
         }
       ],
-      "locations": [],
+      "locations": [
+        {
+          "name": "タイボク地方-ヒガンノ竹林(昼夜)",
+          "sourceUrl": "https://gamewith.jp/monsters4/575939"
+        }
+      ],
       "talents": [
         {
           "name": "グリーンソード",
@@ -23309,7 +23991,16 @@
           "result": "イエティ"
         }
       ],
-      "locations": [],
+      "locations": [
+        {
+          "name": "ジュヒョウ地方-ガチゴチ氷河(昼夜)",
+          "sourceUrl": "https://gamewith.jp/monsters4/575951"
+        },
+        {
+          "name": "ジュヒョウ地方-シバレル雪原(昼夜)",
+          "sourceUrl": "https://gamewith.jp/monsters4/575951"
+        }
+      ],
       "talents": [
         {
           "name": "吹雪",
@@ -23814,7 +24505,20 @@
           "result": "ソルジャーブル"
         }
       ],
-      "locations": [],
+      "locations": [
+        {
+          "name": "ジュヒョウ地方-わざわいの塔_1階(昼夜)",
+          "sourceUrl": "https://gamewith.jp/monsters4/575908"
+        },
+        {
+          "name": "ジュヒョウ地方-わざわいの塔_2階(昼夜)",
+          "sourceUrl": "https://gamewith.jp/monsters4/575908"
+        },
+        {
+          "name": "ジュヒョウ地方-わざわいの塔_3階(昼夜)",
+          "sourceUrl": "https://gamewith.jp/monsters4/575908"
+        }
+      ],
       "talents": [
         {
           "name": "ウォリアー",
@@ -23905,7 +24609,16 @@
           "result": "ちゅうまじゅう"
         }
       ],
-      "locations": [],
+      "locations": [
+        {
+          "name": "タイジュ地方-もぎもぎ台地(昼夜)",
+          "sourceUrl": "https://gamewith.jp/monsters4/576142"
+        },
+        {
+          "name": "タイジュ地方-パインパレス_上層(昼夜)",
+          "sourceUrl": "https://gamewith.jp/monsters4/576142"
+        }
+      ],
       "talents": [
         {
           "name": "バンデッド",
@@ -23986,7 +24699,12 @@
           "result": "とらおとこ"
         }
       ],
-      "locations": [],
+      "locations": [
+        {
+          "name": "タイボク地方-ヒガンノ竹林(昼夜)",
+          "sourceUrl": "https://gamewith.jp/monsters4/575941"
+        }
+      ],
       "talents": [
         {
           "name": "イエローソード",
@@ -24054,7 +24772,7 @@
             "あばれうしどり"
           ],
           "result": "グリズリー",
-          "sourceUrl": "https://gamewith.jp/monsters4/576882",
+          "sourceUrl": "https://gamewith.jp/monsters4/591757",
           "note": "とらおとこ×あばれうしどり"
         },
         {
@@ -24208,7 +24926,12 @@
           "result": "ポンポコだぬき"
         }
       ],
-      "locations": [],
+      "locations": [
+        {
+          "name": "タイボク地方-シデン棚田(昼夜)",
+          "sourceUrl": "https://gamewith.jp/monsters4/575919"
+        }
+      ],
       "talents": [
         {
           "name": "ダンサー",
@@ -24289,7 +25012,16 @@
           "result": "ゆめにゅうどう"
         }
       ],
-      "locations": [],
+      "locations": [
+        {
+          "name": "タイボク地方-からくり屋敷_1階(昼夜)",
+          "sourceUrl": "https://gamewith.jp/monsters4/575930"
+        },
+        {
+          "name": "タイボク地方-からくり屋敷_地下1階(昼夜)",
+          "sourceUrl": "https://gamewith.jp/monsters4/575930"
+        }
+      ],
       "talents": [
         {
           "name": "睡魔",
@@ -24572,7 +25304,12 @@
           "result": "かくとうパンサー"
         }
       ],
-      "locations": [],
+      "locations": [
+        {
+          "name": "タイボク地方-からくり庭園(昼夜)",
+          "sourceUrl": "https://gamewith.jp/monsters4/590821"
+        }
+      ],
       "talents": [
         {
           "name": "武術",
@@ -24669,7 +25406,7 @@
             "自然系"
           ],
           "note": "魔獣系×自然系",
-          "sourceUrl": "https://gamewith.jp/monsters4/576882",
+          "sourceUrl": "https://gamewith.jp/monsters4/591757",
           "result": "グリズリー"
         },
         {
@@ -24679,7 +25416,7 @@
             "あばれうしどり"
           ],
           "note": "とらおとこ×あばれうしどり",
-          "sourceUrl": "https://gamewith.jp/monsters4/576882",
+          "sourceUrl": "https://gamewith.jp/monsters4/591757",
           "result": "グリズリー"
         },
         {
@@ -24689,18 +25426,14 @@
             "デザートデーモン"
           ],
           "note": "よくぼうキャット×デザートデーモン",
-          "sourceUrl": "https://gamewith.jp/monsters4/576882",
+          "sourceUrl": "https://gamewith.jp/monsters4/591757",
           "result": "グリズリー"
         }
       ],
       "locations": [
         {
           "name": "カレキ地方-カレキ平原(昼夜/強敵)",
-          "sourceUrl": "https://gamewith.jp/monsters4/576882"
-        },
-        {
-          "name": "※体験版ではスカウト不可",
-          "sourceUrl": "https://gamewith.jp/monsters4/576882"
+          "sourceUrl": "https://gamewith.jp/monsters4/591757"
         }
       ],
       "talents": [
@@ -24749,7 +25482,7 @@
         ]
       },
       "eggs": [],
-      "sourceUrl": "https://gamewith.jp/monsters4/576882",
+      "sourceUrl": "https://gamewith.jp/monsters4/591757",
       "dataStatus": "details",
       "nameStatus": "",
       "stats": {
@@ -25013,7 +25746,16 @@
           "result": "トンブレロ"
         }
       ],
-      "locations": [],
+      "locations": [
+        {
+          "name": "タイジュ地方-リョクオー平野(昼)",
+          "sourceUrl": "https://gamewith.jp/monsters4/591262"
+        },
+        {
+          "name": "タイジュ地方-ネクタリア湖(昼)",
+          "sourceUrl": "https://gamewith.jp/monsters4/591262"
+        }
+      ],
       "talents": [
         {
           "name": "息吹",
@@ -25104,7 +25846,16 @@
           "result": "ねこまどう"
         }
       ],
-      "locations": [],
+      "locations": [
+        {
+          "name": "タイジュ地方-豊作の神殿_1階(昼夜)",
+          "sourceUrl": "https://gamewith.jp/monsters4/591473"
+        },
+        {
+          "name": "タイジュ地方-豊作の神殿_地下1階(昼夜)",
+          "sourceUrl": "https://gamewith.jp/monsters4/591473"
+        }
+      ],
       "talents": [
         {
           "name": "火の心",
@@ -25276,7 +26027,12 @@
           "result": "ブラウニー"
         }
       ],
-      "locations": [],
+      "locations": [
+        {
+          "name": "ジュヒョウ地方-ゴウセツ岳(昼)",
+          "sourceUrl": "https://gamewith.jp/monsters4/590811"
+        }
+      ],
       "talents": [
         {
           "name": "バンデッド",
@@ -25539,7 +26295,12 @@
           "result": "あらくれチャッピー"
         }
       ],
-      "locations": [],
+      "locations": [
+        {
+          "name": "ジュヒョウ地方-わざわいの塔_3階(昼夜)",
+          "sourceUrl": "https://gamewith.jp/monsters4/590835"
+        }
+      ],
       "talents": [
         {
           "name": "あばれんぼう",
@@ -25710,7 +26471,16 @@
           "result": "ガーゴイル"
         }
       ],
-      "locations": [],
+      "locations": [
+        {
+          "name": "ジュヒョウ地方-ガチゴチ氷河(昼夜)",
+          "sourceUrl": "https://gamewith.jp/monsters4/591496"
+        },
+        {
+          "name": "ジュヒョウ地方-シバレル雪原(昼夜)",
+          "sourceUrl": "https://gamewith.jp/monsters4/591496"
+        }
+      ],
       "talents": [
         {
           "name": "一文字",
@@ -26094,7 +26864,28 @@
           "result": "ケンタラウス"
         }
       ],
-      "locations": [],
+      "locations": [
+        {
+          "name": "タイジュ地方-愁嘆の魔巣_5階(昼夜)",
+          "sourceUrl": "https://gamewith.jp/monsters4/591224"
+        },
+        {
+          "name": "タイジュ地方-愁嘆の魔巣_6階(昼夜)",
+          "sourceUrl": "https://gamewith.jp/monsters4/591224"
+        },
+        {
+          "name": "タイジュ地方-愁嘆の魔巣_8階(昼夜)",
+          "sourceUrl": "https://gamewith.jp/monsters4/591224"
+        },
+        {
+          "name": "タイジュ地方-愁嘆の魔巣_10階(昼夜)",
+          "sourceUrl": "https://gamewith.jp/monsters4/591224"
+        },
+        {
+          "name": "タイジュ地方-愁嘆の魔巣_11階(昼夜)",
+          "sourceUrl": "https://gamewith.jp/monsters4/591224"
+        }
+      ],
       "talents": [
         {
           "name": "マッスル",
@@ -26468,7 +27259,12 @@
           "result": "ユニコーン"
         }
       ],
-      "locations": [],
+      "locations": [
+        {
+          "name": "タイジュ地方-もぎもぎ台地(夜)",
+          "sourceUrl": "https://gamewith.jp/monsters4/591287"
+        }
+      ],
       "talents": [
         {
           "name": "神聖",
@@ -26579,7 +27375,20 @@
           "result": "よるのていおう"
         }
       ],
-      "locations": [],
+      "locations": [
+        {
+          "name": "タイジュ地方-リョクオー平野(夜)",
+          "sourceUrl": "https://gamewith.jp/monsters4/591447"
+        },
+        {
+          "name": "タイジュ地方-ネクタリア湖(夜)",
+          "sourceUrl": "https://gamewith.jp/monsters4/591447"
+        },
+        {
+          "name": "タイジュ地方-もぎもぎ台地(夜)",
+          "sourceUrl": "https://gamewith.jp/monsters4/591447"
+        }
+      ],
       "talents": [
         {
           "name": "おじゃま虫",
@@ -26852,7 +27661,12 @@
           "result": "オヤカタきづち"
         }
       ],
-      "locations": [],
+      "locations": [
+        {
+          "name": "タイボク地方-からくり庭園(昼夜/強敵)",
+          "sourceUrl": "https://gamewith.jp/monsters4/591132"
+        }
+      ],
       "talents": [
         {
           "name": "ごうけつ",
@@ -26943,7 +27757,12 @@
           "result": "ギガントモンキー"
         }
       ],
-      "locations": [],
+      "locations": [
+        {
+          "name": "ジュヒョウ地方-ゴウセツ岳(昼夜/強敵)",
+          "sourceUrl": "https://gamewith.jp/monsters4/591189"
+        }
+      ],
       "talents": [
         {
           "name": "暴君",
@@ -27493,7 +28312,12 @@
           "result": "ビッグももんじゃ"
         }
       ],
-      "locations": [],
+      "locations": [
+        {
+          "name": "ジュヒョウ地方-シバレル雪原(昼夜/強敵)",
+          "sourceUrl": "https://gamewith.jp/monsters4/591170"
+        }
+      ],
       "talents": [
         {
           "name": "カーニバル",
@@ -28092,7 +28916,12 @@
           "result": "シャドウパンサー"
         }
       ],
-      "locations": [],
+      "locations": [
+        {
+          "name": "タイジュ地方-ネクタリア湖(夜)",
+          "sourceUrl": "https://gamewith.jp/monsters4/591505"
+        }
+      ],
       "talents": [
         {
           "name": "暗闇",
@@ -28377,7 +29206,12 @@
           "result": "パオーム"
         }
       ],
-      "locations": [],
+      "locations": [
+        {
+          "name": "タイジュ地方-もぎもぎ台地(昼夜/強敵)",
+          "sourceUrl": "https://gamewith.jp/monsters4/591468"
+        }
+      ],
       "talents": [
         {
           "name": "ヘビー級",
@@ -28659,7 +29493,16 @@
           "result": "モヒカント"
         }
       ],
-      "locations": [],
+      "locations": [
+        {
+          "name": "タイジュ地方-豊作の神殿_1階(昼夜)",
+          "sourceUrl": "https://gamewith.jp/monsters4/591504"
+        },
+        {
+          "name": "タイジュ地方-豊作の神殿_地下1階(昼夜)",
+          "sourceUrl": "https://gamewith.jp/monsters4/591504"
+        }
+      ],
       "talents": [
         {
           "name": "ワイルド",
@@ -28760,7 +29603,16 @@
           "result": "れんごく天馬"
         }
       ],
-      "locations": [],
+      "locations": [
+        {
+          "name": "タイジュ地方-愁嘆の魔巣_14階(昼夜)",
+          "sourceUrl": "https://gamewith.jp/monsters4/591498"
+        },
+        {
+          "name": "タイジュ地方-愁嘆の魔巣_15階(昼夜)",
+          "sourceUrl": "https://gamewith.jp/monsters4/591498"
+        }
+      ],
       "talents": [
         {
           "name": "ライトニング",
@@ -29535,7 +30387,16 @@
           "result": "からくりエッグ"
         }
       ],
-      "locations": [],
+      "locations": [
+        {
+          "name": "タイボク地方-からくり屋敷_1階(昼夜)",
+          "sourceUrl": "https://gamewith.jp/monsters4/575875"
+        },
+        {
+          "name": "タイボク地方-からくり屋敷_地下1階(昼夜)",
+          "sourceUrl": "https://gamewith.jp/monsters4/575875"
+        }
+      ],
       "talents": [
         {
           "name": "いしあたま",
@@ -29881,7 +30742,20 @@
           "result": "たけやりへい"
         }
       ],
-      "locations": [],
+      "locations": [
+        {
+          "name": "タイボク地方-ヒガンノ竹林(昼夜)",
+          "sourceUrl": "https://gamewith.jp/monsters4/575914"
+        },
+        {
+          "name": "タイボク地方-シデン棚田(昼夜)",
+          "sourceUrl": "https://gamewith.jp/monsters4/575914"
+        },
+        {
+          "name": "タイボク地方-からくり庭園(昼夜)",
+          "sourceUrl": "https://gamewith.jp/monsters4/575914"
+        }
+      ],
       "talents": [
         {
           "name": "グリーンソード",
@@ -30765,7 +31639,20 @@
           "result": "あくまのツボ"
         }
       ],
-      "locations": [],
+      "locations": [
+        {
+          "name": "タイボク地方-からくり屋敷_1階(昼夜)",
+          "sourceUrl": "https://gamewith.jp/monsters4/576145"
+        },
+        {
+          "name": "タイボク地方-からくり屋敷_地下1階(昼夜)",
+          "sourceUrl": "https://gamewith.jp/monsters4/576145"
+        },
+        {
+          "name": "タイジュ地方-豊作の神殿_地下1階(昼夜)",
+          "sourceUrl": "https://gamewith.jp/monsters4/576145"
+        }
+      ],
       "talents": [
         {
           "name": "パニック",
@@ -30866,7 +31753,12 @@
           "result": "あばれこまいぬ"
         }
       ],
-      "locations": [],
+      "locations": [
+        {
+          "name": "タイボク地方-ヒガンノ竹林(昼夜)",
+          "sourceUrl": "https://gamewith.jp/monsters4/575928"
+        }
+      ],
       "talents": [
         {
           "name": "あばれんぼう",
@@ -31139,7 +32031,12 @@
           "result": "ドラムゴート"
         }
       ],
-      "locations": [],
+      "locations": [
+        {
+          "name": "タイボク地方-からくり屋敷_地下1階(昼夜)",
+          "sourceUrl": "https://gamewith.jp/monsters4/576130"
+        }
+      ],
       "talents": [
         {
           "name": "アッパー",
@@ -31696,6 +32593,38 @@
         {
           "name": "マルタ地方-沈没船_下層(昼夜)",
           "sourceUrl": "https://gamewith.jp/monsters4/576134"
+        },
+        {
+          "name": "タイボク地方-からくり庭園(昼夜)",
+          "sourceUrl": "https://gamewith.jp/monsters4/576134"
+        },
+        {
+          "name": "タイボク地方-からくり屋敷_1階(昼夜)",
+          "sourceUrl": "https://gamewith.jp/monsters4/576134"
+        },
+        {
+          "name": "タイボク地方-からくり屋敷_地下1階(昼夜)",
+          "sourceUrl": "https://gamewith.jp/monsters4/576134"
+        },
+        {
+          "name": "ジュヒョウ地方-ガチゴチ氷河(昼夜)",
+          "sourceUrl": "https://gamewith.jp/monsters4/576134"
+        },
+        {
+          "name": "タイジュ地方-豊作の神殿_1階(昼夜)",
+          "sourceUrl": "https://gamewith.jp/monsters4/576134"
+        },
+        {
+          "name": "タイジュ地方-豊作の神殿_地下1階(昼夜)",
+          "sourceUrl": "https://gamewith.jp/monsters4/576134"
+        },
+        {
+          "name": "タイジュ地方-パインパレス_下層(昼夜)",
+          "sourceUrl": "https://gamewith.jp/monsters4/576134"
+        },
+        {
+          "name": "タイジュ地方-愁嘆の魔巣_3階(昼夜)",
+          "sourceUrl": "https://gamewith.jp/monsters4/576134"
         }
       ],
       "talents": [
@@ -31798,7 +32727,20 @@
           "result": "ミステリドール"
         }
       ],
-      "locations": [],
+      "locations": [
+        {
+          "name": "タイボク地方-ヒガンノ竹林(昼夜/タケノコ限定)",
+          "sourceUrl": "https://gamewith.jp/monsters4/575996"
+        },
+        {
+          "name": "タイボク地方-シデン棚田(昼夜/地蔵限定)",
+          "sourceUrl": "https://gamewith.jp/monsters4/575996"
+        },
+        {
+          "name": "タイボク地方-からくり庭園(昼夜/地蔵限定)",
+          "sourceUrl": "https://gamewith.jp/monsters4/575996"
+        }
+      ],
       "talents": [
         {
           "name": "ジャマー",
@@ -31929,7 +32871,12 @@
           "result": "メタルハンター"
         }
       ],
-      "locations": [],
+      "locations": [
+        {
+          "name": "ジュヒョウ地方-ゴウセツ岳(昼夜)",
+          "sourceUrl": "https://gamewith.jp/monsters4/575922"
+        }
+      ],
       "talents": [
         {
           "name": "剣術",
@@ -32108,7 +33055,7 @@
             "デンデン竜"
           ],
           "result": "ギガントヒルズ",
-          "sourceUrl": "https://gamewith.jp/monsters4/576115",
+          "sourceUrl": "https://gamewith.jp/monsters4/591758",
           "note": "デンデン竜×おどるほうせき"
         },
         {
@@ -32313,7 +33260,12 @@
           "result": "ケミカルゼリー"
         }
       ],
-      "locations": [],
+      "locations": [
+        {
+          "name": "タイジュ地方-パインパレス_下層(昼夜)",
+          "sourceUrl": "https://gamewith.jp/monsters4/591109"
+        }
+      ],
       "talents": [
         {
           "name": "かがくしゃ",
@@ -32404,7 +33356,28 @@
           "result": "シールドオーガ"
         }
       ],
-      "locations": [],
+      "locations": [
+        {
+          "name": "タイジュ地方-愁嘆の魔巣_2階(昼夜)",
+          "sourceUrl": "https://gamewith.jp/monsters4/590826"
+        },
+        {
+          "name": "タイジュ地方-愁嘆の魔巣_3階(昼夜)",
+          "sourceUrl": "https://gamewith.jp/monsters4/590826"
+        },
+        {
+          "name": "タイジュ地方-愁嘆の魔巣_5階(昼夜)",
+          "sourceUrl": "https://gamewith.jp/monsters4/590826"
+        },
+        {
+          "name": "タイジュ地方-愁嘆の魔巣_6階(昼夜)",
+          "sourceUrl": "https://gamewith.jp/monsters4/590826"
+        },
+        {
+          "name": "タイジュ地方-愁嘆の魔巣_12階(昼夜)",
+          "sourceUrl": "https://gamewith.jp/monsters4/590826"
+        }
+      ],
       "talents": [
         {
           "name": "てっぺき",
@@ -32616,7 +33589,12 @@
           "result": "とうろうへい"
         }
       ],
-      "locations": [],
+      "locations": [
+        {
+          "name": "タイボク地方-からくり庭園(昼夜)",
+          "sourceUrl": "https://gamewith.jp/monsters4/591439"
+        }
+      ],
       "talents": [
         {
           "name": "一番槍",
@@ -32707,7 +33685,20 @@
           "result": "ばくだんいわ"
         }
       ],
-      "locations": [],
+      "locations": [
+        {
+          "name": "ジュヒョウ地方-ガチゴチ氷河(昼夜/氷塊限定)",
+          "sourceUrl": "https://gamewith.jp/monsters4/590934"
+        },
+        {
+          "name": "ジュヒョウ地方-シバレル雪原(昼夜/雪だるま限定)",
+          "sourceUrl": "https://gamewith.jp/monsters4/590934"
+        },
+        {
+          "name": "ジュヒョウ地方-ゴウセツ岳(昼夜/雪だるま限定)",
+          "sourceUrl": "https://gamewith.jp/monsters4/590934"
+        }
+      ],
       "talents": [
         {
           "name": "じこぎせい",
@@ -33000,7 +33991,16 @@
           "result": "フロストギズモ"
         }
       ],
-      "locations": [],
+      "locations": [
+        {
+          "name": "ジュヒョウ地方-ガチゴチ氷河(昼)",
+          "sourceUrl": "https://gamewith.jp/monsters4/590832"
+        },
+        {
+          "name": "ジュヒョウ地方-シバレル雪原(昼)",
+          "sourceUrl": "https://gamewith.jp/monsters4/590832"
+        }
+      ],
       "talents": [
         {
           "name": "氷結の心",
@@ -33212,7 +34212,16 @@
           "result": "うごくせきぞう"
         }
       ],
-      "locations": [],
+      "locations": [
+        {
+          "name": "タイジュ地方-豊作の神殿_1階(昼夜)",
+          "sourceUrl": "https://gamewith.jp/monsters4/591286"
+        },
+        {
+          "name": "タイジュ地方-豊作の神殿_地下1階(昼夜)",
+          "sourceUrl": "https://gamewith.jp/monsters4/591286"
+        }
+      ],
       "talents": [
         {
           "name": "マッスル",
@@ -33603,7 +34612,16 @@
           "result": "デビルスノー"
         }
       ],
-      "locations": [],
+      "locations": [
+        {
+          "name": "ジュヒョウ地方-ガチゴチ氷河(昼夜)",
+          "sourceUrl": "https://gamewith.jp/monsters4/591247"
+        },
+        {
+          "name": "ジュヒョウ地方-シバレル雪原(昼夜)",
+          "sourceUrl": "https://gamewith.jp/monsters4/591247"
+        }
+      ],
       "talents": [
         {
           "name": "魔氷壁",
@@ -33704,7 +34722,16 @@
           "result": "ひょうがまじん"
         }
       ],
-      "locations": [],
+      "locations": [
+        {
+          "name": "ジュヒョウ地方-ガチゴチ氷河(夜)",
+          "sourceUrl": "https://gamewith.jp/monsters4/590933"
+        },
+        {
+          "name": "ジュヒョウ地方-シバレル雪原(夜)",
+          "sourceUrl": "https://gamewith.jp/monsters4/590933"
+        }
+      ],
       "talents": [
         {
           "name": "吹雪",
@@ -33807,7 +34834,16 @@
           "result": "ふくぶくろ"
         }
       ],
-      "locations": [],
+      "locations": [
+        {
+          "name": "ジュヒョウ地方-ゴウセツ岳(昼夜)",
+          "sourceUrl": "https://gamewith.jp/monsters4/591138"
+        },
+        {
+          "name": "タイジュ地方-もぎもぎ台地(昼夜)",
+          "sourceUrl": "https://gamewith.jp/monsters4/591138"
+        }
+      ],
       "talents": [
         {
           "name": "エンターテイナー",
@@ -33918,7 +34954,12 @@
           "result": "ブリザード"
         }
       ],
-      "locations": [],
+      "locations": [
+        {
+          "name": "ジュヒョウ地方-ゴウセツ岳(昼夜)",
+          "sourceUrl": "https://gamewith.jp/monsters4/591456"
+        }
+      ],
       "talents": [
         {
           "name": "吹雪",
@@ -34304,7 +35345,28 @@
           "result": "こうてつまじん"
         }
       ],
-      "locations": [],
+      "locations": [
+        {
+          "name": "タイジュ地方-愁嘆の魔巣_6階(昼夜)",
+          "sourceUrl": "https://gamewith.jp/monsters4/590849"
+        },
+        {
+          "name": "タイジュ地方-愁嘆の魔巣_8階(昼夜)",
+          "sourceUrl": "https://gamewith.jp/monsters4/590849"
+        },
+        {
+          "name": "タイジュ地方-愁嘆の魔巣_10階(昼夜)",
+          "sourceUrl": "https://gamewith.jp/monsters4/590849"
+        },
+        {
+          "name": "タイジュ地方-愁嘆の魔巣_11階(昼夜)",
+          "sourceUrl": "https://gamewith.jp/monsters4/590849"
+        },
+        {
+          "name": "タイジュ地方-愁嘆の魔巣_12階(昼夜)",
+          "sourceUrl": "https://gamewith.jp/monsters4/590849"
+        }
+      ],
       "talents": [
         {
           "name": "てつじん",
@@ -34496,7 +35558,20 @@
           "result": "ツボック"
         }
       ],
-      "locations": [],
+      "locations": [
+        {
+          "name": "ジュヒョウ地方-わざわいの塔_1階(昼夜)",
+          "sourceUrl": "https://gamewith.jp/monsters4/591223"
+        },
+        {
+          "name": "ジュヒョウ地方-わざわいの塔_2階(昼夜)",
+          "sourceUrl": "https://gamewith.jp/monsters4/591223"
+        },
+        {
+          "name": "タイジュ地方-豊作の神殿_1階(昼夜)",
+          "sourceUrl": "https://gamewith.jp/monsters4/591223"
+        }
+      ],
       "talents": [
         {
           "name": "死の誘い",
@@ -34698,7 +35773,20 @@
           "result": "ブリザードマン"
         }
       ],
-      "locations": [],
+      "locations": [
+        {
+          "name": "ジュヒョウ地方-わざわいの塔_1階(昼夜)",
+          "sourceUrl": "https://gamewith.jp/monsters4/591119"
+        },
+        {
+          "name": "ジュヒョウ地方-わざわいの塔_2階(昼夜)",
+          "sourceUrl": "https://gamewith.jp/monsters4/591119"
+        },
+        {
+          "name": "ジュヒョウ地方-わざわいの塔_3階(昼夜)",
+          "sourceUrl": "https://gamewith.jp/monsters4/591119"
+        }
+      ],
       "talents": [
         {
           "name": "アイスバーン",
@@ -35156,7 +36244,28 @@
           "result": "ミミック"
         }
       ],
-      "locations": [],
+      "locations": [
+        {
+          "name": "ジュヒョウ地方-ゴウセツ岳(昼夜)",
+          "sourceUrl": "https://gamewith.jp/monsters4/591149"
+        },
+        {
+          "name": "ジュヒョウ地方-わざわいの塔_3階(昼夜)",
+          "sourceUrl": "https://gamewith.jp/monsters4/591149"
+        },
+        {
+          "name": "タイジュ地方-もぎもぎ台地(昼夜)",
+          "sourceUrl": "https://gamewith.jp/monsters4/591149"
+        },
+        {
+          "name": "タイジュ地方-パインパレス_上層(昼夜)",
+          "sourceUrl": "https://gamewith.jp/monsters4/591149"
+        },
+        {
+          "name": "タイジュ地方-愁嘆の魔巣_8階(昼夜)",
+          "sourceUrl": "https://gamewith.jp/monsters4/591149"
+        }
+      ],
       "talents": [
         {
           "name": "邪悪",
@@ -37268,7 +38377,20 @@
         "agility": 580,
         "wisdom": 690
       },
-      "uses": []
+      "uses": [
+        {
+          "type": "4体配合",
+          "source": "ケイローン",
+          "otherParents": [
+            "大魔王ウルノーガ",
+            "邪神の子",
+            "冥獣王ネルゲル"
+          ],
+          "result": "邪神ニズゼルファ",
+          "sourceUrl": "https://gamewith.jp/monsters4/592083",
+          "note": "大魔王ウルノーガ×邪神の子×冥獣王ネルゲル×ケイローン / ※Dクラス闘技場クリア後から配合可能"
+        }
+      ]
     },
     {
       "id": "listed-211",
@@ -37288,7 +38410,12 @@
           "result": "おおめだま"
         }
       ],
-      "locations": [],
+      "locations": [
+        {
+          "name": "タイボク地方-ヒガンノ竹林(昼夜)",
+          "sourceUrl": "https://gamewith.jp/monsters4/575892"
+        }
+      ],
       "talents": [
         {
           "name": "アンチスペル",
@@ -37419,7 +38546,16 @@
           "result": "グレムリン"
         }
       ],
-      "locations": [],
+      "locations": [
+        {
+          "name": "タイジュ地方-リョクオー平野(昼夜)",
+          "sourceUrl": "https://gamewith.jp/monsters4/575885"
+        },
+        {
+          "name": "タイジュ地方-ネクタリア湖(昼夜)",
+          "sourceUrl": "https://gamewith.jp/monsters4/575885"
+        }
+      ],
       "talents": [
         {
           "name": "異常回復",
@@ -37530,7 +38666,16 @@
           "result": "デビルパイン"
         }
       ],
-      "locations": [],
+      "locations": [
+        {
+          "name": "タイジュ地方-パインパレス_上層(昼夜)",
+          "sourceUrl": "https://gamewith.jp/monsters4/575970"
+        },
+        {
+          "name": "タイジュ地方-パインパレス_下層(昼夜)",
+          "sourceUrl": "https://gamewith.jp/monsters4/575970"
+        }
+      ],
       "talents": [
         {
           "name": "ナチュラル",
@@ -38333,7 +39478,12 @@
           "result": "リリパット"
         }
       ],
-      "locations": [],
+      "locations": [
+        {
+          "name": "タイボク地方-シデン棚田(昼夜)",
+          "sourceUrl": "https://gamewith.jp/monsters4/575920"
+        }
+      ],
       "talents": [
         {
           "name": "アサシン",
@@ -38562,7 +39712,12 @@
           "result": "くらやみハーピー"
         }
       ],
-      "locations": [],
+      "locations": [
+        {
+          "name": "タイジュ地方-豊作の神殿_地下1階(昼夜)",
+          "sourceUrl": "https://gamewith.jp/monsters4/576135"
+        }
+      ],
       "talents": [
         {
           "name": "みわく",
@@ -38884,7 +40039,20 @@
           "result": "デザートデーモン"
         }
       ],
-      "locations": [],
+      "locations": [
+        {
+          "name": "タイジュ地方-リョクオー平野(昼夜)",
+          "sourceUrl": "https://gamewith.jp/monsters4/575902"
+        },
+        {
+          "name": "タイジュ地方-ネクタリア湖(昼夜)",
+          "sourceUrl": "https://gamewith.jp/monsters4/575902"
+        },
+        {
+          "name": "タイジュ地方-もぎもぎ台地(昼夜)",
+          "sourceUrl": "https://gamewith.jp/monsters4/575902"
+        }
+      ],
       "talents": [
         {
           "name": "爆発の心",
@@ -38942,7 +40110,7 @@
             "よくぼうキャット"
           ],
           "result": "グリズリー",
-          "sourceUrl": "https://gamewith.jp/monsters4/576882",
+          "sourceUrl": "https://gamewith.jp/monsters4/591757",
           "note": "よくぼうキャット×デザートデーモン"
         },
         {
@@ -39317,7 +40485,16 @@
           "result": "まほうつかい"
         }
       ],
-      "locations": [],
+      "locations": [
+        {
+          "name": "タイボク地方-からくり庭園(昼夜)",
+          "sourceUrl": "https://gamewith.jp/monsters4/575931"
+        },
+        {
+          "name": "タイボク地方-からくり屋敷_1階(昼夜)",
+          "sourceUrl": "https://gamewith.jp/monsters4/575931"
+        }
+      ],
       "talents": [
         {
           "name": "魔術",
@@ -39564,7 +40741,20 @@
           "result": "あおだけ童子"
         }
       ],
-      "locations": [],
+      "locations": [
+        {
+          "name": "タイボク地方-ヒガンノ竹林(昼夜)",
+          "sourceUrl": "https://gamewith.jp/monsters4/591459"
+        },
+        {
+          "name": "タイボク地方-シデン棚田(昼夜)",
+          "sourceUrl": "https://gamewith.jp/monsters4/591459"
+        },
+        {
+          "name": "タイボク地方-からくり庭園(昼夜)",
+          "sourceUrl": "https://gamewith.jp/monsters4/591459"
+        }
+      ],
       "talents": [
         {
           "name": "武術",
@@ -39746,7 +40936,12 @@
           "result": "オーガー"
         }
       ],
-      "locations": [],
+      "locations": [
+        {
+          "name": "ジュヒョウ地方-ゴウセツ岳(昼夜)",
+          "sourceUrl": "https://gamewith.jp/monsters4/591222"
+        }
+      ],
       "talents": [
         {
           "name": "ウォリアー",
@@ -39857,7 +41052,20 @@
           "result": "きめんどうし"
         }
       ],
-      "locations": [],
+      "locations": [
+        {
+          "name": "タイボク地方-ヒガンノ竹林(昼夜/タケノコ限定)",
+          "sourceUrl": "https://gamewith.jp/monsters4/591190"
+        },
+        {
+          "name": "タイボク地方-シデン棚田(昼夜/地蔵限定)",
+          "sourceUrl": "https://gamewith.jp/monsters4/591190"
+        },
+        {
+          "name": "タイボク地方-からくり庭園(昼夜/地蔵限定)",
+          "sourceUrl": "https://gamewith.jp/monsters4/591190"
+        }
+      ],
       "talents": [
         {
           "name": "睡魔",
@@ -40069,7 +41277,12 @@
           "result": "デーモンレスラー"
         }
       ],
-      "locations": [],
+      "locations": [
+        {
+          "name": "タイジュ地方-パインパレス_上層(昼夜)",
+          "sourceUrl": "https://gamewith.jp/monsters4/591431"
+        }
+      ],
       "talents": [
         {
           "name": "ちからもち",
@@ -40564,7 +41777,20 @@
           "result": "サイレス"
         }
       ],
-      "locations": [],
+      "locations": [
+        {
+          "name": "タイジュ地方-リョクオー平野(昼夜/かぼちゃ限定)",
+          "sourceUrl": "https://gamewith.jp/monsters4/590857"
+        },
+        {
+          "name": "タイジュ地方-ネクタリア湖(昼夜/スイカ限定)",
+          "sourceUrl": "https://gamewith.jp/monsters4/590857"
+        },
+        {
+          "name": "タイジュ地方-もぎもぎ台地(昼夜/リンゴ限定)",
+          "sourceUrl": "https://gamewith.jp/monsters4/590857"
+        }
+      ],
       "talents": [
         {
           "name": "まどう",
@@ -40887,7 +42113,32 @@
           "result": "シルバーデビル"
         }
       ],
-      "locations": [],
+      "locations": [
+        {
+          "name": "タイジュ地方-愁嘆の魔巣_5階(昼夜)",
+          "sourceUrl": "https://gamewith.jp/monsters4/591173"
+        },
+        {
+          "name": "タイジュ地方-愁嘆の魔巣_6階(昼夜)",
+          "sourceUrl": "https://gamewith.jp/monsters4/591173"
+        },
+        {
+          "name": "タイジュ地方-愁嘆の魔巣_8階(昼夜)",
+          "sourceUrl": "https://gamewith.jp/monsters4/591173"
+        },
+        {
+          "name": "タイジュ地方-愁嘆の魔巣_10階(昼夜)",
+          "sourceUrl": "https://gamewith.jp/monsters4/591173"
+        },
+        {
+          "name": "タイジュ地方-愁嘆の魔巣_11階(昼夜)",
+          "sourceUrl": "https://gamewith.jp/monsters4/591173"
+        },
+        {
+          "name": "タイジュ地方-愁嘆の魔巣_15階(昼夜)",
+          "sourceUrl": "https://gamewith.jp/monsters4/591173"
+        }
+      ],
       "talents": [
         {
           "name": "魔の手",
@@ -41008,7 +42259,12 @@
           "result": "ブチュチュンパ"
         }
       ],
-      "locations": [],
+      "locations": [
+        {
+          "name": "タイジュ地方-もぎもぎ台地(昼)",
+          "sourceUrl": "https://gamewith.jp/monsters4/591234"
+        }
+      ],
       "talents": [
         {
           "name": "みわく",
@@ -41180,7 +42436,12 @@
           "result": "ボストロール"
         }
       ],
-      "locations": [],
+      "locations": [
+        {
+          "name": "タイボク地方-ヒガンノ竹林(昼夜/強敵)",
+          "sourceUrl": "https://gamewith.jp/monsters4/591259"
+        }
+      ],
       "talents": [
         {
           "name": "ごうけつ",
@@ -41392,7 +42653,20 @@
           "result": "メッサーラ"
         }
       ],
-      "locations": [],
+      "locations": [
+        {
+          "name": "タイジュ地方-愁嘆の魔巣_10階(昼夜)",
+          "sourceUrl": "https://gamewith.jp/monsters4/591195"
+        },
+        {
+          "name": "タイジュ地方-愁嘆の魔巣_11階(昼夜)",
+          "sourceUrl": "https://gamewith.jp/monsters4/591195"
+        },
+        {
+          "name": "タイジュ地方-愁嘆の魔巣_12階(昼夜)",
+          "sourceUrl": "https://gamewith.jp/monsters4/591195"
+        }
+      ],
       "talents": [
         {
           "name": "烈火",
@@ -41503,7 +42777,20 @@
           "result": "よろいのきし"
         }
       ],
-      "locations": [],
+      "locations": [
+        {
+          "name": "ジュヒョウ地方-ガチゴチ氷河(昼夜/氷塊限定)",
+          "sourceUrl": "https://gamewith.jp/monsters4/590899"
+        },
+        {
+          "name": "ジュヒョウ地方-シバレル雪原(昼夜/雪だるま限定)",
+          "sourceUrl": "https://gamewith.jp/monsters4/590899"
+        },
+        {
+          "name": "ジュヒョウ地方-ゴウセツ岳(昼夜/雪だるま限定)",
+          "sourceUrl": "https://gamewith.jp/monsters4/590899"
+        }
+      ],
       "talents": [
         {
           "name": "騎士道",
@@ -41624,7 +42911,12 @@
           "result": "アンクルホーン"
         }
       ],
-      "locations": [],
+      "locations": [
+        {
+          "name": "ジュヒョウ地方-わざわいの塔_3階(昼夜)",
+          "sourceUrl": "https://gamewith.jp/monsters4/591495"
+        }
+      ],
       "talents": [
         {
           "name": "ストーム",
@@ -43316,7 +44608,12 @@
           "result": "セルゲイナス"
         }
       ],
-      "locations": [],
+      "locations": [
+        {
+          "name": "タイジュ地方-愁嘆の魔巣_15階(昼夜)",
+          "sourceUrl": "https://gamewith.jp/monsters4/590887"
+        }
+      ],
       "talents": [
         {
           "name": "魔氷壁",
@@ -43593,7 +44890,12 @@
           "result": "メガトンケイル"
         }
       ],
-      "locations": [],
+      "locations": [
+        {
+          "name": "タイジュ地方-リョクオー平野(昼夜/強敵)",
+          "sourceUrl": "https://gamewith.jp/monsters4/591448"
+        }
+      ],
       "talents": [
         {
           "name": "ヘビー級",
@@ -45138,7 +46440,20 @@
         "agility": 510,
         "wisdom": 650
       },
-      "uses": []
+      "uses": [
+        {
+          "type": "4体配合",
+          "source": "邪神の子",
+          "otherParents": [
+            "大魔王ウルノーガ",
+            "冥獣王ネルゲル",
+            "ケイローン"
+          ],
+          "result": "邪神ニズゼルファ",
+          "sourceUrl": "https://gamewith.jp/monsters4/592083",
+          "note": "大魔王ウルノーガ×邪神の子×冥獣王ネルゲル×ケイローン / ※Dクラス闘技場クリア後から配合可能"
+        }
+      ]
     },
     {
       "id": "listed-276",
@@ -45158,7 +46473,12 @@
           "result": "アニマルゾンビ"
         }
       ],
-      "locations": [],
+      "locations": [
+        {
+          "name": "タイボク地方-シデン棚田(昼夜)",
+          "sourceUrl": "https://gamewith.jp/monsters4/575988"
+        }
+      ],
       "talents": [
         {
           "name": "ダウナー",
@@ -45740,7 +47060,7 @@
             "ガップリン"
           ],
           "result": "じんめんじゅ",
-          "sourceUrl": "https://gamewith.jp/monsters4/576885",
+          "sourceUrl": "https://gamewith.jp/monsters4/591759",
           "note": "きりかぶおばけ×ガップリン"
         }
       ]
@@ -46322,7 +47642,20 @@
           "result": "メラゴースト"
         }
       ],
-      "locations": [],
+      "locations": [
+        {
+          "name": "タイボク地方-ヒガンノ竹林(昼夜)",
+          "sourceUrl": "https://gamewith.jp/monsters4/575936"
+        },
+        {
+          "name": "タイボク地方-シデン棚田(昼夜)",
+          "sourceUrl": "https://gamewith.jp/monsters4/575936"
+        },
+        {
+          "name": "タイボク地方-からくり庭園(昼夜)",
+          "sourceUrl": "https://gamewith.jp/monsters4/575936"
+        }
+      ],
       "talents": [
         {
           "name": "火の心",
@@ -46559,7 +47892,12 @@
           "result": "くさった死体"
         }
       ],
-      "locations": [],
+      "locations": [
+        {
+          "name": "タイジュ地方-豊作の神殿_地下1階(昼夜)",
+          "sourceUrl": "https://gamewith.jp/monsters4/575958"
+        }
+      ],
       "talents": [
         {
           "name": "アンデッド",
@@ -46887,7 +48225,20 @@
           "result": "スカルライダー"
         }
       ],
-      "locations": [],
+      "locations": [
+        {
+          "name": "タイボク地方-からくり庭園(昼夜)",
+          "sourceUrl": "https://gamewith.jp/monsters4/576118"
+        },
+        {
+          "name": "タイボク地方-からくり屋敷_1階(昼夜)",
+          "sourceUrl": "https://gamewith.jp/monsters4/576118"
+        },
+        {
+          "name": "タイボク地方-からくり屋敷_地下1階(昼夜)",
+          "sourceUrl": "https://gamewith.jp/monsters4/576118"
+        }
+      ],
       "talents": [
         {
           "name": "ブルーソード",
@@ -46968,7 +48319,16 @@
           "result": "ふゆうじゅ"
         }
       ],
-      "locations": [],
+      "locations": [
+        {
+          "name": "タイジュ地方-リョクオー平野(夜)",
+          "sourceUrl": "https://gamewith.jp/monsters4/576146"
+        },
+        {
+          "name": "タイジュ地方-ネクタリア湖(夜)",
+          "sourceUrl": "https://gamewith.jp/monsters4/576146"
+        }
+      ],
       "talents": [
         {
           "name": "ナチュラル",
@@ -47557,7 +48917,12 @@
           "result": "きつねび"
         }
       ],
-      "locations": [],
+      "locations": [
+        {
+          "name": "タイボク地方-ヒガンノ竹林(夜)",
+          "sourceUrl": "https://gamewith.jp/monsters4/591243"
+        }
+      ],
       "talents": [
         {
           "name": "火遊び",
@@ -47648,7 +49013,20 @@
           "result": "しりょうのきし"
         }
       ],
-      "locations": [],
+      "locations": [
+        {
+          "name": "ジュヒョウ地方-わざわいの塔_1階(昼夜)",
+          "sourceUrl": "https://gamewith.jp/monsters4/590823"
+        },
+        {
+          "name": "ジュヒョウ地方-わざわいの塔_2階(昼夜)",
+          "sourceUrl": "https://gamewith.jp/monsters4/590823"
+        },
+        {
+          "name": "ジュヒョウ地方-わざわいの塔_3階(昼夜)",
+          "sourceUrl": "https://gamewith.jp/monsters4/590823"
+        }
+      ],
       "talents": [
         {
           "name": "騎士道",
@@ -47755,18 +49133,14 @@
             "ガップリン"
           ],
           "note": "きりかぶおばけ×ガップリン",
-          "sourceUrl": "https://gamewith.jp/monsters4/576885",
+          "sourceUrl": "https://gamewith.jp/monsters4/591759",
           "result": "じんめんじゅ"
         }
       ],
       "locations": [
         {
           "name": "カレキ地方-ジメジメ湿原(昼夜/強敵)",
-          "sourceUrl": "https://gamewith.jp/monsters4/576885"
-        },
-        {
-          "name": "※体験版ではスカウト不可",
-          "sourceUrl": "https://gamewith.jp/monsters4/576885"
+          "sourceUrl": "https://gamewith.jp/monsters4/591759"
         }
       ],
       "talents": [
@@ -47815,7 +49189,7 @@
         ]
       },
       "eggs": [],
-      "sourceUrl": "https://gamewith.jp/monsters4/576885",
+      "sourceUrl": "https://gamewith.jp/monsters4/591759",
       "dataStatus": "details",
       "nameStatus": "",
       "stats": {
@@ -47867,7 +49241,16 @@
           "result": "スカルサーペント"
         }
       ],
-      "locations": [],
+      "locations": [
+        {
+          "name": "タイボク地方-からくり屋敷_1階(昼夜)",
+          "sourceUrl": "https://gamewith.jp/monsters4/591108"
+        },
+        {
+          "name": "タイボク地方-からくり屋敷_地下1階(昼夜)",
+          "sourceUrl": "https://gamewith.jp/monsters4/591108"
+        }
+      ],
       "talents": [
         {
           "name": "アンデッド",
@@ -48049,7 +49432,12 @@
           "result": "デススパーク"
         }
       ],
-      "locations": [],
+      "locations": [
+        {
+          "name": "ジュヒョウ地方-ゴウセツ岳(夜)",
+          "sourceUrl": "https://gamewith.jp/monsters4/591474"
+        }
+      ],
       "talents": [
         {
           "name": "電撃の心",
@@ -48382,7 +49770,28 @@
           "result": "ぼうれい剣士"
         }
       ],
-      "locations": [],
+      "locations": [
+        {
+          "name": "タイジュ地方-愁嘆の魔巣_2階(昼夜)",
+          "sourceUrl": "https://gamewith.jp/monsters4/591220"
+        },
+        {
+          "name": "タイジュ地方-愁嘆の魔巣_3階(昼夜)",
+          "sourceUrl": "https://gamewith.jp/monsters4/591220"
+        },
+        {
+          "name": "タイジュ地方-愁嘆の魔巣_5階(昼夜)",
+          "sourceUrl": "https://gamewith.jp/monsters4/591220"
+        },
+        {
+          "name": "タイジュ地方-愁嘆の魔巣_6階(昼夜)",
+          "sourceUrl": "https://gamewith.jp/monsters4/591220"
+        },
+        {
+          "name": "タイジュ地方-愁嘆の魔巣_12階(昼夜)",
+          "sourceUrl": "https://gamewith.jp/monsters4/591220"
+        }
+      ],
       "talents": [
         {
           "name": "ブルーソード",
@@ -48918,7 +50327,12 @@
           "result": "エビルスピリッツ"
         }
       ],
-      "locations": [],
+      "locations": [
+        {
+          "name": "タイボク地方-からくり庭園(昼夜)",
+          "sourceUrl": "https://gamewith.jp/monsters4/591469"
+        }
+      ],
       "talents": [
         {
           "name": "悪霊",
@@ -49140,7 +50554,16 @@
           "result": "キラーストーカー"
         }
       ],
-      "locations": [],
+      "locations": [
+        {
+          "name": "タイボク地方-からくり屋敷_1階(昼夜)",
+          "sourceUrl": "https://gamewith.jp/monsters4/591192"
+        },
+        {
+          "name": "タイボク地方-からくり屋敷_地下1階(昼夜)",
+          "sourceUrl": "https://gamewith.jp/monsters4/591192"
+        }
+      ],
       "talents": [
         {
           "name": "闇討ち",
@@ -49615,7 +51038,16 @@
           "result": "ナイトウォーカー"
         }
       ],
-      "locations": [],
+      "locations": [
+        {
+          "name": "ジュヒョウ地方-ガチゴチ氷河(夜)",
+          "sourceUrl": "https://gamewith.jp/monsters4/591494"
+        },
+        {
+          "name": "ジュヒョウ地方-シバレル雪原(夜)",
+          "sourceUrl": "https://gamewith.jp/monsters4/591494"
+        }
+      ],
       "talents": [
         {
           "name": "アンチスペル",
@@ -49817,7 +51249,40 @@
           "result": "ほねリーダー"
         }
       ],
-      "locations": [],
+      "locations": [
+        {
+          "name": "タイジュ地方-愁嘆の魔巣_2階(昼夜)",
+          "sourceUrl": "https://gamewith.jp/monsters4/591137"
+        },
+        {
+          "name": "タイジュ地方-愁嘆の魔巣_3階(昼夜)",
+          "sourceUrl": "https://gamewith.jp/monsters4/591137"
+        },
+        {
+          "name": "タイジュ地方-愁嘆の魔巣_5階(昼夜)",
+          "sourceUrl": "https://gamewith.jp/monsters4/591137"
+        },
+        {
+          "name": "タイジュ地方-愁嘆の魔巣_6階(昼夜)",
+          "sourceUrl": "https://gamewith.jp/monsters4/591137"
+        },
+        {
+          "name": "タイジュ地方-愁嘆の魔巣_8階(昼夜)",
+          "sourceUrl": "https://gamewith.jp/monsters4/591137"
+        },
+        {
+          "name": "タイジュ地方-愁嘆の魔巣_10階(昼夜)",
+          "sourceUrl": "https://gamewith.jp/monsters4/591137"
+        },
+        {
+          "name": "タイジュ地方-愁嘆の魔巣_11階(昼夜)",
+          "sourceUrl": "https://gamewith.jp/monsters4/591137"
+        },
+        {
+          "name": "タイジュ地方-愁嘆の魔巣_12階(昼夜)",
+          "sourceUrl": "https://gamewith.jp/monsters4/591137"
+        }
+      ],
       "talents": [
         {
           "name": "アンチブレス",
@@ -49908,7 +51373,20 @@
           "result": "ポムポムボム"
         }
       ],
-      "locations": [],
+      "locations": [
+        {
+          "name": "ジュヒョウ地方-ガチゴチ氷河(昼夜/氷塊限定)",
+          "sourceUrl": "https://gamewith.jp/monsters4/591428"
+        },
+        {
+          "name": "ジュヒョウ地方-シバレル雪原(昼夜/雪だるま限定)",
+          "sourceUrl": "https://gamewith.jp/monsters4/591428"
+        },
+        {
+          "name": "ジュヒョウ地方-ゴウセツ岳(昼夜/雪だるま限定)",
+          "sourceUrl": "https://gamewith.jp/monsters4/591428"
+        }
+      ],
       "talents": [
         {
           "name": "ボマー",
@@ -50163,7 +51641,20 @@
           "result": "サターンヘルム"
         }
       ],
-      "locations": [],
+      "locations": [
+        {
+          "name": "タイジュ地方-リョクオー平野(昼夜/かぼちゃ限定)",
+          "sourceUrl": "https://gamewith.jp/monsters4/591417"
+        },
+        {
+          "name": "タイジュ地方-ネクタリア湖(昼夜/スイカ限定)",
+          "sourceUrl": "https://gamewith.jp/monsters4/591417"
+        },
+        {
+          "name": "タイジュ地方-もぎもぎ台地(昼夜/リンゴ限定)",
+          "sourceUrl": "https://gamewith.jp/monsters4/591417"
+        }
+      ],
       "talents": [
         {
           "name": "呪縛",
@@ -50335,7 +51826,12 @@
           "result": "ソイソルジャー"
         }
       ],
-      "locations": [],
+      "locations": [
+        {
+          "name": "タイジュ地方-ネクタリア湖(昼夜)",
+          "sourceUrl": "https://gamewith.jp/monsters4/591462"
+        }
+      ],
       "talents": [
         {
           "name": "ミステリアス",
@@ -50587,7 +52083,32 @@
           "result": "どくろクラゲ"
         }
       ],
-      "locations": [],
+      "locations": [
+        {
+          "name": "タイジュ地方-愁嘆の魔巣_6階(昼夜)",
+          "sourceUrl": "https://gamewith.jp/monsters4/591445"
+        },
+        {
+          "name": "タイジュ地方-愁嘆の魔巣_8階(昼夜)",
+          "sourceUrl": "https://gamewith.jp/monsters4/591445"
+        },
+        {
+          "name": "タイジュ地方-愁嘆の魔巣_10階(昼夜)",
+          "sourceUrl": "https://gamewith.jp/monsters4/591445"
+        },
+        {
+          "name": "タイジュ地方-愁嘆の魔巣_11階(昼夜)",
+          "sourceUrl": "https://gamewith.jp/monsters4/591445"
+        },
+        {
+          "name": "タイジュ地方-愁嘆の魔巣_12階(昼夜)",
+          "sourceUrl": "https://gamewith.jp/monsters4/591445"
+        },
+        {
+          "name": "タイジュ地方-愁嘆の魔巣_14階(昼夜)",
+          "sourceUrl": "https://gamewith.jp/monsters4/591445"
+        }
+      ],
       "talents": [
         {
           "name": "水の安らぎ",
@@ -51266,7 +52787,20 @@
           "result": "しにがみきぞく"
         }
       ],
-      "locations": [],
+      "locations": [
+        {
+          "name": "タイジュ地方-愁嘆の魔巣_11階(昼夜)",
+          "sourceUrl": "https://gamewith.jp/monsters4/591081"
+        },
+        {
+          "name": "タイジュ地方-愁嘆の魔巣_14階(昼夜)",
+          "sourceUrl": "https://gamewith.jp/monsters4/591081"
+        },
+        {
+          "name": "タイジュ地方-愁嘆の魔巣_15階(昼夜)",
+          "sourceUrl": "https://gamewith.jp/monsters4/591081"
+        }
+      ],
       "talents": [
         {
           "name": "ダークホース",
@@ -52642,7 +54176,20 @@
         "agility": 480,
         "wisdom": 310
       },
-      "uses": []
+      "uses": [
+        {
+          "type": "4体配合",
+          "source": "バラモスゾンビ",
+          "otherParents": [
+            "邪神ニズゼルファ",
+            "シドー",
+            "キングヒドラ"
+          ],
+          "result": "ゾーマ",
+          "sourceUrl": "https://gamewith.jp/monsters4/592086",
+          "note": "邪神ニズゼルファ×シドー×キングヒドラ×バラモスゾンビ / ※Dクラス闘技場クリア後から配合可能"
+        }
+      ]
     },
     {
       "id": "listed-7b9b7150534a",
@@ -53523,7 +55070,20 @@
         "agility": 460,
         "wisdom": 810
       },
-      "uses": []
+      "uses": [
+        {
+          "type": "4体配合",
+          "source": "暗黒神ラプソーン",
+          "otherParents": [
+            "竜王",
+            "はくりゅうおう",
+            "神さま"
+          ],
+          "result": "竜神王",
+          "sourceUrl": "https://gamewith.jp/monsters4/592082",
+          "note": "竜王×はくりゅうおう×暗黒神ラプソーン×神さま / ※Dクラス闘技場クリア後から配合可能"
+        }
+      ]
     },
     {
       "id": "listed-0293e28c4dfd",
@@ -53840,7 +55400,20 @@
         "agility": 360,
         "wisdom": 770
       },
-      "uses": []
+      "uses": [
+        {
+          "type": "4体配合",
+          "source": "シドー",
+          "otherParents": [
+            "邪神ニズゼルファ",
+            "キングヒドラ",
+            "バラモスゾンビ"
+          ],
+          "result": "ゾーマ",
+          "sourceUrl": "https://gamewith.jp/monsters4/592086",
+          "note": "邪神ニズゼルファ×シドー×キングヒドラ×バラモスゾンビ / ※Dクラス闘技場クリア後から配合可能"
+        }
+      ]
     },
     {
       "id": "listed-43376ec03724",
@@ -53910,7 +55483,20 @@
         "agility": 630,
         "wisdom": 480
       },
-      "uses": []
+      "uses": [
+        {
+          "type": "4体配合",
+          "source": "邪黒鳥テペル",
+          "otherParents": [
+            "ゾーマ",
+            "エスターク",
+            "ダークドレアム"
+          ],
+          "result": "真邪黒鳥テペル",
+          "sourceUrl": "https://gamewith.jp/monsters4/592081",
+          "note": "邪黒鳥テペル×ゾーマ×エスターク×ダークドレアム / ※Dクラス闘技場クリア後から配合可能"
+        }
+      ]
     },
     {
       "id": "listed-dc4c3968df10",
@@ -54024,7 +55610,12 @@
         }
       ],
       "locations": [],
-      "talents": [],
+      "talents": [
+        {
+          "name": "聖鳥エルロ",
+          "primary": true
+        }
+      ],
       "acquisitionNotes": [],
       "traits": {
         "S": [
@@ -54163,6 +55754,16 @@
           "result": "邪黒鳥テペル",
           "sourceUrl": "https://gamewith.jp/monsters4/591398",
           "note": "聖鳥テペル×凶座長グルゴーマ"
+        },
+        {
+          "type": "特殊配合",
+          "source": "聖鳥テペル",
+          "otherParents": [
+            "しんりゅう"
+          ],
+          "result": "ラーミア",
+          "sourceUrl": "https://gamewith.jp/monsters4/592085",
+          "note": "しんりゅう×聖鳥テペル / ※Dクラス闘技場クリア後から配合可能"
         }
       ]
     },
@@ -54236,7 +55837,20 @@
         "agility": 440,
         "wisdom": 500
       },
-      "uses": []
+      "uses": [
+        {
+          "type": "4体配合",
+          "source": "大魔王ウルノーガ",
+          "otherParents": [
+            "邪神の子",
+            "冥獣王ネルゲル",
+            "ケイローン"
+          ],
+          "result": "邪神ニズゼルファ",
+          "sourceUrl": "https://gamewith.jp/monsters4/592083",
+          "note": "大魔王ウルノーガ×邪神の子×冥獣王ネルゲル×ケイローン / ※Dクラス闘技場クリア後から配合可能"
+        }
+      ]
     },
     {
       "id": "listed-55febf7dc2eb",
@@ -54389,7 +56003,20 @@
         "agility": 560,
         "wisdom": 640
       },
-      "uses": []
+      "uses": [
+        {
+          "type": "4体配合",
+          "source": "デスタムーア",
+          "otherParents": [
+            "竜神王",
+            "邪竜軍王ガリンガ",
+            "デスピサロ"
+          ],
+          "result": "ダークドレアム",
+          "sourceUrl": "https://gamewith.jp/monsters4/592087",
+          "note": "デスタムーア×竜神王×邪竜軍王ガリンガ×デスピサロ / ※Dクラス闘技場クリア後から配合可能"
+        }
+      ]
     },
     {
       "id": "listed-cdf34a8ba3e2",
@@ -54473,6 +56100,18 @@
           "result": "エスターク",
           "sourceUrl": "https://gamewith.jp/monsters4/591152",
           "note": "デスピサロ×ランディオル大帝×ミルドラース×ブオーン / ※Dクラス闘技場クリア後から配合可能"
+        },
+        {
+          "type": "4体配合",
+          "source": "デスピサロ",
+          "otherParents": [
+            "デスタムーア",
+            "竜神王",
+            "邪竜軍王ガリンガ"
+          ],
+          "result": "ダークドレアム",
+          "sourceUrl": "https://gamewith.jp/monsters4/592087",
+          "note": "デスタムーア×竜神王×邪竜軍王ガリンガ×デスピサロ / ※Dクラス闘技場クリア後から配合可能"
         }
       ]
     },
@@ -55058,7 +56697,20 @@
         "agility": 590,
         "wisdom": 680
       },
-      "uses": []
+      "uses": [
+        {
+          "type": "4体配合",
+          "source": "冥獣王ネルゲル",
+          "otherParents": [
+            "大魔王ウルノーガ",
+            "邪神の子",
+            "ケイローン"
+          ],
+          "result": "邪神ニズゼルファ",
+          "sourceUrl": "https://gamewith.jp/monsters4/592083",
+          "note": "大魔王ウルノーガ×邪神の子×冥獣王ネルゲル×ケイローン / ※Dクラス闘技場クリア後から配合可能"
+        }
+      ]
     },
     {
       "id": "listed-98232045bd34",
@@ -55393,7 +57045,20 @@
         "agility": 440,
         "wisdom": 450
       },
-      "uses": []
+      "uses": [
+        {
+          "type": "4体配合",
+          "source": "エスターク",
+          "otherParents": [
+            "邪黒鳥テペル",
+            "ゾーマ",
+            "ダークドレアム"
+          ],
+          "result": "真邪黒鳥テペル",
+          "sourceUrl": "https://gamewith.jp/monsters4/592081",
+          "note": "邪黒鳥テペル×ゾーマ×エスターク×ダークドレアム / ※Dクラス闘技場クリア後から配合可能"
+        }
+      ]
     },
     {
       "id": "listed-4f89709e3f04",
@@ -55464,6 +57129,426 @@
         "defence": 510,
         "agility": 480,
         "wisdom": 680
+      },
+      "uses": [
+        {
+          "type": "4体配合",
+          "source": "神さま",
+          "otherParents": [
+            "竜王",
+            "はくりゅうおう",
+            "暗黒神ラプソーン"
+          ],
+          "result": "竜神王",
+          "sourceUrl": "https://gamewith.jp/monsters4/592082",
+          "note": "竜王×はくりゅうおう×暗黒神ラプソーン×神さま / ※Dクラス闘技場クリア後から配合可能"
+        }
+      ]
+    },
+    {
+      "id": "listed-1fce178464cf",
+      "name": "邪神ニズゼルファ",
+      "no": 569,
+      "rank": "X",
+      "family": "???系",
+      "recipes": [
+        {
+          "type": "4体配合",
+          "parents": [
+            "大魔王ウルノーガ",
+            "邪神の子",
+            "冥獣王ネルゲル",
+            "ケイローン"
+          ],
+          "note": "大魔王ウルノーガ×邪神の子×冥獣王ネルゲル×ケイローン / ※Dクラス闘技場クリア後から配合可能",
+          "sourceUrl": "https://gamewith.jp/monsters4/592083",
+          "result": "邪神ニズゼルファ"
+        }
+      ],
+      "locations": [],
+      "talents": [
+        {
+          "name": "邪神ニズゼルファ",
+          "primary": true
+        }
+      ],
+      "acquisitionNotes": [
+        "※Dクラス闘技場クリア後から配合可能"
+      ],
+      "traits": {
+        "S": [
+          {
+            "name": "会心完全ガード",
+            "level": null
+          },
+          {
+            "name": "闇ブレイク大",
+            "level": null
+          },
+          {
+            "name": "やみのはどう",
+            "level": null
+          }
+        ],
+        "L": [
+          {
+            "name": "2〜3回行動",
+            "level": null
+          },
+          {
+            "name": "ギャンブルボディ",
+            "level": null
+          },
+          {
+            "name": "全ガードブレイク",
+            "level": null
+          }
+        ]
+      },
+      "eggs": [],
+      "sourceUrl": "https://gamewith.jp/monsters4/592083",
+      "dataStatus": "details",
+      "nameStatus": "",
+      "stats": {
+        "hp": 1340,
+        "mp": 330,
+        "attack": 740,
+        "defence": 650,
+        "agility": 410,
+        "wisdom": 660
+      },
+      "uses": [
+        {
+          "type": "4体配合",
+          "source": "邪神ニズゼルファ",
+          "otherParents": [
+            "シドー",
+            "キングヒドラ",
+            "バラモスゾンビ"
+          ],
+          "result": "ゾーマ",
+          "sourceUrl": "https://gamewith.jp/monsters4/592086",
+          "note": "邪神ニズゼルファ×シドー×キングヒドラ×バラモスゾンビ / ※Dクラス闘技場クリア後から配合可能"
+        }
+      ]
+    },
+    {
+      "id": "listed-9abfb08d0516",
+      "name": "真邪黒鳥テペル",
+      "no": 570,
+      "rank": "X",
+      "family": "???系",
+      "recipes": [
+        {
+          "type": "4体配合",
+          "parents": [
+            "邪黒鳥テペル",
+            "ゾーマ",
+            "エスターク",
+            "ダークドレアム"
+          ],
+          "note": "邪黒鳥テペル×ゾーマ×エスターク×ダークドレアム / ※Dクラス闘技場クリア後から配合可能",
+          "sourceUrl": "https://gamewith.jp/monsters4/592081",
+          "result": "真邪黒鳥テペル"
+        }
+      ],
+      "locations": [],
+      "talents": [
+        {
+          "name": "真邪黒鳥テペル",
+          "primary": true
+        }
+      ],
+      "acquisitionNotes": [
+        "※Dクラス闘技場クリア後から配合可能"
+      ],
+      "traits": {
+        "S": [
+          {
+            "name": "死の瘴気",
+            "level": null
+          },
+          {
+            "name": "どくブレイク大",
+            "level": null
+          },
+          {
+            "name": "即死ブレイク大",
+            "level": null
+          }
+        ],
+        "L": [
+          {
+            "name": "2〜3回行動",
+            "level": null
+          },
+          {
+            "name": "心眼",
+            "level": null
+          },
+          {
+            "name": "全ガードブレイク",
+            "level": null
+          }
+        ]
+      },
+      "eggs": [],
+      "sourceUrl": "https://gamewith.jp/monsters4/592081",
+      "dataStatus": "details",
+      "nameStatus": "",
+      "stats": {
+        "hp": 1300,
+        "mp": 450,
+        "attack": 610,
+        "defence": 430,
+        "agility": 650,
+        "wisdom": 600
+      },
+      "uses": []
+    },
+    {
+      "id": "listed-93e3591737d2",
+      "name": "ゾーマ",
+      "no": 571,
+      "rank": "X",
+      "family": "???系",
+      "recipes": [
+        {
+          "type": "4体配合",
+          "parents": [
+            "邪神ニズゼルファ",
+            "シドー",
+            "キングヒドラ",
+            "バラモスゾンビ"
+          ],
+          "note": "邪神ニズゼルファ×シドー×キングヒドラ×バラモスゾンビ / ※Dクラス闘技場クリア後から配合可能",
+          "sourceUrl": "https://gamewith.jp/monsters4/592086",
+          "result": "ゾーマ"
+        }
+      ],
+      "locations": [],
+      "talents": [
+        {
+          "name": "ゾーマ",
+          "primary": true
+        }
+      ],
+      "acquisitionNotes": [
+        "※Dクラス闘技場クリア後から配合可能"
+      ],
+      "traits": {
+        "S": [
+          {
+            "name": "いてつくはどう",
+            "level": null
+          },
+          {
+            "name": "氷結ブレイク大",
+            "level": null
+          },
+          {
+            "name": "闇ブレイク大",
+            "level": null
+          }
+        ],
+        "L": [
+          {
+            "name": "2回行動",
+            "level": null
+          },
+          {
+            "name": "秘めたるチカラ",
+            "level": null
+          },
+          {
+            "name": "氷結のコツ",
+            "level": null
+          }
+        ]
+      },
+      "eggs": [],
+      "sourceUrl": "https://gamewith.jp/monsters4/592086",
+      "dataStatus": "details",
+      "nameStatus": "",
+      "stats": {
+        "hp": 1230,
+        "mp": 580,
+        "attack": 580,
+        "defence": 630,
+        "agility": 540,
+        "wisdom": 830
+      },
+      "uses": [
+        {
+          "type": "4体配合",
+          "source": "ゾーマ",
+          "otherParents": [
+            "邪黒鳥テペル",
+            "エスターク",
+            "ダークドレアム"
+          ],
+          "result": "真邪黒鳥テペル",
+          "sourceUrl": "https://gamewith.jp/monsters4/592081",
+          "note": "邪黒鳥テペル×ゾーマ×エスターク×ダークドレアム / ※Dクラス闘技場クリア後から配合可能"
+        }
+      ]
+    },
+    {
+      "id": "listed-e252a5d1f6d1",
+      "name": "ダークドレアム",
+      "no": 572,
+      "rank": "X",
+      "family": "???系",
+      "recipes": [
+        {
+          "type": "4体配合",
+          "parents": [
+            "デスタムーア",
+            "竜神王",
+            "邪竜軍王ガリンガ",
+            "デスピサロ"
+          ],
+          "note": "デスタムーア×竜神王×邪竜軍王ガリンガ×デスピサロ / ※Dクラス闘技場クリア後から配合可能",
+          "sourceUrl": "https://gamewith.jp/monsters4/592087",
+          "result": "ダークドレアム"
+        }
+      ],
+      "locations": [],
+      "talents": [
+        {
+          "name": "ダークドレアム",
+          "primary": true
+        }
+      ],
+      "acquisitionNotes": [
+        "※Dクラス闘技場クリア後から配合可能"
+      ],
+      "traits": {
+        "S": [
+          {
+            "name": "1〜2回行動",
+            "level": null
+          },
+          {
+            "name": "バトルマニア",
+            "level": null
+          },
+          {
+            "name": "いてつくはどう",
+            "level": null
+          }
+        ],
+        "L": [
+          {
+            "name": "光ブレイク大",
+            "level": null
+          },
+          {
+            "name": "秘めたるチカラ",
+            "level": null
+          },
+          {
+            "name": "心眼",
+            "level": null
+          }
+        ]
+      },
+      "eggs": [],
+      "sourceUrl": "https://gamewith.jp/monsters4/592087",
+      "dataStatus": "details",
+      "nameStatus": "",
+      "stats": {
+        "hp": 1300,
+        "mp": 370,
+        "attack": 750,
+        "defence": 500,
+        "agility": 560,
+        "wisdom": 510
+      },
+      "uses": [
+        {
+          "type": "4体配合",
+          "source": "ダークドレアム",
+          "otherParents": [
+            "邪黒鳥テペル",
+            "ゾーマ",
+            "エスターク"
+          ],
+          "result": "真邪黒鳥テペル",
+          "sourceUrl": "https://gamewith.jp/monsters4/592081",
+          "note": "邪黒鳥テペル×ゾーマ×エスターク×ダークドレアム / ※Dクラス闘技場クリア後から配合可能"
+        }
+      ]
+    },
+    {
+      "id": "listed-62f05cf9b916",
+      "name": "ラーミア",
+      "no": 573,
+      "rank": "X",
+      "family": "???系",
+      "recipes": [
+        {
+          "type": "特殊配合",
+          "parents": [
+            "しんりゅう",
+            "聖鳥テペル"
+          ],
+          "note": "しんりゅう×聖鳥テペル / ※Dクラス闘技場クリア後から配合可能",
+          "sourceUrl": "https://gamewith.jp/monsters4/592085",
+          "result": "ラーミア"
+        }
+      ],
+      "locations": [],
+      "talents": [
+        {
+          "name": "ラーミア",
+          "primary": true
+        }
+      ],
+      "acquisitionNotes": [
+        "※Dクラス闘技場クリア後から配合可能"
+      ],
+      "traits": {
+        "S": [
+          {
+            "name": "再生",
+            "level": null
+          },
+          {
+            "name": "聖なる護り",
+            "level": null
+          },
+          {
+            "name": "回復のコツ",
+            "level": null
+          }
+        ],
+        "L": [
+          {
+            "name": "2〜3回行動",
+            "level": null
+          },
+          {
+            "name": "ひかりのはどう",
+            "level": null
+          },
+          {
+            "name": "聖なる癒やし",
+            "level": null
+          }
+        ]
+      },
+      "eggs": [],
+      "sourceUrl": "https://gamewith.jp/monsters4/592085",
+      "dataStatus": "details",
+      "nameStatus": "",
+      "stats": {
+        "hp": 1490,
+        "mp": 310,
+        "attack": 430,
+        "defence": 480,
+        "agility": 620,
+        "wisdom": 650
       },
       "uses": []
     },
@@ -55725,7 +57810,7 @@
             "デザートデーモン"
           ],
           "result": "グリズリー",
-          "sourceUrl": "https://gamewith.jp/monsters4/576882",
+          "sourceUrl": "https://gamewith.jp/monsters4/591757",
           "note": "よくぼうキャット×デザートデーモン"
         }
       ]
@@ -55933,72 +58018,6 @@
           "note": "てれびあん×ふくぶくろ"
         }
       ]
-    },
-    {
-      "id": "listed-e252a5d1f6d1",
-      "name": "ダークドレアム",
-      "no": null,
-      "rank": "",
-      "family": "???系",
-      "recipes": [],
-      "locations": [],
-      "talents": [],
-      "acquisitionNotes": [
-        "※内定"
-      ],
-      "traits": {
-        "S": [],
-        "L": []
-      },
-      "eggs": [],
-      "sourceUrl": "https://gamewith.jp/monsters4/563338",
-      "dataStatus": "announced",
-      "nameStatus": "",
-      "uses": []
-    },
-    {
-      "id": "listed-93e3591737d2",
-      "name": "ゾーマ",
-      "no": null,
-      "rank": "",
-      "family": "???系",
-      "recipes": [],
-      "locations": [],
-      "talents": [],
-      "acquisitionNotes": [
-        "※内定"
-      ],
-      "traits": {
-        "S": [],
-        "L": []
-      },
-      "eggs": [],
-      "sourceUrl": "https://gamewith.jp/monsters4/563338",
-      "dataStatus": "announced",
-      "nameStatus": "",
-      "uses": []
-    },
-    {
-      "id": "listed-62f05cf9b916",
-      "name": "ラーミア",
-      "no": null,
-      "rank": "",
-      "family": "???系",
-      "recipes": [],
-      "locations": [],
-      "talents": [],
-      "acquisitionNotes": [
-        "※内定"
-      ],
-      "traits": {
-        "S": [],
-        "L": []
-      },
-      "eggs": [],
-      "sourceUrl": "https://gamewith.jp/monsters4/563338",
-      "dataStatus": "announced",
-      "nameStatus": "",
-      "uses": []
     },
     {
       "id": "listed-9127709f9095",

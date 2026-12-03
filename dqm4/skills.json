@@ -1,6 +1,6 @@
 {
   "game": "DQM4",
-  "checkedAt": "2026-12-02",
+  "checkedAt": "2026-12-03",
   "sourceUrl": "https://gamewith.jp/monsters4/563338",
   "skills": [
     {
@@ -11222,6 +11222,404 @@
       "recipes": [],
       "evolvesTo": [],
       "sourceUrl": "https://gamewith.jp/monsters4/591548"
+    },
+    {
+      "name": "ダークドレアム",
+      "abilities": [
+        {
+          "name": "バイキルト",
+          "points": 10
+        },
+        {
+          "name": "はやぶさ斬り",
+          "points": 20
+        },
+        {
+          "name": "ギガデイン",
+          "points": 30
+        },
+        {
+          "name": "蒼天魔斬",
+          "points": 50
+        },
+        {
+          "name": "キングダムソード",
+          "points": 70
+        },
+        {
+          "name": "おぞましいおたけび",
+          "points": 85
+        },
+        {
+          "name": "グランドクロス",
+          "points": 100
+        },
+        {
+          "name": "絶対零度",
+          "points": 120
+        },
+        {
+          "name": "ギガクロスブレイク",
+          "points": 150
+        },
+        {
+          "name": "いてつくはどう",
+          "points": 200
+        }
+      ],
+      "maxPoints": 200,
+      "recipes": [],
+      "evolvesTo": [],
+      "sourceUrl": "https://gamewith.jp/monsters4/592099"
+    },
+    {
+      "name": "ゾーマ",
+      "abilities": [
+        {
+          "name": "こごえる吹雪",
+          "points": 10
+        },
+        {
+          "name": "邪悪なひかり",
+          "points": 20
+        },
+        {
+          "name": "マヒャデドス",
+          "points": 30
+        },
+        {
+          "name": "かしこさ+16",
+          "points": 50
+        },
+        {
+          "name": "マホカンタ",
+          "points": 70
+        },
+        {
+          "name": "氷結のじゅばく",
+          "points": 85
+        },
+        {
+          "name": "絶対零度",
+          "points": 100
+        },
+        {
+          "name": "自動HP回復",
+          "points": 120
+        },
+        {
+          "name": "いてつくはどう",
+          "points": 150
+        },
+        {
+          "name": "ビッグバン",
+          "points": 200
+        }
+      ],
+      "maxPoints": 200,
+      "recipes": [],
+      "evolvesTo": [],
+      "sourceUrl": "https://gamewith.jp/monsters4/592100"
+    },
+    {
+      "name": "ラーミア",
+      "abilities": [
+        {
+          "name": "ひかりの息",
+          "points": 10
+        },
+        {
+          "name": "ベホイム",
+          "points": 20
+        },
+        {
+          "name": "リザオラル",
+          "points": 30
+        },
+        {
+          "name": "かしこさ+8",
+          "points": 50
+        },
+        {
+          "name": "グランドクロス",
+          "points": 70
+        },
+        {
+          "name": "かしこさ+16",
+          "points": 85
+        },
+        {
+          "name": "シャイニングボウ",
+          "points": 100
+        },
+        {
+          "name": "ミラクルバリア",
+          "points": 120
+        },
+        {
+          "name": "ひかりのはどう",
+          "points": 150
+        },
+        {
+          "name": "メガザル",
+          "points": 200
+        }
+      ],
+      "maxPoints": 200,
+      "recipes": [],
+      "evolvesTo": [],
+      "sourceUrl": "https://gamewith.jp/monsters4/592101"
+    },
+    {
+      "name": "しんりゅう",
+      "abilities": [
+        {
+          "name": "こごえる吹雪",
+          "points": 10
+        },
+        {
+          "name": "息をすいこむ",
+          "points": 20
+        },
+        {
+          "name": "マダンチョ",
+          "points": 30
+        },
+        {
+          "name": "しゃくねつ",
+          "points": 50
+        },
+        {
+          "name": "守備力+8",
+          "points": 70
+        },
+        {
+          "name": "ジゴデイン",
+          "points": 85
+        },
+        {
+          "name": "守備力+16",
+          "points": 100
+        },
+        {
+          "name": "煉獄火炎",
+          "points": 120
+        },
+        {
+          "name": "絶対零度",
+          "points": 150
+        },
+        {
+          "name": "ひかりのはどう",
+          "points": 200
+        }
+      ],
+      "maxPoints": 200,
+      "recipes": [],
+      "evolvesTo": [],
+      "sourceUrl": "https://gamewith.jp/monsters4/592102"
+    },
+    {
+      "name": "邪神ニズゼルファ",
+      "abilities": [
+        {
+          "name": "めいそう",
+          "points": 10
+        },
+        {
+          "name": "どくこうげき",
+          "points": 20
+        },
+        {
+          "name": "こんらんこうげき",
+          "points": 30
+        },
+        {
+          "name": "マヒこうげき",
+          "points": 50
+        },
+        {
+          "name": "最大HP+8",
+          "points": 70
+        },
+        {
+          "name": "特技名未確認（参照ID：122）",
+          "points": 85,
+          "sourceId": "122",
+          "dataStatus": "unconfirmed"
+        },
+        {
+          "name": "イオグランデ",
+          "points": 100
+        },
+        {
+          "name": "最大HP+12",
+          "points": 120
+        },
+        {
+          "name": "やみのはどう",
+          "points": 150
+        },
+        {
+          "name": "特技名未確認（参照ID：222）",
+          "points": 200,
+          "sourceId": "222",
+          "dataStatus": "unconfirmed"
+        }
+      ],
+      "maxPoints": 200,
+      "recipes": [],
+      "evolvesTo": [],
+      "sourceUrl": "https://gamewith.jp/monsters4/592103"
+    },
+    {
+      "name": "竜神王",
+      "abilities": [
+        {
+          "name": "フバーハ",
+          "points": 10
+        },
+        {
+          "name": "しゃくねつ",
+          "points": 20
+        },
+        {
+          "name": "かがやく息",
+          "points": 30
+        },
+        {
+          "name": "おたけび",
+          "points": 50
+        },
+        {
+          "name": "ミラクルバリア",
+          "points": 70
+        },
+        {
+          "name": "ジゴデイン",
+          "points": 85
+        },
+        {
+          "name": "煉獄火炎",
+          "points": 100
+        },
+        {
+          "name": "攻撃力+12",
+          "points": 120
+        },
+        {
+          "name": "マダンテ",
+          "points": 150
+        },
+        {
+          "name": "ギガクロスブレイク",
+          "points": 200
+        }
+      ],
+      "maxPoints": 200,
+      "recipes": [],
+      "evolvesTo": [],
+      "sourceUrl": "https://gamewith.jp/monsters4/592104"
+    },
+    {
+      "name": "真邪黒鳥テペル",
+      "abilities": [
+        {
+          "name": "ヴェレノーマ",
+          "points": 10
+        },
+        {
+          "name": "やけつく息",
+          "points": 20
+        },
+        {
+          "name": "はかいのひとみ",
+          "points": 30
+        },
+        {
+          "name": "邪悪なひかり",
+          "points": 50
+        },
+        {
+          "name": "ザラキ",
+          "points": 70
+        },
+        {
+          "name": "おぞましいおたけび",
+          "points": 85
+        },
+        {
+          "name": "絶対零度",
+          "points": 100
+        },
+        {
+          "name": "特技名未確認（参照ID：222）",
+          "points": 120,
+          "sourceId": "222",
+          "dataStatus": "unconfirmed"
+        },
+        {
+          "name": "いてつくはどう",
+          "points": 150
+        },
+        {
+          "name": "絶望のひとみ",
+          "points": 200
+        }
+      ],
+      "maxPoints": 200,
+      "recipes": [],
+      "evolvesTo": [],
+      "sourceUrl": "https://gamewith.jp/monsters4/592105"
+    },
+    {
+      "name": "聖鳥エルロ",
+      "abilities": [
+        {
+          "name": "ひかりの息",
+          "points": 10
+        },
+        {
+          "name": "ベホイム",
+          "points": 20
+        },
+        {
+          "name": "キラキラポーン",
+          "points": 30
+        },
+        {
+          "name": "ゴッドスマッシュ",
+          "points": 50
+        },
+        {
+          "name": "ミラクルバリア",
+          "points": 70
+        },
+        {
+          "name": "リザオラル",
+          "points": 85
+        },
+        {
+          "name": "グランドクロス",
+          "points": 100
+        },
+        {
+          "name": "ジゴデイン",
+          "points": 120
+        },
+        {
+          "name": "ビッグバン",
+          "points": 150
+        },
+        {
+          "name": "ひかりのはどう",
+          "points": 200
+        }
+      ],
+      "maxPoints": 200,
+      "recipes": [],
+      "evolvesTo": [],
+      "sourceUrl": "https://gamewith.jp/monsters4/592159"
     }
   ]
 }
