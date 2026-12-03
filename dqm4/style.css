@@ -1801,3 +1801,5 @@ h2,.plan-title{font-size:17px;line-height:1.5;margin:0 0 14px;color:#173c50}.car
 .plan-controls{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:start}.plan-controls .clearable-search{grid-column:1}.plan-controls #buildPlan{grid-column:2;grid-row:1;min-height:46px}.plan-suggestions,.plan-rank-control{grid-column:1/-1}.plan-controls datalist{display:none}@media(max-width:420px){.plan-controls{grid-template-columns:minmax(0,1fr)}.plan-controls #buildPlan{grid-column:1;grid-row:auto}}
 
 .plan-family-badge{display:inline-block;flex-shrink:0;background:#e8f2f8;color:#28536b;border:1px solid #c8deea;font-size:12px;font-weight:600;line-height:1.5;padding:3px 7px}.material-progress-row label:has(.plan-family-badge){flex-wrap:wrap}
+
+.recipe-plus-condition{background:#fff0f3;border-left-color:#bd4265;color:#783249}.recipe-plus-condition .small{color:#783249}

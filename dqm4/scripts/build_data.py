@@ -1,6 +1,7 @@
 """Build DQM4 reverse recipes from curated source. Run from any directory."""
 import json
 from pathlib import Path
+from apply_plus_recipes import apply_plus_recipes
 
 ROOT = Path(__file__).resolve().parents[1]
 
@@ -8,6 +9,7 @@ ROOT = Path(__file__).resolve().parents[1]
 def build():
     source = json.loads((ROOT / 'monsters.source.json').read_text(encoding='utf-8'))
     assert source['game'] == 'DQM4'
+    apply_plus_recipes(source)
     monsters = source['monsters']
     by_name = {m['name']: m for m in monsters}
     assert len(by_name) == len(monsters), 'Duplicate monster names'
@@ -27,10 +29,12 @@ def build():
                 by_name[parent]['uses'].append({
                     'type': recipe.get('type', '配合'), 'source': parent,
                     'otherParents': parents[:i] + parents[i+1:],
-                    'result': m['name'], 'sourceUrl': recipe['sourceUrl'], 'note': recipe.get('note', '')})
+                    'result': m['name'], 'sourceUrl': recipe['sourceUrl'], 'note': recipe.get('note', ''),
+                    **{key: recipe[key] for key in ('plusAfterMin', 'plusKind', 'plusSourceUrls') if key in recipe}})
     for file, key in [('skills.json', 'skills'), ('recommendations.json', 'teams')]:
         data = json.loads((ROOT / file).read_text(encoding='utf-8'))
         assert data['game'] == 'DQM4' and isinstance(data[key], list)
+    (ROOT / 'monsters.source.json').write_text(json.dumps({**source, 'monsters': [{k: v for k, v in m.items() if k != 'uses'} for m in monsters]}, ensure_ascii=False, indent=2) + '\n', encoding='utf-8')
     (ROOT / 'data.json').write_text(
         json.dumps(source, ensure_ascii=False, indent=2) + '\n', encoding='utf-8')
     print(f"DQM4: {len(monsters)} monsters, {sum(len(m.get('recipes', [])) for m in monsters)} recipes")

@@ -152,15 +152,18 @@ function applyRecipeRankConditions(database,conditionData){
   for(const monster of database.monsters){
     for(const recipe of monster.recipes||[]){
       const row=index.get(recipeConditionKey(monster.name,recipe.parents||[]));
-      if(row){recipe.rankCondition=row.condition;recipe.rankConditionSource=row.sourceUrl;}
+      if(row&&!recipe.plusAfterMin){recipe.rankCondition=row.condition;recipe.rankConditionSource=row.sourceUrl;}
     }
     for(const use of monster.uses||[]){
       const row=index.get(recipeConditionKey(use.result,[use.source,...(use.otherParents||[])]));
-      if(row){use.rankCondition=row.condition;use.rankConditionSource=row.sourceUrl;}
+      if(row&&!use.plusAfterMin){use.rankCondition=row.condition;use.rankConditionSource=row.sourceUrl;}
     }
   }
 }
 function recipeRankCondition(recipe){
+  if(Number.isSafeInteger(recipe.plusAfterMin)&&recipe.plusAfterMin>0){
+    return `配合後＋${recipe.plusAfterMin}以上${recipe.plusKind==='family'?'（異なる系統同士）':''}`;
+  }
   const raw=recipe.rankCondition||((recipe.note||'').match(/(?:どちらか|いずれか)[^）)\n/]+/)||[])[0];
   if(raw)return String(raw).replace(/(どちらか|いずれか)(?:が)?([XSABCDEFG])(?:ランク)?/g,'$1が$2ランク');
   const parents=recipe.parents||[recipe.source,...(recipe.otherParents||[])];
@@ -168,7 +171,7 @@ function recipeRankCondition(recipe){
 }
 function recipeRankConditionHtml(recipe){
   const condition=recipeRankCondition(recipe);
-  return condition?`<div class="recipe-rank-condition">親の条件：${esc(condition)}</div>`:'';
+  return condition?`<div class="recipe-rank-condition ${recipe.plusAfterMin?'recipe-plus-condition':''}">${recipe.plusAfterMin?'子の＋値条件':'親の条件'}：${esc(condition)}${recipe.plusAfterMin?'<div class="small">親2体の＋値の合計ではありません。配合画面に出る子の＋値を確認してください。</div>':''}</div>`:'';
 }
 
 // Search-only aliases. Display names and saved-plan identifiers remain unchanged.

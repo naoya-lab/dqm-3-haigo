@@ -18,7 +18,7 @@ assert.equal(context.recipeRankCondition({parents:['スライム','スライム'
 assert(!context.recipeRankConditionHtml({rankCondition:'<img onerror=x>'}).includes('<img'));
 assert.equal(JSON.stringify(data.monsters.map(m=>[m.id,m.recipes.map(r=>[r.parents,r.note])])),original);
 let count=0;
-for(const m of data.monsters)for(const r of m.recipes){if(r.parents.length===2&&r.parents.every(p=>p.endsWith('系'))){assert(r.rankCondition,m.name);count++;}}
+for(const m of data.monsters)for(const r of m.recipes){if(!r.plusAfterMin&&r.parents.length===2&&r.parents.every(p=>p.endsWith('系'))){assert(r.rankCondition,m.name);count++;}}
 const fixture={monsters:[{name:'結果',recipes:[{parents:['悪魔系','物質系']}],uses:[]},{name:'物質系',recipes:[],uses:[{result:'結果',source:'物質系',otherParents:['悪魔系']}]}]};
 context.applyRecipeRankConditions(fixture,{recipes:[{result:'結果',parents:['物質系','悪魔系'],condition:'どちらかE以上'}]});
 assert.equal(fixture.monsters[0].recipes[0].rankCondition,'どちらかE以上');

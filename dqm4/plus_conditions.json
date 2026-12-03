@@ -1,0 +1,79 @@
+{
+  "game": "DQM4",
+  "checkedAt": "2026-12-03",
+  "status": "攻略サイト公開情報。ゲーム内での条件確認を推奨。",
+  "familyThresholds": {
+    "F": 2,
+    "E": 6,
+    "D": 11,
+    "C": 21,
+    "B": 36
+  },
+  "familySourceUrls": [
+    "https://gamewith.jp/monsters4/571021",
+    "https://gamerch.com/monsters4/1037868",
+    "https://gamerch.com/monsters4/1037844"
+  ],
+  "specialRecipes": [
+    {
+      "result": "もりもりスライム",
+      "parents": [
+        "スライム",
+        "スライム"
+      ],
+      "plusAfterMin": 3,
+      "sourceUrls": [
+        "https://gamerch.com/monsters4/1038641",
+        "https://gamewith.jp/monsters4/590897"
+      ]
+    },
+    {
+      "result": "ジャンボドラキー",
+      "parents": [
+        "ドラキー",
+        "ドラキー"
+      ],
+      "plusAfterMin": 2,
+      "sourceUrls": [
+        "https://gamerch.com/monsters4/1038641",
+        "https://gamewith.jp/monsters4/575993"
+      ]
+    },
+    {
+      "result": "もりもりベス",
+      "parents": [
+        "スライムベス",
+        "スライムベス"
+      ],
+      "plusAfterMin": 5,
+      "sourceUrls": [
+        "https://gamerch.com/monsters4/1038641",
+        "https://gamewith.jp/monsters4/590895"
+      ]
+    },
+    {
+      "result": "ドラゴン",
+      "parents": [
+        "ドラゴンキッズ",
+        "ドラゴンキッズ"
+      ],
+      "plusAfterMin": 5,
+      "sourceUrls": [
+        "https://gamerch.com/monsters4/1038641",
+        "https://gamewith.jp/monsters4/591151"
+      ]
+    },
+    {
+      "result": "キラーマシン2",
+      "parents": [
+        "キラーマシン",
+        "キラーマシン"
+      ],
+      "plusAfterMin": 20,
+      "sourceUrls": [
+        "https://gamerch.com/monsters4/1038641",
+        "https://gamewith.jp/monsters4/590803"
+      ]
+    }
+  ]
+}

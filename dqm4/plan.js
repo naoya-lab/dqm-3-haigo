@@ -450,12 +450,18 @@ function remainingHtml(stats,rankSummary=null){
   ).join('');
 }
 
-function createMaterialRankSummary(){return {fixed:{},groups:{},unknown:0,generic:0};}
+function createMaterialRankSummary(){return {fixed:{},groups:{},unknown:0,generic:0,plus:{}};}
 function materialNodePrepared(node){
   return Boolean(planState.checked[node.key]||(node.monster&&shouldStopAtMinRank(node.monster)));
 }
 function collectMaterialRanks(node,summary){
   if(materialNodePrepared(node))return;
+  if(node.recipe?.plusAfterMin){
+    summary.plus||={};
+    const key=JSON.stringify([node.name,node.recipe.parents,node.recipe.plusAfterMin]);
+    const item=summary.plus[key]||(summary.plus[key]={name:node.name,parents:node.recipe.parents,minimum:node.recipe.plusAfterMin,count:0});
+    item.count++;
+  }
   if(!node.children.length){
     const rank=String(node.monster?.rank||'');
     if(Object.hasOwn(PLAN_RANK_ORDER,rank))summary.fixed[rank]=(summary.fixed[rank]||0)+1;
@@ -464,7 +470,7 @@ function collectMaterialRanks(node,summary){
     return;
   }
   const parents=node.recipe?.parents||[];
-  if(parents.length===2&&parents.every(name=>name.endsWith('系'))){
+  if(!node.recipe?.plusAfterMin&&parents.length===2&&parents.every(name=>name.endsWith('系'))){
     const pending=node.children.filter(child=>!materialNodePrepared(child)).map(child=>child.name).sort();
     if(pending.length){
       const condition=recipeRankCondition(node.recipe);
@@ -483,7 +489,8 @@ function collectMaterialRanks(node,summary){
 function materialRanksHtml(summary){
   const fixed=Object.entries(summary.fixed).sort((a,b)=>PLAN_RANK_ORDER[b[0]]-PLAN_RANK_ORDER[a[0]]);
   const groups=Object.values(summary.groups).sort((a,b)=>(PLAN_RANK_ORDER[b.rank]??-1)-(PLAN_RANK_ORDER[a.rank]??-1)||a.condition.localeCompare(b.condition,'ja'));
-  if(!fixed.length&&!groups.length&&!summary.unknown&&!summary.generic)return '';
+  const plus=Object.values(summary.plus||{});
+  if(!fixed.length&&!groups.length&&!summary.unknown&&!summary.generic&&!plus.length)return '';
   const conditional={};
   for(const group of groups){
     if(!group.rank||group.satisfied)continue;
@@ -504,8 +511,9 @@ function materialRanksHtml(summary){
           ${group.satisfied?'<div>残りの親に指定ランクを追加する必要はありません。</div>':group.pending.length===2?`<div>必要素材：合計${group.count*2}体${known?'。その中に'+known+'の親を最低'+group.count+'体（各組に1体）含めます。':'。親ランク条件は未確認です。'}</div>`:`<div>残り：${remaining} ×${group.count}体。${known?'準備済みの親が条件を満たせば、残りの親に'+known+'は不要です。満たさなければ残りの親に必要です。':'親ランク条件は未確認です。'}</div>`}
         </div>`;
       }).join('')}</div>`:''}
+    ${plus.length?`<h3>＋値条件がある配合</h3><p class="small">各配合で生まれる子の＋値を確認してください。以下は素材総数に追加する数ではありません。</p>${plus.map(item=>`<div class="material-rank-group recipe-plus-condition"><strong>${esc(item.name)}：配合後＋${item.minimum}以上 ×${item.count}回</strong><div>${item.parents.map(esc).join(' ＋ ')}</div></div>`).join('')}`:''}
     ${summary.unknown?`<p class="small">ランク未確認の固有素材：${summary.unknown}体</p>`:''}
-    ${summary.generic&&!groups.length?`<p class="small">系統素材${summary.generic}体のランク条件は未確認です。</p>`:''}
+    ${summary.generic&&!groups.length&&!plus.length?`<p class="small">系統素材${summary.generic}体のランク条件は未確認です。</p>`:''}
   </section>`;
 }
 
@@ -1099,7 +1107,7 @@ function savedMaterialChecklistHtml(){
       const ranks=node.children.map(child=>saved.materialRanks?.[child.key]||child.defaultMaterialRank||child.monster?.rank||'');
       const satisfied=required&&ranks.some(value=>value&&(required[2]==='以上'?PLAN_RANK_ORDER[value]>=PLAN_RANK_ORDER[required[1]]:required[2]==='以下'?PLAN_RANK_ORDER[value]<=PLAN_RANK_ORDER[required[1]]:value===required[1]));
       const assessment=required?(satisfied?' ✓ 選択ランクで条件達成':ranks.every(Boolean)?' ⚠ 選択ランクでは条件を満たしません':' ／ 親のランクを選んでください'):'';
-      return `<div id="${esc(materialProgressRowId(index,node.key))}" class="material-progress-row" style="margin-left:${Math.min(depth,5)*12}px"><label><input type="checkbox" ${checked||auto?'checked':''} ${auto?'disabled':''} onchange='toggleSavedMaterial(${index},${JSON.stringify(node.key)},${JSON.stringify(node.name)},this.checked)'> ${esc(node.name)}${node.monster?.rank?'（'+esc(node.monster.rank)+'）':''} ${planFamilyBadgeHtml(node)} ${checked?'✓ 入手・作成済み':''}</label> ${select}${condition&&!checked&&!auto?`<div class="small">親の条件：${esc(condition)}${esc(assessment)}</div>`:''}</div>`+(!checked&&!auto?node.children.map(child=>row(child,depth+1)).join(''):'');
+      return `<div id="${esc(materialProgressRowId(index,node.key))}" class="material-progress-row" style="margin-left:${Math.min(depth,5)*12}px"><label><input type="checkbox" ${checked||auto?'checked':''} ${auto?'disabled':''} onchange='toggleSavedMaterial(${index},${JSON.stringify(node.key)},${JSON.stringify(node.name)},this.checked)'> ${esc(node.name)}${node.monster?.rank?'（'+esc(node.monster.rank)+'）':''} ${planFamilyBadgeHtml(node)} ${checked?'✓ 入手・作成済み':''}</label> ${select}${condition&&!checked&&!auto?`<div class="small">${node.recipe?.plusAfterMin?'子の＋値条件':'親の条件'}：${esc(condition)}${esc(assessment)}</div>`:''}</div>`+(!checked&&!auto?node.children.map(child=>row(child,depth+1)).join(''):'');
     }
     html+=`<details class="material-progress-route" open><summary>${esc(saved.target)}</summary>${row(root)}</details>`;
   });}finally{planState=original;}
