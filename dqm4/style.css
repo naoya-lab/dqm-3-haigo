@@ -1793,3 +1793,5 @@ h2,.plan-title{font-size:17px;line-height:1.5;margin:0 0 14px;color:#173c50}.car
 }
 
 .preparation-note{background:#e8f1f6;border:1px solid #c3d7e3;color:#36576b;font-size:13px;padding:12px 14px;line-height:1.7}
+
+.clearable-search{position:relative;flex:1;min-width:0;width:100%}.clearable-search input{padding-right:50px;width:100%}.search-clear{position:absolute;right:3px;top:50%;transform:translateY(-50%);width:44px;height:44px;min-width:44px;border:0;border-radius:9px;background:transparent;color:#476274;font-size:28px;line-height:1;display:grid;place-items:center}.search-clear:active{background:#e2edf2}.clearable-search:has(input:placeholder-shown) .search-clear{display:none}.clearable-search input::-webkit-search-cancel-button{-webkit-appearance:none}
