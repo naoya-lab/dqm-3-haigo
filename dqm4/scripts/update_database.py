@@ -115,7 +115,11 @@ def collect(page):
         for ability in raw.get('tgs', []):
             name = ability.get('n') or moves.get(ability.get('id'), {}).get('n')
             if not name:
-                raise ValueError('Unknown move reference')
+                # The public listing can temporarily reference an unpublished move.
+                # Keep the explicit SP without inventing a DQM3/DQM4 move name.
+                abilities.append({'name': '特技名未確認（参照ID：' + str(ability.get('id', '?')) + '）',
+                                  'points': ability['sp'], 'sourceId': ability.get('id'), 'dataStatus': 'unconfirmed'})
+                continue
             abilities.append({'name': name, 'points': ability['sp']})
         skill_entries.append({'name': raw['n'], 'abilities': abilities, 'maxPoints': max((a['points'] for a in abilities), default=0),
                               'recipes': [], 'evolvesTo': [], 'sourceUrl': 'https://gamewith.jp/monsters4/' + raw['aid'] if raw.get('aid') else URL})
