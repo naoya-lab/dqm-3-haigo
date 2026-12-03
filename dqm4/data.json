@@ -127,7 +127,13 @@
           ],
           "result": "もりもりスライム",
           "sourceUrl": "https://gamewith.jp/monsters4/590897",
-          "note": "スライム×スライム(配合後+3必要)"
+          "note": "スライム×スライム(配合後+3必要)",
+          "plusAfterMin": 3,
+          "plusKind": "special",
+          "plusSourceUrls": [
+            "https://gamerch.com/monsters4/1038641",
+            "https://gamewith.jp/monsters4/590897"
+          ]
         },
         {
           "type": "特殊配合",
@@ -137,7 +143,13 @@
           ],
           "result": "もりもりスライム",
           "sourceUrl": "https://gamewith.jp/monsters4/590897",
-          "note": "スライム×スライム(配合後+3必要)"
+          "note": "スライム×スライム(配合後+3必要)",
+          "plusAfterMin": 3,
+          "plusKind": "special",
+          "plusSourceUrls": [
+            "https://gamerch.com/monsters4/1038641",
+            "https://gamewith.jp/monsters4/590897"
+          ]
         }
       ]
     },
@@ -1537,6 +1549,23 @@
           "note": "スライム系×ゾンビ系",
           "sourceUrl": "https://gamewith.jp/monsters4/575947",
           "result": "スノーム"
+        },
+        {
+          "type": "プラス値配合",
+          "parents": [
+            "スライム系",
+            "ゾンビ系"
+          ],
+          "sourceUrl": "https://gamewith.jp/monsters4/571021",
+          "note": "異なる系統同士。配合後の子の＋値が条件を満たす場合の追加候補。",
+          "plusAfterMin": 2,
+          "plusKind": "family",
+          "plusSourceUrls": [
+            "https://gamewith.jp/monsters4/571021",
+            "https://gamerch.com/monsters4/1037868",
+            "https://gamerch.com/monsters4/1037844"
+          ],
+          "result": "スノーム"
         }
       ],
       "locations": [],
@@ -1647,6 +1676,23 @@
           ],
           "note": "スライムつむり×ドロル",
           "sourceUrl": "https://gamewith.jp/monsters4/575971",
+          "result": "スライムカルゴ"
+        },
+        {
+          "type": "プラス値配合",
+          "parents": [
+            "スライム系",
+            "物質系"
+          ],
+          "sourceUrl": "https://gamewith.jp/monsters4/571021",
+          "note": "異なる系統同士。配合後の子の＋値が条件を満たす場合の追加候補。",
+          "plusAfterMin": 2,
+          "plusKind": "family",
+          "plusSourceUrls": [
+            "https://gamewith.jp/monsters4/571021",
+            "https://gamerch.com/monsters4/1037868",
+            "https://gamerch.com/monsters4/1037844"
+          ],
           "result": "スライムカルゴ"
         }
       ],
@@ -1767,6 +1813,23 @@
           ],
           "note": "スライムタワー×メソコボルト",
           "sourceUrl": "https://gamewith.jp/monsters4/575880",
+          "result": "スライムナイト"
+        },
+        {
+          "type": "プラス値配合",
+          "parents": [
+            "スライム系",
+            "悪魔系"
+          ],
+          "sourceUrl": "https://gamewith.jp/monsters4/571021",
+          "note": "異なる系統同士。配合後の子の＋値が条件を満たす場合の追加候補。",
+          "plusAfterMin": 2,
+          "plusKind": "family",
+          "plusSourceUrls": [
+            "https://gamewith.jp/monsters4/571021",
+            "https://gamerch.com/monsters4/1037868",
+            "https://gamerch.com/monsters4/1037844"
+          ],
           "result": "スライムナイト"
         }
       ],
@@ -1950,7 +2013,13 @@
           ],
           "result": "もりもりベス",
           "sourceUrl": "https://gamewith.jp/monsters4/590895",
-          "note": "スライムベス×スライムベス(配合後+5必要)"
+          "note": "スライムベス×スライムベス(配合後+5必要)",
+          "plusAfterMin": 5,
+          "plusKind": "special",
+          "plusSourceUrls": [
+            "https://gamerch.com/monsters4/1038641",
+            "https://gamewith.jp/monsters4/590895"
+          ]
         },
         {
           "type": "特殊配合",
@@ -1960,7 +2029,13 @@
           ],
           "result": "もりもりベス",
           "sourceUrl": "https://gamewith.jp/monsters4/590895",
-          "note": "スライムベス×スライムベス(配合後+5必要)"
+          "note": "スライムベス×スライムベス(配合後+5必要)",
+          "plusAfterMin": 5,
+          "plusKind": "special",
+          "plusSourceUrls": [
+            "https://gamerch.com/monsters4/1038641",
+            "https://gamewith.jp/monsters4/590895"
+          ]
         }
       ]
     },
@@ -1989,6 +2064,23 @@
           ],
           "note": "スライムツリー×自然系",
           "sourceUrl": "https://gamewith.jp/monsters4/575972",
+          "result": "たまねぎスライム"
+        },
+        {
+          "type": "プラス値配合",
+          "parents": [
+            "スライム系",
+            "自然系"
+          ],
+          "sourceUrl": "https://gamewith.jp/monsters4/571021",
+          "note": "異なる系統同士。配合後の子の＋値が条件を満たす場合の追加候補。",
+          "plusAfterMin": 2,
+          "plusKind": "family",
+          "plusSourceUrls": [
+            "https://gamewith.jp/monsters4/571021",
+            "https://gamerch.com/monsters4/1037868",
+            "https://gamerch.com/monsters4/1037844"
+          ],
           "result": "たまねぎスライム"
         }
       ],
@@ -2095,6 +2187,23 @@
           ],
           "note": "スライム×ドラゴン系",
           "sourceUrl": "https://gamewith.jp/monsters4/575882",
+          "result": "ドラゴスライム"
+        },
+        {
+          "type": "プラス値配合",
+          "parents": [
+            "スライム系",
+            "ドラゴン系"
+          ],
+          "sourceUrl": "https://gamewith.jp/monsters4/571021",
+          "note": "異なる系統同士。配合後の子の＋値が条件を満たす場合の追加候補。",
+          "plusAfterMin": 2,
+          "plusKind": "family",
+          "plusSourceUrls": [
+            "https://gamewith.jp/monsters4/571021",
+            "https://gamerch.com/monsters4/1037868",
+            "https://gamerch.com/monsters4/1037844"
+          ],
           "result": "ドラゴスライム"
         }
       ],
@@ -2312,6 +2421,23 @@
           ],
           "note": "スライム×魔獣系",
           "sourceUrl": "https://gamewith.jp/monsters4/575909",
+          "result": "ぶちスライム"
+        },
+        {
+          "type": "プラス値配合",
+          "parents": [
+            "スライム系",
+            "魔獣系"
+          ],
+          "sourceUrl": "https://gamewith.jp/monsters4/571021",
+          "note": "異なる系統同士。配合後の子の＋値が条件を満たす場合の追加候補。",
+          "plusAfterMin": 2,
+          "plusKind": "family",
+          "plusSourceUrls": [
+            "https://gamewith.jp/monsters4/571021",
+            "https://gamerch.com/monsters4/1037868",
+            "https://gamerch.com/monsters4/1037844"
+          ],
           "result": "ぶちスライム"
         }
       ],
@@ -2889,6 +3015,23 @@
           "note": "ホイミスライム×シーメーダ",
           "sourceUrl": "https://gamewith.jp/monsters4/590935",
           "result": "しびれくらげ"
+        },
+        {
+          "type": "プラス値配合",
+          "parents": [
+            "スライム系",
+            "ゾンビ系"
+          ],
+          "sourceUrl": "https://gamewith.jp/monsters4/571021",
+          "note": "異なる系統同士。配合後の子の＋値が条件を満たす場合の追加候補。",
+          "plusAfterMin": 6,
+          "plusKind": "family",
+          "plusSourceUrls": [
+            "https://gamewith.jp/monsters4/571021",
+            "https://gamerch.com/monsters4/1037868",
+            "https://gamerch.com/monsters4/1037844"
+          ],
+          "result": "しびれくらげ"
         }
       ],
       "locations": [
@@ -3005,6 +3148,23 @@
           "note": "たまねぎスライム×マドハンド",
           "sourceUrl": "https://gamewith.jp/monsters4/591444",
           "result": "ストーンスライム"
+        },
+        {
+          "type": "プラス値配合",
+          "parents": [
+            "スライム系",
+            "ドラゴン系"
+          ],
+          "sourceUrl": "https://gamewith.jp/monsters4/571021",
+          "note": "異なる系統同士。配合後の子の＋値が条件を満たす場合の追加候補。",
+          "plusAfterMin": 6,
+          "plusKind": "family",
+          "plusSourceUrls": [
+            "https://gamewith.jp/monsters4/571021",
+            "https://gamerch.com/monsters4/1037868",
+            "https://gamerch.com/monsters4/1037844"
+          ],
+          "result": "ストーンスライム"
         }
       ],
       "locations": [
@@ -3120,6 +3280,23 @@
           ],
           "note": "ボックススライム×サボテンボール",
           "sourceUrl": "https://gamewith.jp/monsters4/591429",
+          "result": "スピンスライム"
+        },
+        {
+          "type": "プラス値配合",
+          "parents": [
+            "スライム系",
+            "物質系"
+          ],
+          "sourceUrl": "https://gamewith.jp/monsters4/571021",
+          "note": "異なる系統同士。配合後の子の＋値が条件を満たす場合の追加候補。",
+          "plusAfterMin": 6,
+          "plusKind": "family",
+          "plusSourceUrls": [
+            "https://gamewith.jp/monsters4/571021",
+            "https://gamerch.com/monsters4/1037868",
+            "https://gamerch.com/monsters4/1037844"
+          ],
           "result": "スピンスライム"
         }
       ],
@@ -3291,6 +3468,23 @@
           "note": "ドラゴスライム×くらやみハーピー",
           "sourceUrl": "https://gamewith.jp/monsters4/590884",
           "result": "ダークスライム"
+        },
+        {
+          "type": "プラス値配合",
+          "parents": [
+            "スライム系",
+            "悪魔系"
+          ],
+          "sourceUrl": "https://gamewith.jp/monsters4/571021",
+          "note": "異なる系統同士。配合後の子の＋値が条件を満たす場合の追加候補。",
+          "plusAfterMin": 6,
+          "plusKind": "family",
+          "plusSourceUrls": [
+            "https://gamewith.jp/monsters4/571021",
+            "https://gamerch.com/monsters4/1037868",
+            "https://gamerch.com/monsters4/1037844"
+          ],
+          "result": "ダークスライム"
         }
       ],
       "locations": [
@@ -3436,6 +3630,23 @@
           ],
           "note": "マンドラ×もみじこぞう",
           "sourceUrl": "https://gamewith.jp/monsters4/590817",
+          "result": "トマトマーレ"
+        },
+        {
+          "type": "プラス値配合",
+          "parents": [
+            "スライム系",
+            "自然系"
+          ],
+          "sourceUrl": "https://gamewith.jp/monsters4/571021",
+          "note": "異なる系統同士。配合後の子の＋値が条件を満たす場合の追加候補。",
+          "plusAfterMin": 6,
+          "plusKind": "family",
+          "plusSourceUrls": [
+            "https://gamewith.jp/monsters4/571021",
+            "https://gamerch.com/monsters4/1037868",
+            "https://gamerch.com/monsters4/1037844"
+          ],
           "result": "トマトマーレ"
         }
       ],
@@ -3686,6 +3897,29 @@
           ],
           "note": "スライム×スライム(配合後+3必要)",
           "sourceUrl": "https://gamewith.jp/monsters4/590897",
+          "plusAfterMin": 3,
+          "plusKind": "special",
+          "plusSourceUrls": [
+            "https://gamerch.com/monsters4/1038641",
+            "https://gamewith.jp/monsters4/590897"
+          ],
+          "result": "もりもりスライム"
+        },
+        {
+          "type": "プラス値配合",
+          "parents": [
+            "スライム系",
+            "魔獣系"
+          ],
+          "sourceUrl": "https://gamewith.jp/monsters4/571021",
+          "note": "異なる系統同士。配合後の子の＋値が条件を満たす場合の追加候補。",
+          "plusAfterMin": 6,
+          "plusKind": "family",
+          "plusSourceUrls": [
+            "https://gamewith.jp/monsters4/571021",
+            "https://gamerch.com/monsters4/1037868",
+            "https://gamerch.com/monsters4/1037844"
+          ],
           "result": "もりもりスライム"
         }
       ],
@@ -4075,6 +4309,23 @@
           "note": "ドラゴスライム×きつねび",
           "sourceUrl": "https://gamewith.jp/monsters4/591236",
           "result": "スライムブレス"
+        },
+        {
+          "type": "プラス値配合",
+          "parents": [
+            "スライム系",
+            "ドラゴン系"
+          ],
+          "sourceUrl": "https://gamewith.jp/monsters4/571021",
+          "note": "異なる系統同士。配合後の子の＋値が条件を満たす場合の追加候補。",
+          "plusAfterMin": 11,
+          "plusKind": "family",
+          "plusSourceUrls": [
+            "https://gamewith.jp/monsters4/571021",
+            "https://gamerch.com/monsters4/1037868",
+            "https://gamerch.com/monsters4/1037844"
+          ],
+          "result": "スライムブレス"
         }
       ],
       "locations": [
@@ -4170,6 +4421,23 @@
           ],
           "note": "ストーンスライム×ガチャコッコ",
           "sourceUrl": "https://gamewith.jp/monsters4/591249",
+          "result": "スライムボーグ"
+        },
+        {
+          "type": "プラス値配合",
+          "parents": [
+            "スライム系",
+            "物質系"
+          ],
+          "sourceUrl": "https://gamewith.jp/monsters4/571021",
+          "note": "異なる系統同士。配合後の子の＋値が条件を満たす場合の追加候補。",
+          "plusAfterMin": 11,
+          "plusKind": "family",
+          "plusSourceUrls": [
+            "https://gamewith.jp/monsters4/571021",
+            "https://gamerch.com/monsters4/1037868",
+            "https://gamerch.com/monsters4/1037844"
+          ],
           "result": "スライムボーグ"
         }
       ],
@@ -4283,6 +4551,23 @@
           "note": "スライムツリー×アルミラージ",
           "sourceUrl": "https://gamewith.jp/monsters4/591457",
           "result": "スラッピー"
+        },
+        {
+          "type": "プラス値配合",
+          "parents": [
+            "スライム系",
+            "魔獣系"
+          ],
+          "sourceUrl": "https://gamewith.jp/monsters4/571021",
+          "note": "異なる系統同士。配合後の子の＋値が条件を満たす場合の追加候補。",
+          "plusAfterMin": 11,
+          "plusKind": "family",
+          "plusSourceUrls": [
+            "https://gamewith.jp/monsters4/571021",
+            "https://gamerch.com/monsters4/1037868",
+            "https://gamerch.com/monsters4/1037844"
+          ],
+          "result": "スラッピー"
         }
       ],
       "locations": [
@@ -4388,6 +4673,23 @@
           ],
           "note": "スライムカルゴ×ヒートギズモ",
           "sourceUrl": "https://gamewith.jp/monsters4/591485",
+          "result": "石炭つむり"
+        },
+        {
+          "type": "プラス値配合",
+          "parents": [
+            "スライム系",
+            "自然系"
+          ],
+          "sourceUrl": "https://gamewith.jp/monsters4/571021",
+          "note": "異なる系統同士。配合後の子の＋値が条件を満たす場合の追加候補。",
+          "plusAfterMin": 11,
+          "plusKind": "family",
+          "plusSourceUrls": [
+            "https://gamewith.jp/monsters4/571021",
+            "https://gamerch.com/monsters4/1037868",
+            "https://gamerch.com/monsters4/1037844"
+          ],
           "result": "石炭つむり"
         }
       ],
@@ -4606,6 +4908,23 @@
           "note": "ストーンスライム×悪魔系",
           "sourceUrl": "https://gamewith.jp/monsters4/591467",
           "result": "ピエロスライム"
+        },
+        {
+          "type": "プラス値配合",
+          "parents": [
+            "スライム系",
+            "ゾンビ系"
+          ],
+          "sourceUrl": "https://gamewith.jp/monsters4/571021",
+          "note": "異なる系統同士。配合後の子の＋値が条件を満たす場合の追加候補。",
+          "plusAfterMin": 11,
+          "plusKind": "family",
+          "plusSourceUrls": [
+            "https://gamewith.jp/monsters4/571021",
+            "https://gamerch.com/monsters4/1037868",
+            "https://gamerch.com/monsters4/1037844"
+          ],
+          "result": "ピエロスライム"
         }
       ],
       "locations": [
@@ -4706,6 +5025,23 @@
           "note": "スライムナイト×メタルスライム",
           "sourceUrl": "https://gamewith.jp/monsters4/591251",
           "result": "メタルライダー"
+        },
+        {
+          "type": "プラス値配合",
+          "parents": [
+            "スライム系",
+            "悪魔系"
+          ],
+          "sourceUrl": "https://gamewith.jp/monsters4/571021",
+          "note": "異なる系統同士。配合後の子の＋値が条件を満たす場合の追加候補。",
+          "plusAfterMin": 11,
+          "plusKind": "family",
+          "plusSourceUrls": [
+            "https://gamewith.jp/monsters4/571021",
+            "https://gamerch.com/monsters4/1037868",
+            "https://gamerch.com/monsters4/1037844"
+          ],
+          "result": "メタルライダー"
         }
       ],
       "locations": [],
@@ -4796,6 +5132,12 @@
           ],
           "note": "スライムベス×スライムベス(配合後+5必要)",
           "sourceUrl": "https://gamewith.jp/monsters4/590895",
+          "plusAfterMin": 5,
+          "plusKind": "special",
+          "plusSourceUrls": [
+            "https://gamerch.com/monsters4/1038641",
+            "https://gamewith.jp/monsters4/590895"
+          ],
           "result": "もりもりベス"
         }
       ],
@@ -4979,6 +5321,23 @@
           "note": "ダークスライム×ファンキーバード",
           "sourceUrl": "https://gamewith.jp/monsters4/591237",
           "result": "スライムジョーカー"
+        },
+        {
+          "type": "プラス値配合",
+          "parents": [
+            "スライム系",
+            "物質系"
+          ],
+          "sourceUrl": "https://gamewith.jp/monsters4/571021",
+          "note": "異なる系統同士。配合後の子の＋値が条件を満たす場合の追加候補。",
+          "plusAfterMin": 21,
+          "plusKind": "family",
+          "plusSourceUrls": [
+            "https://gamewith.jp/monsters4/571021",
+            "https://gamerch.com/monsters4/1037868",
+            "https://gamerch.com/monsters4/1037844"
+          ],
+          "result": "スライムジョーカー"
         }
       ],
       "locations": [],
@@ -5080,6 +5439,23 @@
           "note": "はねスライム×ふくぶくろ",
           "sourceUrl": "https://gamewith.jp/monsters4/591506",
           "result": "スライムフェアリー"
+        },
+        {
+          "type": "プラス値配合",
+          "parents": [
+            "スライム系",
+            "ドラゴン系"
+          ],
+          "sourceUrl": "https://gamewith.jp/monsters4/571021",
+          "note": "異なる系統同士。配合後の子の＋値が条件を満たす場合の追加候補。",
+          "plusAfterMin": 21,
+          "plusKind": "family",
+          "plusSourceUrls": [
+            "https://gamewith.jp/monsters4/571021",
+            "https://gamerch.com/monsters4/1037868",
+            "https://gamerch.com/monsters4/1037844"
+          ],
+          "result": "スライムフェアリー"
         }
       ],
       "locations": [
@@ -5168,6 +5544,23 @@
           ],
           "note": "ダークスライム×キングスライム",
           "sourceUrl": "https://gamewith.jp/monsters4/590896",
+          "result": "ダークキング"
+        },
+        {
+          "type": "プラス値配合",
+          "parents": [
+            "スライム系",
+            "悪魔系"
+          ],
+          "sourceUrl": "https://gamewith.jp/monsters4/571021",
+          "note": "異なる系統同士。配合後の子の＋値が条件を満たす場合の追加候補。",
+          "plusAfterMin": 21,
+          "plusKind": "family",
+          "plusSourceUrls": [
+            "https://gamewith.jp/monsters4/571021",
+            "https://gamerch.com/monsters4/1037868",
+            "https://gamerch.com/monsters4/1037844"
+          ],
           "result": "ダークキング"
         }
       ],
@@ -5454,6 +5847,23 @@
           "note": "バブルスライム×キングスライム",
           "sourceUrl": "https://gamewith.jp/monsters4/591450",
           "result": "バブルキング"
+        },
+        {
+          "type": "プラス値配合",
+          "parents": [
+            "スライム系",
+            "ゾンビ系"
+          ],
+          "sourceUrl": "https://gamewith.jp/monsters4/571021",
+          "note": "異なる系統同士。配合後の子の＋値が条件を満たす場合の追加候補。",
+          "plusAfterMin": 21,
+          "plusKind": "family",
+          "plusSourceUrls": [
+            "https://gamewith.jp/monsters4/571021",
+            "https://gamerch.com/monsters4/1037868",
+            "https://gamerch.com/monsters4/1037844"
+          ],
+          "result": "バブルキング"
         }
       ],
       "locations": [],
@@ -5631,6 +6041,23 @@
           "note": "ぶちスライム×もりもりベス",
           "sourceUrl": "https://gamewith.jp/monsters4/590851",
           "result": "ぶちスライムベス"
+        },
+        {
+          "type": "プラス値配合",
+          "parents": [
+            "スライム系",
+            "魔獣系"
+          ],
+          "sourceUrl": "https://gamewith.jp/monsters4/571021",
+          "note": "異なる系統同士。配合後の子の＋値が条件を満たす場合の追加候補。",
+          "plusAfterMin": 21,
+          "plusKind": "family",
+          "plusSourceUrls": [
+            "https://gamewith.jp/monsters4/571021",
+            "https://gamerch.com/monsters4/1037868",
+            "https://gamerch.com/monsters4/1037844"
+          ],
+          "result": "ぶちスライムベス"
         }
       ],
       "locations": [],
@@ -5722,6 +6149,23 @@
           "note": "しびれくらげ×ユニコーン",
           "sourceUrl": "https://gamewith.jp/monsters4/591464",
           "result": "ベホマスライム"
+        },
+        {
+          "type": "プラス値配合",
+          "parents": [
+            "スライム系",
+            "自然系"
+          ],
+          "sourceUrl": "https://gamewith.jp/monsters4/571021",
+          "note": "異なる系統同士。配合後の子の＋値が条件を満たす場合の追加候補。",
+          "plusAfterMin": 21,
+          "plusKind": "family",
+          "plusSourceUrls": [
+            "https://gamewith.jp/monsters4/571021",
+            "https://gamerch.com/monsters4/1037868",
+            "https://gamerch.com/monsters4/1037844"
+          ],
+          "result": "ベホマスライム"
         }
       ],
       "locations": [],
@@ -5812,6 +6256,23 @@
           ],
           "note": "ダークキング×スライムジョーカー",
           "sourceUrl": "https://gamewith.jp/monsters4/591180",
+          "result": "キングジョーカー"
+        },
+        {
+          "type": "プラス値配合",
+          "parents": [
+            "スライム系",
+            "ゾンビ系"
+          ],
+          "sourceUrl": "https://gamewith.jp/monsters4/571021",
+          "note": "異なる系統同士。配合後の子の＋値が条件を満たす場合の追加候補。",
+          "plusAfterMin": 36,
+          "plusKind": "family",
+          "plusSourceUrls": [
+            "https://gamewith.jp/monsters4/571021",
+            "https://gamerch.com/monsters4/1037868",
+            "https://gamerch.com/monsters4/1037844"
+          ],
           "result": "キングジョーカー"
         }
       ],
@@ -6086,6 +6547,23 @@
           "note": "メタルライダー×ナイトリッチ",
           "sourceUrl": "https://gamewith.jp/monsters4/591430",
           "result": "スライムジェネラル"
+        },
+        {
+          "type": "プラス値配合",
+          "parents": [
+            "スライム系",
+            "ドラゴン系"
+          ],
+          "sourceUrl": "https://gamewith.jp/monsters4/571021",
+          "note": "異なる系統同士。配合後の子の＋値が条件を満たす場合の追加候補。",
+          "plusAfterMin": 36,
+          "plusKind": "family",
+          "plusSourceUrls": [
+            "https://gamewith.jp/monsters4/571021",
+            "https://gamerch.com/monsters4/1037868",
+            "https://gamerch.com/monsters4/1037844"
+          ],
+          "result": "スライムジェネラル"
         }
       ],
       "locations": [
@@ -6192,6 +6670,23 @@
           "note": "ベホマスライム×キングスライム",
           "sourceUrl": "https://gamewith.jp/monsters4/590867",
           "result": "スライムベホマズン"
+        },
+        {
+          "type": "プラス値配合",
+          "parents": [
+            "スライム系",
+            "魔獣系"
+          ],
+          "sourceUrl": "https://gamewith.jp/monsters4/571021",
+          "note": "異なる系統同士。配合後の子の＋値が条件を満たす場合の追加候補。",
+          "plusAfterMin": 36,
+          "plusKind": "family",
+          "plusSourceUrls": [
+            "https://gamewith.jp/monsters4/571021",
+            "https://gamerch.com/monsters4/1037868",
+            "https://gamerch.com/monsters4/1037844"
+          ],
+          "result": "スライムベホマズン"
         }
       ],
       "locations": [],
@@ -6282,6 +6777,23 @@
           ],
           "note": "バブルキング×スライムタール",
           "sourceUrl": "https://gamewith.jp/monsters4/591482",
+          "result": "タールキング"
+        },
+        {
+          "type": "プラス値配合",
+          "parents": [
+            "スライム系",
+            "物質系"
+          ],
+          "sourceUrl": "https://gamewith.jp/monsters4/571021",
+          "note": "異なる系統同士。配合後の子の＋値が条件を満たす場合の追加候補。",
+          "plusAfterMin": 36,
+          "plusKind": "family",
+          "plusSourceUrls": [
+            "https://gamewith.jp/monsters4/571021",
+            "https://gamerch.com/monsters4/1037868",
+            "https://gamerch.com/monsters4/1037844"
+          ],
           "result": "タールキング"
         }
       ],
@@ -6374,6 +6886,23 @@
           "note": "スライムタワー×コロネホワイト",
           "sourceUrl": "https://gamewith.jp/monsters4/591477",
           "result": "だんごスライム"
+        },
+        {
+          "type": "プラス値配合",
+          "parents": [
+            "スライム系",
+            "自然系"
+          ],
+          "sourceUrl": "https://gamewith.jp/monsters4/571021",
+          "note": "異なる系統同士。配合後の子の＋値が条件を満たす場合の追加候補。",
+          "plusAfterMin": 36,
+          "plusKind": "family",
+          "plusSourceUrls": [
+            "https://gamewith.jp/monsters4/571021",
+            "https://gamerch.com/monsters4/1037868",
+            "https://gamerch.com/monsters4/1037844"
+          ],
+          "result": "だんごスライム"
         }
       ],
       "locations": [],
@@ -6456,6 +6985,23 @@
           ],
           "note": "スライム系×悪魔系",
           "sourceUrl": "https://gamewith.jp/monsters4/591235",
+          "result": "ふうらいスライム"
+        },
+        {
+          "type": "プラス値配合",
+          "parents": [
+            "スライム系",
+            "悪魔系"
+          ],
+          "sourceUrl": "https://gamewith.jp/monsters4/571021",
+          "note": "異なる系統同士。配合後の子の＋値が条件を満たす場合の追加候補。",
+          "plusAfterMin": 36,
+          "plusKind": "family",
+          "plusSourceUrls": [
+            "https://gamewith.jp/monsters4/571021",
+            "https://gamerch.com/monsters4/1037868",
+            "https://gamerch.com/monsters4/1037844"
+          ],
           "result": "ふうらいスライム"
         }
       ],
@@ -7593,7 +8139,13 @@
           ],
           "result": "ドラゴン",
           "sourceUrl": "https://gamewith.jp/monsters4/591151",
-          "note": "ドラゴンキッズ×ドラゴンキッズ(配合後+5必要)"
+          "note": "ドラゴンキッズ×ドラゴンキッズ(配合後+5必要)",
+          "plusAfterMin": 5,
+          "plusKind": "special",
+          "plusSourceUrls": [
+            "https://gamerch.com/monsters4/1038641",
+            "https://gamewith.jp/monsters4/591151"
+          ]
         },
         {
           "type": "特殊配合",
@@ -7603,7 +8155,13 @@
           ],
           "result": "ドラゴン",
           "sourceUrl": "https://gamewith.jp/monsters4/591151",
-          "note": "ドラゴンキッズ×ドラゴンキッズ(配合後+5必要)"
+          "note": "ドラゴンキッズ×ドラゴンキッズ(配合後+5必要)",
+          "plusAfterMin": 5,
+          "plusKind": "special",
+          "plusSourceUrls": [
+            "https://gamerch.com/monsters4/1038641",
+            "https://gamewith.jp/monsters4/591151"
+          ]
         },
         {
           "type": "特殊配合",
@@ -8169,6 +8727,23 @@
           "note": "ドラゴン系×物質系",
           "sourceUrl": "https://gamewith.jp/monsters4/576119",
           "result": "アイアンタートル"
+        },
+        {
+          "type": "プラス値配合",
+          "parents": [
+            "ドラゴン系",
+            "物質系"
+          ],
+          "sourceUrl": "https://gamewith.jp/monsters4/571021",
+          "note": "異なる系統同士。配合後の子の＋値が条件を満たす場合の追加候補。",
+          "plusAfterMin": 2,
+          "plusKind": "family",
+          "plusSourceUrls": [
+            "https://gamewith.jp/monsters4/571021",
+            "https://gamerch.com/monsters4/1037868",
+            "https://gamerch.com/monsters4/1037844"
+          ],
+          "result": "アイアンタートル"
         }
       ],
       "locations": [
@@ -8275,6 +8850,23 @@
           "note": "とさかへび×グレムリン",
           "sourceUrl": "https://gamewith.jp/monsters4/575926",
           "result": "ウィングスネーク"
+        },
+        {
+          "type": "プラス値配合",
+          "parents": [
+            "ドラゴン系",
+            "悪魔系"
+          ],
+          "sourceUrl": "https://gamewith.jp/monsters4/571021",
+          "note": "異なる系統同士。配合後の子の＋値が条件を満たす場合の追加候補。",
+          "plusAfterMin": 2,
+          "plusKind": "family",
+          "plusSourceUrls": [
+            "https://gamewith.jp/monsters4/571021",
+            "https://gamerch.com/monsters4/1037868",
+            "https://gamerch.com/monsters4/1037844"
+          ],
+          "result": "ウィングスネーク"
         }
       ],
       "locations": [
@@ -8380,6 +8972,23 @@
           ],
           "note": "ドラゴン系×自然系",
           "sourceUrl": "https://gamewith.jp/monsters4/576139",
+          "result": "ギャオース"
+        },
+        {
+          "type": "プラス値配合",
+          "parents": [
+            "ドラゴン系",
+            "自然系"
+          ],
+          "sourceUrl": "https://gamewith.jp/monsters4/571021",
+          "note": "異なる系統同士。配合後の子の＋値が条件を満たす場合の追加候補。",
+          "plusAfterMin": 2,
+          "plusKind": "family",
+          "plusSourceUrls": [
+            "https://gamewith.jp/monsters4/571021",
+            "https://gamerch.com/monsters4/1037868",
+            "https://gamerch.com/monsters4/1037844"
+          ],
           "result": "ギャオース"
         }
       ],
@@ -8689,6 +9298,23 @@
           "note": "ドラゴンキッズ×自然系",
           "sourceUrl": "https://gamewith.jp/monsters4/575976",
           "result": "スマイルリザード"
+        },
+        {
+          "type": "プラス値配合",
+          "parents": [
+            "ドラゴン系",
+            "スライム系"
+          ],
+          "sourceUrl": "https://gamewith.jp/monsters4/571021",
+          "note": "異なる系統同士。配合後の子の＋値が条件を満たす場合の追加候補。",
+          "plusAfterMin": 2,
+          "plusKind": "family",
+          "plusSourceUrls": [
+            "https://gamewith.jp/monsters4/571021",
+            "https://gamerch.com/monsters4/1037868",
+            "https://gamerch.com/monsters4/1037844"
+          ],
+          "result": "スマイルリザード"
         }
       ],
       "locations": [
@@ -8794,6 +9420,23 @@
           ],
           "note": "いっかく竜×アントベア",
           "sourceUrl": "https://gamewith.jp/monsters4/575912",
+          "result": "ダッシュラン"
+        },
+        {
+          "type": "プラス値配合",
+          "parents": [
+            "ドラゴン系",
+            "魔獣系"
+          ],
+          "sourceUrl": "https://gamewith.jp/monsters4/571021",
+          "note": "異なる系統同士。配合後の子の＋値が条件を満たす場合の追加候補。",
+          "plusAfterMin": 2,
+          "plusKind": "family",
+          "plusSourceUrls": [
+            "https://gamewith.jp/monsters4/571021",
+            "https://gamerch.com/monsters4/1037868",
+            "https://gamerch.com/monsters4/1037844"
+          ],
           "result": "ダッシュラン"
         }
       ],
@@ -9026,6 +9669,23 @@
           ],
           "note": "ポイズンリザード×ゾンビ系",
           "sourceUrl": "https://gamewith.jp/monsters4/576125",
+          "result": "毒つぼドラゴン"
+        },
+        {
+          "type": "プラス値配合",
+          "parents": [
+            "ドラゴン系",
+            "ゾンビ系"
+          ],
+          "sourceUrl": "https://gamewith.jp/monsters4/571021",
+          "note": "異なる系統同士。配合後の子の＋値が条件を満たす場合の追加候補。",
+          "plusAfterMin": 2,
+          "plusKind": "family",
+          "plusSourceUrls": [
+            "https://gamewith.jp/monsters4/571021",
+            "https://gamerch.com/monsters4/1037868",
+            "https://gamerch.com/monsters4/1037844"
+          ],
           "result": "毒つぼドラゴン"
         }
       ],
@@ -9320,6 +9980,23 @@
           "note": "アイアンタートル×オクトリーチ",
           "sourceUrl": "https://gamewith.jp/monsters4/590865",
           "result": "ガメゴン"
+        },
+        {
+          "type": "プラス値配合",
+          "parents": [
+            "ドラゴン系",
+            "自然系"
+          ],
+          "sourceUrl": "https://gamewith.jp/monsters4/571021",
+          "note": "異なる系統同士。配合後の子の＋値が条件を満たす場合の追加候補。",
+          "plusAfterMin": 6,
+          "plusKind": "family",
+          "plusSourceUrls": [
+            "https://gamewith.jp/monsters4/571021",
+            "https://gamerch.com/monsters4/1037868",
+            "https://gamerch.com/monsters4/1037844"
+          ],
+          "result": "ガメゴン"
         }
       ],
       "locations": [],
@@ -9545,6 +10222,23 @@
           "note": "いっかく竜×ひとくいサーベル",
           "sourceUrl": "https://gamewith.jp/monsters4/591248",
           "result": "ソードドラゴン"
+        },
+        {
+          "type": "プラス値配合",
+          "parents": [
+            "ドラゴン系",
+            "物質系"
+          ],
+          "sourceUrl": "https://gamewith.jp/monsters4/571021",
+          "note": "異なる系統同士。配合後の子の＋値が条件を満たす場合の追加候補。",
+          "plusAfterMin": 6,
+          "plusKind": "family",
+          "plusSourceUrls": [
+            "https://gamewith.jp/monsters4/571021",
+            "https://gamerch.com/monsters4/1037868",
+            "https://gamerch.com/monsters4/1037844"
+          ],
+          "result": "ソードドラゴン"
         }
       ],
       "locations": [],
@@ -9646,6 +10340,23 @@
           "note": "アイアンタートル×ダッシュラン",
           "sourceUrl": "https://gamewith.jp/monsters4/590814",
           "result": "デンタザウルス"
+        },
+        {
+          "type": "プラス値配合",
+          "parents": [
+            "ドラゴン系",
+            "魔獣系"
+          ],
+          "sourceUrl": "https://gamewith.jp/monsters4/571021",
+          "note": "異なる系統同士。配合後の子の＋値が条件を満たす場合の追加候補。",
+          "plusAfterMin": 6,
+          "plusKind": "family",
+          "plusSourceUrls": [
+            "https://gamewith.jp/monsters4/571021",
+            "https://gamerch.com/monsters4/1037868",
+            "https://gamerch.com/monsters4/1037844"
+          ],
+          "result": "デンタザウルス"
         }
       ],
       "locations": [],
@@ -9746,6 +10457,12 @@
           ],
           "note": "ドラゴンキッズ×ドラゴンキッズ(配合後+5必要)",
           "sourceUrl": "https://gamewith.jp/monsters4/591151",
+          "plusAfterMin": 5,
+          "plusKind": "special",
+          "plusSourceUrls": [
+            "https://gamerch.com/monsters4/1038641",
+            "https://gamewith.jp/monsters4/591151"
+          ],
           "result": "ドラゴン"
         }
       ],
@@ -9873,6 +10590,23 @@
           "note": "クロコマーチ×ゾンビ系",
           "sourceUrl": "https://gamewith.jp/monsters4/591142",
           "result": "ドラゴンマッド"
+        },
+        {
+          "type": "プラス値配合",
+          "parents": [
+            "ドラゴン系",
+            "ゾンビ系"
+          ],
+          "sourceUrl": "https://gamewith.jp/monsters4/571021",
+          "note": "異なる系統同士。配合後の子の＋値が条件を満たす場合の追加候補。",
+          "plusAfterMin": 6,
+          "plusKind": "family",
+          "plusSourceUrls": [
+            "https://gamewith.jp/monsters4/571021",
+            "https://gamerch.com/monsters4/1037868",
+            "https://gamerch.com/monsters4/1037844"
+          ],
+          "result": "ドラゴンマッド"
         }
       ],
       "locations": [],
@@ -9974,6 +10708,23 @@
           "note": "ドラゴンキッズ×アクアスライム",
           "sourceUrl": "https://gamewith.jp/monsters4/591441",
           "result": "ベビーニュート"
+        },
+        {
+          "type": "プラス値配合",
+          "parents": [
+            "ドラゴン系",
+            "スライム系"
+          ],
+          "sourceUrl": "https://gamewith.jp/monsters4/571021",
+          "note": "異なる系統同士。配合後の子の＋値が条件を満たす場合の追加候補。",
+          "plusAfterMin": 6,
+          "plusKind": "family",
+          "plusSourceUrls": [
+            "https://gamewith.jp/monsters4/571021",
+            "https://gamerch.com/monsters4/1037868",
+            "https://gamerch.com/monsters4/1037844"
+          ],
+          "result": "ベビーニュート"
         }
       ],
       "locations": [
@@ -10069,6 +10820,23 @@
           ],
           "note": "スマイルリザード×ソルジャーブル",
           "sourceUrl": "https://gamewith.jp/monsters4/591134",
+          "result": "リザードマン"
+        },
+        {
+          "type": "プラス値配合",
+          "parents": [
+            "ドラゴン系",
+            "悪魔系"
+          ],
+          "sourceUrl": "https://gamewith.jp/monsters4/571021",
+          "note": "異なる系統同士。配合後の子の＋値が条件を満たす場合の追加候補。",
+          "plusAfterMin": 6,
+          "plusKind": "family",
+          "plusSourceUrls": [
+            "https://gamewith.jp/monsters4/571021",
+            "https://gamerch.com/monsters4/1037868",
+            "https://gamerch.com/monsters4/1037844"
+          ],
           "result": "リザードマン"
         }
       ],
@@ -10185,6 +10953,23 @@
           ],
           "note": "ソードドラゴン×ブラウニー",
           "sourceUrl": "https://gamewith.jp/monsters4/590866",
+          "result": "アックスドラゴン"
+        },
+        {
+          "type": "プラス値配合",
+          "parents": [
+            "ドラゴン系",
+            "魔獣系"
+          ],
+          "sourceUrl": "https://gamewith.jp/monsters4/571021",
+          "note": "異なる系統同士。配合後の子の＋値が条件を満たす場合の追加候補。",
+          "plusAfterMin": 11,
+          "plusKind": "family",
+          "plusSourceUrls": [
+            "https://gamewith.jp/monsters4/571021",
+            "https://gamerch.com/monsters4/1037868",
+            "https://gamerch.com/monsters4/1037844"
+          ],
           "result": "アックスドラゴン"
         }
       ],
@@ -10321,6 +11106,23 @@
           ],
           "note": "はなまきドラゴ×シャドウベビー",
           "sourceUrl": "https://gamewith.jp/monsters4/591472",
+          "result": "かればなドラゴ"
+        },
+        {
+          "type": "プラス値配合",
+          "parents": [
+            "ドラゴン系",
+            "ゾンビ系"
+          ],
+          "sourceUrl": "https://gamewith.jp/monsters4/571021",
+          "note": "異なる系統同士。配合後の子の＋値が条件を満たす場合の追加候補。",
+          "plusAfterMin": 11,
+          "plusKind": "family",
+          "plusSourceUrls": [
+            "https://gamewith.jp/monsters4/571021",
+            "https://gamerch.com/monsters4/1037868",
+            "https://gamerch.com/monsters4/1037844"
+          ],
           "result": "かればなドラゴ"
         }
       ],
@@ -10697,6 +11499,23 @@
           "note": "ファミリナイト×ピクシードラゴン",
           "sourceUrl": "https://gamewith.jp/monsters4/591454",
           "result": "ドラゴンライダー"
+        },
+        {
+          "type": "プラス値配合",
+          "parents": [
+            "ドラゴン系",
+            "悪魔系"
+          ],
+          "sourceUrl": "https://gamewith.jp/monsters4/571021",
+          "note": "異なる系統同士。配合後の子の＋値が条件を満たす場合の追加候補。",
+          "plusAfterMin": 11,
+          "plusKind": "family",
+          "plusSourceUrls": [
+            "https://gamewith.jp/monsters4/571021",
+            "https://gamerch.com/monsters4/1037868",
+            "https://gamerch.com/monsters4/1037844"
+          ],
+          "result": "ドラゴンライダー"
         }
       ],
       "locations": [],
@@ -10787,6 +11606,23 @@
           ],
           "note": "フーセンドラゴン×トンブレロ",
           "sourceUrl": "https://gamewith.jp/monsters4/591252",
+          "result": "バルンバ"
+        },
+        {
+          "type": "プラス値配合",
+          "parents": [
+            "ドラゴン系",
+            "スライム系"
+          ],
+          "sourceUrl": "https://gamewith.jp/monsters4/571021",
+          "note": "異なる系統同士。配合後の子の＋値が条件を満たす場合の追加候補。",
+          "plusAfterMin": 11,
+          "plusKind": "family",
+          "plusSourceUrls": [
+            "https://gamewith.jp/monsters4/571021",
+            "https://gamerch.com/monsters4/1037868",
+            "https://gamerch.com/monsters4/1037844"
+          ],
           "result": "バルンバ"
         }
       ],
@@ -10884,6 +11720,23 @@
           "note": "ギャオース×デスジャッカル",
           "sourceUrl": "https://gamewith.jp/monsters4/591233",
           "result": "ヘルダイバー"
+        },
+        {
+          "type": "プラス値配合",
+          "parents": [
+            "ドラゴン系",
+            "自然系"
+          ],
+          "sourceUrl": "https://gamewith.jp/monsters4/571021",
+          "note": "異なる系統同士。配合後の子の＋値が条件を満たす場合の追加候補。",
+          "plusAfterMin": 11,
+          "plusKind": "family",
+          "plusSourceUrls": [
+            "https://gamewith.jp/monsters4/571021",
+            "https://gamerch.com/monsters4/1037868",
+            "https://gamerch.com/monsters4/1037844"
+          ],
+          "result": "ヘルダイバー"
         }
       ],
       "locations": [],
@@ -10974,6 +11827,23 @@
           ],
           "note": "ドラゴン×メタルスライム",
           "sourceUrl": "https://gamewith.jp/monsters4/590869",
+          "result": "メタルドラゴン"
+        },
+        {
+          "type": "プラス値配合",
+          "parents": [
+            "ドラゴン系",
+            "物質系"
+          ],
+          "sourceUrl": "https://gamewith.jp/monsters4/571021",
+          "note": "異なる系統同士。配合後の子の＋値が条件を満たす場合の追加候補。",
+          "plusAfterMin": 11,
+          "plusKind": "family",
+          "plusSourceUrls": [
+            "https://gamewith.jp/monsters4/571021",
+            "https://gamerch.com/monsters4/1037868",
+            "https://gamerch.com/monsters4/1037844"
+          ],
           "result": "メタルドラゴン"
         }
       ],
@@ -11161,6 +12031,23 @@
           ],
           "note": "アックスドラゴン×ボストロール",
           "sourceUrl": "https://gamewith.jp/monsters4/590868",
+          "result": "アルゴングレート"
+        },
+        {
+          "type": "プラス値配合",
+          "parents": [
+            "ドラゴン系",
+            "スライム系"
+          ],
+          "sourceUrl": "https://gamewith.jp/monsters4/571021",
+          "note": "異なる系統同士。配合後の子の＋値が条件を満たす場合の追加候補。",
+          "plusAfterMin": 21,
+          "plusKind": "family",
+          "plusSourceUrls": [
+            "https://gamewith.jp/monsters4/571021",
+            "https://gamerch.com/monsters4/1037868",
+            "https://gamerch.com/monsters4/1037844"
+          ],
           "result": "アルゴングレート"
         }
       ],
@@ -11364,6 +12251,23 @@
           "note": "リザードマン×むつでエビ",
           "sourceUrl": "https://gamewith.jp/monsters4/591140",
           "result": "キングリザード"
+        },
+        {
+          "type": "プラス値配合",
+          "parents": [
+            "ドラゴン系",
+            "悪魔系"
+          ],
+          "sourceUrl": "https://gamewith.jp/monsters4/571021",
+          "note": "異なる系統同士。配合後の子の＋値が条件を満たす場合の追加候補。",
+          "plusAfterMin": 21,
+          "plusKind": "family",
+          "plusSourceUrls": [
+            "https://gamewith.jp/monsters4/571021",
+            "https://gamerch.com/monsters4/1037868",
+            "https://gamerch.com/monsters4/1037844"
+          ],
+          "result": "キングリザード"
         }
       ],
       "locations": [
@@ -11502,6 +12406,23 @@
           "note": "ウィングスネーク×サイレス",
           "sourceUrl": "https://gamewith.jp/monsters4/591380",
           "result": "コアトル"
+        },
+        {
+          "type": "プラス値配合",
+          "parents": [
+            "ドラゴン系",
+            "ゾンビ系"
+          ],
+          "sourceUrl": "https://gamewith.jp/monsters4/571021",
+          "note": "異なる系統同士。配合後の子の＋値が条件を満たす場合の追加候補。",
+          "plusAfterMin": 21,
+          "plusKind": "family",
+          "plusSourceUrls": [
+            "https://gamewith.jp/monsters4/571021",
+            "https://gamerch.com/monsters4/1037868",
+            "https://gamerch.com/monsters4/1037844"
+          ],
+          "result": "コアトル"
         }
       ],
       "locations": [],
@@ -11592,6 +12513,23 @@
           ],
           "note": "ギガントヒルズ×枯れころがし",
           "sourceUrl": "https://gamewith.jp/monsters4/591145",
+          "result": "サバクくじら"
+        },
+        {
+          "type": "プラス値配合",
+          "parents": [
+            "ドラゴン系",
+            "自然系"
+          ],
+          "sourceUrl": "https://gamewith.jp/monsters4/571021",
+          "note": "異なる系統同士。配合後の子の＋値が条件を満たす場合の追加候補。",
+          "plusAfterMin": 21,
+          "plusKind": "family",
+          "plusSourceUrls": [
+            "https://gamewith.jp/monsters4/571021",
+            "https://gamerch.com/monsters4/1037868",
+            "https://gamerch.com/monsters4/1037844"
+          ],
           "result": "サバクくじら"
         }
       ],
@@ -11871,6 +12809,23 @@
           "note": "ドラゴンマッド×エビルアップル",
           "sourceUrl": "https://gamewith.jp/monsters4/591466",
           "result": "ボスガルム"
+        },
+        {
+          "type": "プラス値配合",
+          "parents": [
+            "ドラゴン系",
+            "魔獣系"
+          ],
+          "sourceUrl": "https://gamewith.jp/monsters4/571021",
+          "note": "異なる系統同士。配合後の子の＋値が条件を満たす場合の追加候補。",
+          "plusAfterMin": 21,
+          "plusKind": "family",
+          "plusSourceUrls": [
+            "https://gamewith.jp/monsters4/571021",
+            "https://gamerch.com/monsters4/1037868",
+            "https://gamerch.com/monsters4/1037844"
+          ],
+          "result": "ボスガルム"
         }
       ],
       "locations": [
@@ -11984,6 +12939,23 @@
           ],
           "note": "デンデン竜×ピエロスライム",
           "sourceUrl": "https://gamewith.jp/monsters4/591491",
+          "result": "ボボンガー"
+        },
+        {
+          "type": "プラス値配合",
+          "parents": [
+            "ドラゴン系",
+            "物質系"
+          ],
+          "sourceUrl": "https://gamewith.jp/monsters4/571021",
+          "note": "異なる系統同士。配合後の子の＋値が条件を満たす場合の追加候補。",
+          "plusAfterMin": 21,
+          "plusKind": "family",
+          "plusSourceUrls": [
+            "https://gamewith.jp/monsters4/571021",
+            "https://gamerch.com/monsters4/1037868",
+            "https://gamerch.com/monsters4/1037844"
+          ],
           "result": "ボボンガー"
         }
       ],
@@ -12172,6 +13144,23 @@
           "note": "ワイバーンドッグ×ホワイトビート",
           "sourceUrl": "https://gamewith.jp/monsters4/591245",
           "result": "ウルフドラゴン"
+        },
+        {
+          "type": "プラス値配合",
+          "parents": [
+            "ドラゴン系",
+            "魔獣系"
+          ],
+          "sourceUrl": "https://gamewith.jp/monsters4/571021",
+          "note": "異なる系統同士。配合後の子の＋値が条件を満たす場合の追加候補。",
+          "plusAfterMin": 36,
+          "plusKind": "family",
+          "plusSourceUrls": [
+            "https://gamewith.jp/monsters4/571021",
+            "https://gamerch.com/monsters4/1037868",
+            "https://gamerch.com/monsters4/1037844"
+          ],
+          "result": "ウルフドラゴン"
         }
       ],
       "locations": [],
@@ -12252,6 +13241,23 @@
           "note": "クリオドラゴ×アサシンクロー",
           "sourceUrl": "https://gamewith.jp/monsters4/591490",
           "result": "オーシャンクロー"
+        },
+        {
+          "type": "プラス値配合",
+          "parents": [
+            "ドラゴン系",
+            "自然系"
+          ],
+          "sourceUrl": "https://gamewith.jp/monsters4/571021",
+          "note": "異なる系統同士。配合後の子の＋値が条件を満たす場合の追加候補。",
+          "plusAfterMin": 36,
+          "plusKind": "family",
+          "plusSourceUrls": [
+            "https://gamewith.jp/monsters4/571021",
+            "https://gamerch.com/monsters4/1037868",
+            "https://gamerch.com/monsters4/1037844"
+          ],
+          "result": "オーシャンクロー"
         }
       ],
       "locations": [],
@@ -12331,6 +13337,23 @@
           ],
           "note": "ギガントヒルズ×マムー",
           "sourceUrl": "https://gamewith.jp/monsters4/590860",
+          "result": "ギガントドラゴン"
+        },
+        {
+          "type": "プラス値配合",
+          "parents": [
+            "ドラゴン系",
+            "スライム系"
+          ],
+          "sourceUrl": "https://gamewith.jp/monsters4/571021",
+          "note": "異なる系統同士。配合後の子の＋値が条件を満たす場合の追加候補。",
+          "plusAfterMin": 36,
+          "plusKind": "family",
+          "plusSourceUrls": [
+            "https://gamewith.jp/monsters4/571021",
+            "https://gamerch.com/monsters4/1037868",
+            "https://gamerch.com/monsters4/1037844"
+          ],
           "result": "ギガントドラゴン"
         }
       ],
@@ -12554,6 +13577,23 @@
           "note": "リザードマン×ダンビラムーチョ",
           "sourceUrl": "https://gamewith.jp/monsters4/590855",
           "result": "シュプリンガー"
+        },
+        {
+          "type": "プラス値配合",
+          "parents": [
+            "ドラゴン系",
+            "悪魔系"
+          ],
+          "sourceUrl": "https://gamewith.jp/monsters4/571021",
+          "note": "異なる系統同士。配合後の子の＋値が条件を満たす場合の追加候補。",
+          "plusAfterMin": 36,
+          "plusKind": "family",
+          "plusSourceUrls": [
+            "https://gamewith.jp/monsters4/571021",
+            "https://gamerch.com/monsters4/1037868",
+            "https://gamerch.com/monsters4/1037844"
+          ],
+          "result": "シュプリンガー"
         }
       ],
       "locations": [],
@@ -12654,6 +13694,23 @@
           ],
           "note": "ドラゴンライダー×リビングデッド",
           "sourceUrl": "https://gamewith.jp/monsters4/591436",
+          "result": "ハデスナイト"
+        },
+        {
+          "type": "プラス値配合",
+          "parents": [
+            "ドラゴン系",
+            "ゾンビ系"
+          ],
+          "sourceUrl": "https://gamewith.jp/monsters4/571021",
+          "note": "異なる系統同士。配合後の子の＋値が条件を満たす場合の追加候補。",
+          "plusAfterMin": 36,
+          "plusKind": "family",
+          "plusSourceUrls": [
+            "https://gamewith.jp/monsters4/571021",
+            "https://gamerch.com/monsters4/1037868",
+            "https://gamerch.com/monsters4/1037844"
+          ],
           "result": "ハデスナイト"
         }
       ],
@@ -12778,6 +13835,23 @@
           ],
           "note": "アックスドラゴン×ギガントモンキー",
           "sourceUrl": "https://gamewith.jp/monsters4/591440",
+          "result": "バトルレックス"
+        },
+        {
+          "type": "プラス値配合",
+          "parents": [
+            "ドラゴン系",
+            "物質系"
+          ],
+          "sourceUrl": "https://gamewith.jp/monsters4/571021",
+          "note": "異なる系統同士。配合後の子の＋値が条件を満たす場合の追加候補。",
+          "plusAfterMin": 36,
+          "plusKind": "family",
+          "plusSourceUrls": [
+            "https://gamewith.jp/monsters4/571021",
+            "https://gamerch.com/monsters4/1037868",
+            "https://gamerch.com/monsters4/1037844"
+          ],
           "result": "バトルレックス"
         }
       ],
@@ -16057,6 +17131,23 @@
           "note": "おおにわとり×魔獣系",
           "sourceUrl": "https://gamewith.jp/monsters4/575918",
           "result": "あばれうしどり"
+        },
+        {
+          "type": "プラス値配合",
+          "parents": [
+            "自然系",
+            "魔獣系"
+          ],
+          "sourceUrl": "https://gamewith.jp/monsters4/571021",
+          "note": "異なる系統同士。配合後の子の＋値が条件を満たす場合の追加候補。",
+          "plusAfterMin": 2,
+          "plusKind": "family",
+          "plusSourceUrls": [
+            "https://gamewith.jp/monsters4/571021",
+            "https://gamerch.com/monsters4/1037868",
+            "https://gamerch.com/monsters4/1037844"
+          ],
+          "result": "あばれうしどり"
         }
       ],
       "locations": [
@@ -16192,6 +17283,23 @@
           ],
           "note": "キャタピラー×ポイズンリザード",
           "sourceUrl": "https://gamewith.jp/monsters4/576127",
+          "result": "おおさそり"
+        },
+        {
+          "type": "プラス値配合",
+          "parents": [
+            "自然系",
+            "ドラゴン系"
+          ],
+          "sourceUrl": "https://gamewith.jp/monsters4/571021",
+          "note": "異なる系統同士。配合後の子の＋値が条件を満たす場合の追加候補。",
+          "plusAfterMin": 2,
+          "plusKind": "family",
+          "plusSourceUrls": [
+            "https://gamewith.jp/monsters4/571021",
+            "https://gamerch.com/monsters4/1037868",
+            "https://gamerch.com/monsters4/1037844"
+          ],
           "result": "おおさそり"
         }
       ],
@@ -16394,6 +17502,23 @@
           "note": "テールイーター×デビルパイン",
           "sourceUrl": "https://gamewith.jp/monsters4/575870",
           "result": "ガップリン"
+        },
+        {
+          "type": "プラス値配合",
+          "parents": [
+            "自然系",
+            "ゾンビ系"
+          ],
+          "sourceUrl": "https://gamewith.jp/monsters4/571021",
+          "note": "異なる系統同士。配合後の子の＋値が条件を満たす場合の追加候補。",
+          "plusAfterMin": 2,
+          "plusKind": "family",
+          "plusSourceUrls": [
+            "https://gamewith.jp/monsters4/571021",
+            "https://gamerch.com/monsters4/1037868",
+            "https://gamerch.com/monsters4/1037844"
+          ],
+          "result": "ガップリン"
         }
       ],
       "locations": [],
@@ -16494,6 +17619,23 @@
           ],
           "note": "自然系×物質系",
           "sourceUrl": "https://gamewith.jp/monsters4/575952",
+          "result": "かまいたち"
+        },
+        {
+          "type": "プラス値配合",
+          "parents": [
+            "自然系",
+            "物質系"
+          ],
+          "sourceUrl": "https://gamewith.jp/monsters4/571021",
+          "note": "異なる系統同士。配合後の子の＋値が条件を満たす場合の追加候補。",
+          "plusAfterMin": 2,
+          "plusKind": "family",
+          "plusSourceUrls": [
+            "https://gamewith.jp/monsters4/571021",
+            "https://gamerch.com/monsters4/1037868",
+            "https://gamerch.com/monsters4/1037844"
+          ],
           "result": "かまいたち"
         }
       ],
@@ -16610,6 +17752,23 @@
           ],
           "note": "ナスビナーラ×ゾンビ系",
           "sourceUrl": "https://gamewith.jp/monsters4/575953",
+          "result": "キラーコーン"
+        },
+        {
+          "type": "プラス値配合",
+          "parents": [
+            "自然系",
+            "悪魔系"
+          ],
+          "sourceUrl": "https://gamewith.jp/monsters4/571021",
+          "note": "異なる系統同士。配合後の子の＋値が条件を満たす場合の追加候補。",
+          "plusAfterMin": 2,
+          "plusKind": "family",
+          "plusSourceUrls": [
+            "https://gamewith.jp/monsters4/571021",
+            "https://gamerch.com/monsters4/1037868",
+            "https://gamerch.com/monsters4/1037844"
+          ],
           "result": "キラーコーン"
         }
       ],
@@ -17009,6 +18168,23 @@
           "note": "きりかぶおばけ×タマゴロン",
           "sourceUrl": "https://gamewith.jp/monsters4/575946",
           "result": "どんぐりベビー"
+        },
+        {
+          "type": "プラス値配合",
+          "parents": [
+            "自然系",
+            "スライム系"
+          ],
+          "sourceUrl": "https://gamewith.jp/monsters4/571021",
+          "note": "異なる系統同士。配合後の子の＋値が条件を満たす場合の追加候補。",
+          "plusAfterMin": 2,
+          "plusKind": "family",
+          "plusSourceUrls": [
+            "https://gamewith.jp/monsters4/571021",
+            "https://gamerch.com/monsters4/1037868",
+            "https://gamerch.com/monsters4/1037844"
+          ],
+          "result": "どんぐりベビー"
         }
       ],
       "locations": [],
@@ -17403,6 +18579,23 @@
           "note": "オクトリーチ×メソコボルト",
           "sourceUrl": "https://gamewith.jp/monsters4/591475",
           "result": "ウパソルジャー"
+        },
+        {
+          "type": "プラス値配合",
+          "parents": [
+            "自然系",
+            "スライム系"
+          ],
+          "sourceUrl": "https://gamewith.jp/monsters4/571021",
+          "note": "異なる系統同士。配合後の子の＋値が条件を満たす場合の追加候補。",
+          "plusAfterMin": 6,
+          "plusKind": "family",
+          "plusSourceUrls": [
+            "https://gamewith.jp/monsters4/571021",
+            "https://gamerch.com/monsters4/1037868",
+            "https://gamerch.com/monsters4/1037844"
+          ],
+          "result": "ウパソルジャー"
         }
       ],
       "locations": [],
@@ -17604,6 +18797,23 @@
           "note": "あばれうしどり×ドラゴン系",
           "sourceUrl": "https://gamewith.jp/monsters4/591443",
           "result": "ガルーダ"
+        },
+        {
+          "type": "プラス値配合",
+          "parents": [
+            "自然系",
+            "ドラゴン系"
+          ],
+          "sourceUrl": "https://gamewith.jp/monsters4/571021",
+          "note": "異なる系統同士。配合後の子の＋値が条件を満たす場合の追加候補。",
+          "plusAfterMin": 6,
+          "plusKind": "family",
+          "plusSourceUrls": [
+            "https://gamewith.jp/monsters4/571021",
+            "https://gamerch.com/monsters4/1037868",
+            "https://gamerch.com/monsters4/1037844"
+          ],
+          "result": "ガルーダ"
         }
       ],
       "locations": [
@@ -17729,6 +18939,23 @@
           ],
           "note": "あばれうしどり×グレムリン",
           "sourceUrl": "https://gamewith.jp/monsters4/590806",
+          "result": "キメラ"
+        },
+        {
+          "type": "プラス値配合",
+          "parents": [
+            "自然系",
+            "悪魔系"
+          ],
+          "sourceUrl": "https://gamewith.jp/monsters4/571021",
+          "note": "異なる系統同士。配合後の子の＋値が条件を満たす場合の追加候補。",
+          "plusAfterMin": 6,
+          "plusKind": "family",
+          "plusSourceUrls": [
+            "https://gamewith.jp/monsters4/571021",
+            "https://gamerch.com/monsters4/1037868",
+            "https://gamerch.com/monsters4/1037844"
+          ],
           "result": "キメラ"
         }
       ],
@@ -17937,6 +19164,23 @@
           "note": "プチアーノン×スライムカルゴ",
           "sourceUrl": "https://gamewith.jp/monsters4/591455",
           "result": "タコメット"
+        },
+        {
+          "type": "プラス値配合",
+          "parents": [
+            "自然系",
+            "物質系"
+          ],
+          "sourceUrl": "https://gamewith.jp/monsters4/571021",
+          "note": "異なる系統同士。配合後の子の＋値が条件を満たす場合の追加候補。",
+          "plusAfterMin": 6,
+          "plusKind": "family",
+          "plusSourceUrls": [
+            "https://gamewith.jp/monsters4/571021",
+            "https://gamerch.com/monsters4/1037868",
+            "https://gamerch.com/monsters4/1037844"
+          ],
+          "result": "タコメット"
         }
       ],
       "locations": [
@@ -18042,6 +19286,23 @@
           ],
           "note": "キャットフライ×ワンワンダック",
           "sourceUrl": "https://gamewith.jp/monsters4/590815",
+          "result": "ダックカイト"
+        },
+        {
+          "type": "プラス値配合",
+          "parents": [
+            "自然系",
+            "ゾンビ系"
+          ],
+          "sourceUrl": "https://gamewith.jp/monsters4/571021",
+          "note": "異なる系統同士。配合後の子の＋値が条件を満たす場合の追加候補。",
+          "plusAfterMin": 6,
+          "plusKind": "family",
+          "plusSourceUrls": [
+            "https://gamewith.jp/monsters4/571021",
+            "https://gamerch.com/monsters4/1037868",
+            "https://gamerch.com/monsters4/1037844"
+          ],
           "result": "ダックカイト"
         }
       ],
@@ -18153,6 +19414,23 @@
           ],
           "note": "むくろカサゴ×ダッシュラン",
           "sourceUrl": "https://gamewith.jp/monsters4/591158",
+          "result": "とつげきうお"
+        },
+        {
+          "type": "プラス値配合",
+          "parents": [
+            "自然系",
+            "魔獣系"
+          ],
+          "sourceUrl": "https://gamewith.jp/monsters4/571021",
+          "note": "異なる系統同士。配合後の子の＋値が条件を満たす場合の追加候補。",
+          "plusAfterMin": 6,
+          "plusKind": "family",
+          "plusSourceUrls": [
+            "https://gamewith.jp/monsters4/571021",
+            "https://gamerch.com/monsters4/1037868",
+            "https://gamerch.com/monsters4/1037844"
+          ],
           "result": "とつげきうお"
         }
       ],
@@ -18462,6 +19740,23 @@
           "note": "ガップリン×トマトマーレ",
           "sourceUrl": "https://gamewith.jp/monsters4/591412",
           "result": "エビルアップル"
+        },
+        {
+          "type": "プラス値配合",
+          "parents": [
+            "自然系",
+            "悪魔系"
+          ],
+          "sourceUrl": "https://gamewith.jp/monsters4/571021",
+          "note": "異なる系統同士。配合後の子の＋値が条件を満たす場合の追加候補。",
+          "plusAfterMin": 11,
+          "plusKind": "family",
+          "plusSourceUrls": [
+            "https://gamewith.jp/monsters4/571021",
+            "https://gamerch.com/monsters4/1037868",
+            "https://gamerch.com/monsters4/1037844"
+          ],
+          "result": "エビルアップル"
         }
       ],
       "locations": [
@@ -18665,6 +19960,23 @@
           "note": "スマイルリザード×デススパーク",
           "sourceUrl": "https://gamewith.jp/monsters4/591453",
           "result": "サンダーフロッグ"
+        },
+        {
+          "type": "プラス値配合",
+          "parents": [
+            "自然系",
+            "ドラゴン系"
+          ],
+          "sourceUrl": "https://gamewith.jp/monsters4/571021",
+          "note": "異なる系統同士。配合後の子の＋値が条件を満たす場合の追加候補。",
+          "plusAfterMin": 11,
+          "plusKind": "family",
+          "plusSourceUrls": [
+            "https://gamewith.jp/monsters4/571021",
+            "https://gamerch.com/monsters4/1037868",
+            "https://gamerch.com/monsters4/1037844"
+          ],
+          "result": "サンダーフロッグ"
         }
       ],
       "locations": [],
@@ -18765,6 +20077,23 @@
           ],
           "note": "ぐんたいガニ×ドロルメイジ",
           "sourceUrl": "https://gamewith.jp/monsters4/591465",
+          "result": "じごくのハサミ"
+        },
+        {
+          "type": "プラス値配合",
+          "parents": [
+            "自然系",
+            "魔獣系"
+          ],
+          "sourceUrl": "https://gamewith.jp/monsters4/571021",
+          "note": "異なる系統同士。配合後の子の＋値が条件を満たす場合の追加候補。",
+          "plusAfterMin": 11,
+          "plusKind": "family",
+          "plusSourceUrls": [
+            "https://gamewith.jp/monsters4/571021",
+            "https://gamerch.com/monsters4/1037868",
+            "https://gamerch.com/monsters4/1037844"
+          ],
           "result": "じごくのハサミ"
         }
       ],
@@ -18962,6 +20291,23 @@
           ],
           "note": "カニおとこ×物質系",
           "sourceUrl": "https://gamewith.jp/monsters4/591452",
+          "result": "ダンジョンえび"
+        },
+        {
+          "type": "プラス値配合",
+          "parents": [
+            "自然系",
+            "物質系"
+          ],
+          "sourceUrl": "https://gamewith.jp/monsters4/571021",
+          "note": "異なる系統同士。配合後の子の＋値が条件を満たす場合の追加候補。",
+          "plusAfterMin": 11,
+          "plusKind": "family",
+          "plusSourceUrls": [
+            "https://gamewith.jp/monsters4/571021",
+            "https://gamerch.com/monsters4/1037868",
+            "https://gamerch.com/monsters4/1037844"
+          ],
           "result": "ダンジョンえび"
         }
       ],
@@ -19174,6 +20520,23 @@
           "note": "ビーンファイター×ゾンビ系",
           "sourceUrl": "https://gamewith.jp/monsters4/591470",
           "result": "ひとくいそう"
+        },
+        {
+          "type": "プラス値配合",
+          "parents": [
+            "自然系",
+            "ゾンビ系"
+          ],
+          "sourceUrl": "https://gamewith.jp/monsters4/571021",
+          "note": "異なる系統同士。配合後の子の＋値が条件を満たす場合の追加候補。",
+          "plusAfterMin": 11,
+          "plusKind": "family",
+          "plusSourceUrls": [
+            "https://gamewith.jp/monsters4/571021",
+            "https://gamerch.com/monsters4/1037868",
+            "https://gamerch.com/monsters4/1037844"
+          ],
+          "result": "ひとくいそう"
         }
       ],
       "locations": [],
@@ -19284,6 +20647,23 @@
           ],
           "note": "コロコロゴン×はなカワセミ",
           "sourceUrl": "https://gamewith.jp/monsters4/591451",
+          "result": "ファンキーバード"
+        },
+        {
+          "type": "プラス値配合",
+          "parents": [
+            "自然系",
+            "スライム系"
+          ],
+          "sourceUrl": "https://gamewith.jp/monsters4/571021",
+          "note": "異なる系統同士。配合後の子の＋値が条件を満たす場合の追加候補。",
+          "plusAfterMin": 11,
+          "plusKind": "family",
+          "plusSourceUrls": [
+            "https://gamewith.jp/monsters4/571021",
+            "https://gamerch.com/monsters4/1037868",
+            "https://gamerch.com/monsters4/1037844"
+          ],
           "result": "ファンキーバード"
         }
       ],
@@ -19578,6 +20958,23 @@
           "note": "おおさそり×よろいのきし",
           "sourceUrl": "https://gamewith.jp/monsters4/590856",
           "result": "さそりアーマー"
+        },
+        {
+          "type": "プラス値配合",
+          "parents": [
+            "自然系",
+            "物質系"
+          ],
+          "sourceUrl": "https://gamewith.jp/monsters4/571021",
+          "note": "異なる系統同士。配合後の子の＋値が条件を満たす場合の追加候補。",
+          "plusAfterMin": 21,
+          "plusKind": "family",
+          "plusSourceUrls": [
+            "https://gamewith.jp/monsters4/571021",
+            "https://gamerch.com/monsters4/1037868",
+            "https://gamerch.com/monsters4/1037844"
+          ],
+          "result": "さそりアーマー"
         }
       ],
       "locations": [],
@@ -19688,6 +21085,23 @@
           ],
           "note": "オニオーン×ブチュチュンパ",
           "sourceUrl": "https://gamewith.jp/monsters4/591174",
+          "result": "じごくのたまねぎ"
+        },
+        {
+          "type": "プラス値配合",
+          "parents": [
+            "自然系",
+            "ゾンビ系"
+          ],
+          "sourceUrl": "https://gamewith.jp/monsters4/571021",
+          "note": "異なる系統同士。配合後の子の＋値が条件を満たす場合の追加候補。",
+          "plusAfterMin": 21,
+          "plusKind": "family",
+          "plusSourceUrls": [
+            "https://gamewith.jp/monsters4/571021",
+            "https://gamerch.com/monsters4/1037868",
+            "https://gamerch.com/monsters4/1037844"
+          ],
           "result": "じごくのたまねぎ"
         }
       ],
@@ -20027,6 +21441,23 @@
           "note": "ダックカイト×ナイトウォーカー",
           "sourceUrl": "https://gamewith.jp/monsters4/591461",
           "result": "バルーン"
+        },
+        {
+          "type": "プラス値配合",
+          "parents": [
+            "自然系",
+            "ドラゴン系"
+          ],
+          "sourceUrl": "https://gamewith.jp/monsters4/571021",
+          "note": "異なる系統同士。配合後の子の＋値が条件を満たす場合の追加候補。",
+          "plusAfterMin": 21,
+          "plusKind": "family",
+          "plusSourceUrls": [
+            "https://gamewith.jp/monsters4/571021",
+            "https://gamerch.com/monsters4/1037868",
+            "https://gamerch.com/monsters4/1037844"
+          ],
+          "result": "バルーン"
         }
       ],
       "locations": [],
@@ -20106,6 +21537,23 @@
           ],
           "note": "ズッキーニャ×タタリ御前",
           "sourceUrl": "https://gamewith.jp/monsters4/591463",
+          "result": "ブラックベジター"
+        },
+        {
+          "type": "プラス値配合",
+          "parents": [
+            "自然系",
+            "悪魔系"
+          ],
+          "sourceUrl": "https://gamewith.jp/monsters4/571021",
+          "note": "異なる系統同士。配合後の子の＋値が条件を満たす場合の追加候補。",
+          "plusAfterMin": 21,
+          "plusKind": "family",
+          "plusSourceUrls": [
+            "https://gamewith.jp/monsters4/571021",
+            "https://gamerch.com/monsters4/1037868",
+            "https://gamerch.com/monsters4/1037844"
+          ],
           "result": "ブラックベジター"
         }
       ],
@@ -20293,6 +21741,23 @@
           ],
           "note": "ナスビナーラ×まいまいテイル",
           "sourceUrl": "https://gamewith.jp/monsters4/591493",
+          "result": "ブルベリーノ"
+        },
+        {
+          "type": "プラス値配合",
+          "parents": [
+            "自然系",
+            "スライム系"
+          ],
+          "sourceUrl": "https://gamewith.jp/monsters4/571021",
+          "note": "異なる系統同士。配合後の子の＋値が条件を満たす場合の追加候補。",
+          "plusAfterMin": 21,
+          "plusKind": "family",
+          "plusSourceUrls": [
+            "https://gamewith.jp/monsters4/571021",
+            "https://gamerch.com/monsters4/1037868",
+            "https://gamerch.com/monsters4/1037844"
+          ],
           "result": "ブルベリーノ"
         }
       ],
@@ -20503,6 +21968,23 @@
           ],
           "note": "おおがらす×ドラゴンゾンビ",
           "sourceUrl": "https://gamewith.jp/monsters4/591229",
+          "result": "ヘルズクロウ"
+        },
+        {
+          "type": "プラス値配合",
+          "parents": [
+            "自然系",
+            "魔獣系"
+          ],
+          "sourceUrl": "https://gamewith.jp/monsters4/571021",
+          "note": "異なる系統同士。配合後の子の＋値が条件を満たす場合の追加候補。",
+          "plusAfterMin": 21,
+          "plusKind": "family",
+          "plusSourceUrls": [
+            "https://gamewith.jp/monsters4/571021",
+            "https://gamerch.com/monsters4/1037868",
+            "https://gamerch.com/monsters4/1037844"
+          ],
           "result": "ヘルズクロウ"
         }
       ],
@@ -20836,6 +22318,23 @@
           "note": "キメラ×ドラキーマ",
           "sourceUrl": "https://gamewith.jp/monsters4/591079",
           "result": "スターキメラ"
+        },
+        {
+          "type": "プラス値配合",
+          "parents": [
+            "自然系",
+            "魔獣系"
+          ],
+          "sourceUrl": "https://gamewith.jp/monsters4/571021",
+          "note": "異なる系統同士。配合後の子の＋値が条件を満たす場合の追加候補。",
+          "plusAfterMin": 36,
+          "plusKind": "family",
+          "plusSourceUrls": [
+            "https://gamewith.jp/monsters4/571021",
+            "https://gamerch.com/monsters4/1037868",
+            "https://gamerch.com/monsters4/1037844"
+          ],
+          "result": "スターキメラ"
         }
       ],
       "locations": [],
@@ -21089,6 +22588,23 @@
           "note": "イルカちょうちん×ダンスニードル",
           "sourceUrl": "https://gamewith.jp/monsters4/591106",
           "result": "ニードルフィン"
+        },
+        {
+          "type": "プラス値配合",
+          "parents": [
+            "自然系",
+            "スライム系"
+          ],
+          "sourceUrl": "https://gamewith.jp/monsters4/571021",
+          "note": "異なる系統同士。配合後の子の＋値が条件を満たす場合の追加候補。",
+          "plusAfterMin": 36,
+          "plusKind": "family",
+          "plusSourceUrls": [
+            "https://gamewith.jp/monsters4/571021",
+            "https://gamerch.com/monsters4/1037868",
+            "https://gamerch.com/monsters4/1037844"
+          ],
+          "result": "ニードルフィン"
         }
       ],
       "locations": [],
@@ -21179,6 +22695,23 @@
           ],
           "note": "ヘルコンドル×ほのおのせんし",
           "sourceUrl": "https://gamewith.jp/monsters4/591497",
+          "result": "ひくいどり"
+        },
+        {
+          "type": "プラス値配合",
+          "parents": [
+            "自然系",
+            "ドラゴン系"
+          ],
+          "sourceUrl": "https://gamewith.jp/monsters4/571021",
+          "note": "異なる系統同士。配合後の子の＋値が条件を満たす場合の追加候補。",
+          "plusAfterMin": 36,
+          "plusKind": "family",
+          "plusSourceUrls": [
+            "https://gamewith.jp/monsters4/571021",
+            "https://gamerch.com/monsters4/1037868",
+            "https://gamerch.com/monsters4/1037844"
+          ],
           "result": "ひくいどり"
         }
       ],
@@ -21272,6 +22805,23 @@
           ],
           "note": "サバクくじら×ネーレウス",
           "sourceUrl": "https://gamewith.jp/monsters4/591104",
+          "result": "ホエールマージ"
+        },
+        {
+          "type": "プラス値配合",
+          "parents": [
+            "自然系",
+            "悪魔系"
+          ],
+          "sourceUrl": "https://gamewith.jp/monsters4/571021",
+          "note": "異なる系統同士。配合後の子の＋値が条件を満たす場合の追加候補。",
+          "plusAfterMin": 36,
+          "plusKind": "family",
+          "plusSourceUrls": [
+            "https://gamewith.jp/monsters4/571021",
+            "https://gamerch.com/monsters4/1037868",
+            "https://gamerch.com/monsters4/1037844"
+          ],
           "result": "ホエールマージ"
         }
       ],
@@ -21556,6 +23106,23 @@
           "note": "ひとくいそう×ブルーイーター",
           "sourceUrl": "https://gamewith.jp/monsters4/590805",
           "result": "マンイーター"
+        },
+        {
+          "type": "プラス値配合",
+          "parents": [
+            "自然系",
+            "ゾンビ系"
+          ],
+          "sourceUrl": "https://gamewith.jp/monsters4/571021",
+          "note": "異なる系統同士。配合後の子の＋値が条件を満たす場合の追加候補。",
+          "plusAfterMin": 36,
+          "plusKind": "family",
+          "plusSourceUrls": [
+            "https://gamewith.jp/monsters4/571021",
+            "https://gamerch.com/monsters4/1037868",
+            "https://gamerch.com/monsters4/1037844"
+          ],
+          "result": "マンイーター"
         }
       ],
       "locations": [
@@ -21683,6 +23250,23 @@
           ],
           "note": "スノーグリフォン×バザックス",
           "sourceUrl": "https://gamewith.jp/monsters4/591128",
+          "result": "ロックちょう"
+        },
+        {
+          "type": "プラス値配合",
+          "parents": [
+            "自然系",
+            "物質系"
+          ],
+          "sourceUrl": "https://gamewith.jp/monsters4/571021",
+          "note": "異なる系統同士。配合後の子の＋値が条件を満たす場合の追加候補。",
+          "plusAfterMin": 36,
+          "plusKind": "family",
+          "plusSourceUrls": [
+            "https://gamewith.jp/monsters4/571021",
+            "https://gamerch.com/monsters4/1037868",
+            "https://gamerch.com/monsters4/1037844"
+          ],
           "result": "ロックちょう"
         }
       ],
@@ -23898,6 +25482,23 @@
           "note": "くびながイタチ×自然系",
           "sourceUrl": "https://gamewith.jp/monsters4/575929",
           "result": "アカリリス"
+        },
+        {
+          "type": "プラス値配合",
+          "parents": [
+            "魔獣系",
+            "自然系"
+          ],
+          "sourceUrl": "https://gamewith.jp/monsters4/571021",
+          "note": "異なる系統同士。配合後の子の＋値が条件を満たす場合の追加候補。",
+          "plusAfterMin": 2,
+          "plusKind": "family",
+          "plusSourceUrls": [
+            "https://gamewith.jp/monsters4/571021",
+            "https://gamerch.com/monsters4/1037868",
+            "https://gamerch.com/monsters4/1037844"
+          ],
+          "result": "アカリリス"
         }
       ],
       "locations": [],
@@ -24190,6 +25791,23 @@
           "note": "しましまキャット×ドラゴン系",
           "sourceUrl": "https://gamewith.jp/monsters4/575911",
           "result": "キャットフライ"
+        },
+        {
+          "type": "プラス値配合",
+          "parents": [
+            "魔獣系",
+            "ドラゴン系"
+          ],
+          "sourceUrl": "https://gamewith.jp/monsters4/571021",
+          "note": "異なる系統同士。配合後の子の＋値が条件を満たす場合の追加候補。",
+          "plusAfterMin": 2,
+          "plusKind": "family",
+          "plusSourceUrls": [
+            "https://gamewith.jp/monsters4/571021",
+            "https://gamerch.com/monsters4/1037868",
+            "https://gamerch.com/monsters4/1037844"
+          ],
+          "result": "キャットフライ"
         }
       ],
       "locations": [],
@@ -24301,6 +25919,23 @@
           "note": "いたずらもぐら×アニマルゾンビ",
           "sourceUrl": "https://gamewith.jp/monsters4/575904",
           "result": "さんぞくウルフ"
+        },
+        {
+          "type": "プラス値配合",
+          "parents": [
+            "魔獣系",
+            "物質系"
+          ],
+          "sourceUrl": "https://gamewith.jp/monsters4/571021",
+          "note": "異なる系統同士。配合後の子の＋値が条件を満たす場合の追加候補。",
+          "plusAfterMin": 2,
+          "plusKind": "family",
+          "plusSourceUrls": [
+            "https://gamewith.jp/monsters4/571021",
+            "https://gamerch.com/monsters4/1037868",
+            "https://gamerch.com/monsters4/1037844"
+          ],
+          "result": "さんぞくウルフ"
         }
       ],
       "locations": [],
@@ -24411,6 +26046,23 @@
           ],
           "note": "がいこつ×魔獣系",
           "sourceUrl": "https://gamewith.jp/monsters4/575963",
+          "result": "スカルガルー"
+        },
+        {
+          "type": "プラス値配合",
+          "parents": [
+            "魔獣系",
+            "ゾンビ系"
+          ],
+          "sourceUrl": "https://gamewith.jp/monsters4/571021",
+          "note": "異なる系統同士。配合後の子の＋値が条件を満たす場合の追加候補。",
+          "plusAfterMin": 2,
+          "plusKind": "family",
+          "plusSourceUrls": [
+            "https://gamewith.jp/monsters4/571021",
+            "https://gamerch.com/monsters4/1037868",
+            "https://gamerch.com/monsters4/1037844"
+          ],
           "result": "スカルガルー"
         }
       ],
@@ -24823,6 +26475,23 @@
           "note": "いっかくうさぎ×悪魔系",
           "sourceUrl": "https://gamewith.jp/monsters4/575965",
           "result": "ぬすっとウサギ"
+        },
+        {
+          "type": "プラス値配合",
+          "parents": [
+            "魔獣系",
+            "悪魔系"
+          ],
+          "sourceUrl": "https://gamewith.jp/monsters4/571021",
+          "note": "異なる系統同士。配合後の子の＋値が条件を満たす場合の追加候補。",
+          "plusAfterMin": 2,
+          "plusKind": "family",
+          "plusSourceUrls": [
+            "https://gamewith.jp/monsters4/571021",
+            "https://gamerch.com/monsters4/1037868",
+            "https://gamerch.com/monsters4/1037844"
+          ],
+          "result": "ぬすっとウサギ"
         }
       ],
       "locations": [],
@@ -24923,6 +26592,23 @@
           ],
           "note": "ファーラット×マンドラ",
           "sourceUrl": "https://gamewith.jp/monsters4/575919",
+          "result": "ポンポコだぬき"
+        },
+        {
+          "type": "プラス値配合",
+          "parents": [
+            "魔獣系",
+            "スライム系"
+          ],
+          "sourceUrl": "https://gamewith.jp/monsters4/571021",
+          "note": "異なる系統同士。配合後の子の＋値が条件を満たす場合の追加候補。",
+          "plusAfterMin": 2,
+          "plusKind": "family",
+          "plusSourceUrls": [
+            "https://gamewith.jp/monsters4/571021",
+            "https://gamerch.com/monsters4/1037868",
+            "https://gamerch.com/monsters4/1037844"
+          ],
           "result": "ポンポコだぬき"
         }
       ],
@@ -25302,6 +26988,23 @@
           "note": "とらおとこ×ひとくいサーベル",
           "sourceUrl": "https://gamewith.jp/monsters4/590821",
           "result": "かくとうパンサー"
+        },
+        {
+          "type": "プラス値配合",
+          "parents": [
+            "魔獣系",
+            "物質系"
+          ],
+          "sourceUrl": "https://gamewith.jp/monsters4/571021",
+          "note": "異なる系統同士。配合後の子の＋値が条件を満たす場合の追加候補。",
+          "plusAfterMin": 6,
+          "plusKind": "family",
+          "plusSourceUrls": [
+            "https://gamewith.jp/monsters4/571021",
+            "https://gamerch.com/monsters4/1037868",
+            "https://gamerch.com/monsters4/1037844"
+          ],
+          "result": "かくとうパンサー"
         }
       ],
       "locations": [
@@ -25428,6 +27131,23 @@
           "note": "よくぼうキャット×デザートデーモン",
           "sourceUrl": "https://gamewith.jp/monsters4/591757",
           "result": "グリズリー"
+        },
+        {
+          "type": "プラス値配合",
+          "parents": [
+            "魔獣系",
+            "自然系"
+          ],
+          "sourceUrl": "https://gamewith.jp/monsters4/571021",
+          "note": "異なる系統同士。配合後の子の＋値が条件を満たす場合の追加候補。",
+          "plusAfterMin": 6,
+          "plusKind": "family",
+          "plusSourceUrls": [
+            "https://gamewith.jp/monsters4/571021",
+            "https://gamerch.com/monsters4/1037868",
+            "https://gamerch.com/monsters4/1037844"
+          ],
+          "result": "グリズリー"
         }
       ],
       "locations": [
@@ -25552,6 +27272,23 @@
           "note": "ベビーパンサー×シャドー",
           "sourceUrl": "https://gamewith.jp/monsters4/591239",
           "result": "シャドウベビー"
+        },
+        {
+          "type": "プラス値配合",
+          "parents": [
+            "魔獣系",
+            "ゾンビ系"
+          ],
+          "sourceUrl": "https://gamewith.jp/monsters4/571021",
+          "note": "異なる系統同士。配合後の子の＋値が条件を満たす場合の追加候補。",
+          "plusAfterMin": 6,
+          "plusKind": "family",
+          "plusSourceUrls": [
+            "https://gamewith.jp/monsters4/571021",
+            "https://gamerch.com/monsters4/1037868",
+            "https://gamerch.com/monsters4/1037844"
+          ],
+          "result": "シャドウベビー"
         }
       ],
       "locations": [],
@@ -25652,6 +27389,23 @@
           ],
           "note": "ももんじゃ×スカルガルー",
           "sourceUrl": "https://gamewith.jp/monsters4/591442",
+          "result": "ダックスビル"
+        },
+        {
+          "type": "プラス値配合",
+          "parents": [
+            "魔獣系",
+            "ドラゴン系"
+          ],
+          "sourceUrl": "https://gamewith.jp/monsters4/571021",
+          "note": "異なる系統同士。配合後の子の＋値が条件を満たす場合の追加候補。",
+          "plusAfterMin": 6,
+          "plusKind": "family",
+          "plusSourceUrls": [
+            "https://gamewith.jp/monsters4/571021",
+            "https://gamerch.com/monsters4/1037868",
+            "https://gamerch.com/monsters4/1037844"
+          ],
           "result": "ダックスビル"
         }
       ],
@@ -25843,6 +27597,23 @@
           ],
           "note": "キャットフライ×ドルイド",
           "sourceUrl": "https://gamewith.jp/monsters4/591473",
+          "result": "ねこまどう"
+        },
+        {
+          "type": "プラス値配合",
+          "parents": [
+            "魔獣系",
+            "悪魔系"
+          ],
+          "sourceUrl": "https://gamewith.jp/monsters4/571021",
+          "note": "異なる系統同士。配合後の子の＋値が条件を満たす場合の追加候補。",
+          "plusAfterMin": 6,
+          "plusKind": "family",
+          "plusSourceUrls": [
+            "https://gamewith.jp/monsters4/571021",
+            "https://gamerch.com/monsters4/1037868",
+            "https://gamerch.com/monsters4/1037844"
+          ],
           "result": "ねこまどう"
         }
       ],
@@ -26130,6 +27901,23 @@
           ],
           "note": "しましまキャット×ランドセーラー",
           "sourceUrl": "https://gamewith.jp/monsters4/591500",
+          "result": "プリズニャン"
+        },
+        {
+          "type": "プラス値配合",
+          "parents": [
+            "魔獣系",
+            "スライム系"
+          ],
+          "sourceUrl": "https://gamewith.jp/monsters4/571021",
+          "note": "異なる系統同士。配合後の子の＋値が条件を満たす場合の追加候補。",
+          "plusAfterMin": 6,
+          "plusKind": "family",
+          "plusSourceUrls": [
+            "https://gamewith.jp/monsters4/571021",
+            "https://gamerch.com/monsters4/1037868",
+            "https://gamerch.com/monsters4/1037844"
+          ],
           "result": "プリズニャン"
         }
       ],
@@ -26469,6 +28257,23 @@
           "note": "オコボルト×ダックカイト",
           "sourceUrl": "https://gamewith.jp/monsters4/591496",
           "result": "ガーゴイル"
+        },
+        {
+          "type": "プラス値配合",
+          "parents": [
+            "魔獣系",
+            "悪魔系"
+          ],
+          "sourceUrl": "https://gamewith.jp/monsters4/571021",
+          "note": "異なる系統同士。配合後の子の＋値が条件を満たす場合の追加候補。",
+          "plusAfterMin": 11,
+          "plusKind": "family",
+          "plusSourceUrls": [
+            "https://gamewith.jp/monsters4/571021",
+            "https://gamerch.com/monsters4/1037868",
+            "https://gamerch.com/monsters4/1037844"
+          ],
+          "result": "ガーゴイル"
         }
       ],
       "locations": [
@@ -26579,6 +28384,23 @@
           "note": "くびながイタチ×ケミカルゼリー",
           "sourceUrl": "https://gamewith.jp/monsters4/591118",
           "result": "ガスミンク"
+        },
+        {
+          "type": "プラス値配合",
+          "parents": [
+            "魔獣系",
+            "ゾンビ系"
+          ],
+          "sourceUrl": "https://gamewith.jp/monsters4/571021",
+          "note": "異なる系統同士。配合後の子の＋値が条件を満たす場合の追加候補。",
+          "plusAfterMin": 11,
+          "plusKind": "family",
+          "plusSourceUrls": [
+            "https://gamewith.jp/monsters4/571021",
+            "https://gamerch.com/monsters4/1037868",
+            "https://gamerch.com/monsters4/1037844"
+          ],
+          "result": "ガスミンク"
         }
       ],
       "locations": [],
@@ -26680,6 +28502,23 @@
           "note": "ベビーパンサー×アサシンクロー",
           "sourceUrl": "https://gamewith.jp/monsters4/591502",
           "result": "キラーパンサー"
+        },
+        {
+          "type": "プラス値配合",
+          "parents": [
+            "魔獣系",
+            "自然系"
+          ],
+          "sourceUrl": "https://gamewith.jp/monsters4/571021",
+          "note": "異なる系統同士。配合後の子の＋値が条件を満たす場合の追加候補。",
+          "plusAfterMin": 11,
+          "plusKind": "family",
+          "plusSourceUrls": [
+            "https://gamewith.jp/monsters4/571021",
+            "https://gamerch.com/monsters4/1037868",
+            "https://gamerch.com/monsters4/1037844"
+          ],
+          "result": "キラーパンサー"
         }
       ],
       "locations": [],
@@ -26780,6 +28619,23 @@
           ],
           "note": "ソルジャーブル×リザードマン",
           "sourceUrl": "https://gamewith.jp/monsters4/591458",
+          "result": "グレンデル"
+        },
+        {
+          "type": "プラス値配合",
+          "parents": [
+            "魔獣系",
+            "物質系"
+          ],
+          "sourceUrl": "https://gamewith.jp/monsters4/571021",
+          "note": "異なる系統同士。配合後の子の＋値が条件を満たす場合の追加候補。",
+          "plusAfterMin": 11,
+          "plusKind": "family",
+          "plusSourceUrls": [
+            "https://gamewith.jp/monsters4/571021",
+            "https://gamerch.com/monsters4/1037868",
+            "https://gamerch.com/monsters4/1037844"
+          ],
           "result": "グレンデル"
         }
       ],
@@ -27166,6 +29022,23 @@
           "note": "アカリリス×ばくだんベビー",
           "sourceUrl": "https://gamewith.jp/monsters4/591225",
           "result": "まいまいテイル"
+        },
+        {
+          "type": "プラス値配合",
+          "parents": [
+            "魔獣系",
+            "スライム系"
+          ],
+          "sourceUrl": "https://gamewith.jp/monsters4/571021",
+          "note": "異なる系統同士。配合後の子の＋値が条件を満たす場合の追加候補。",
+          "plusAfterMin": 11,
+          "plusKind": "family",
+          "plusSourceUrls": [
+            "https://gamewith.jp/monsters4/571021",
+            "https://gamerch.com/monsters4/1037868",
+            "https://gamerch.com/monsters4/1037844"
+          ],
+          "result": "まいまいテイル"
         }
       ],
       "locations": [],
@@ -27373,6 +29246,23 @@
           "note": "キャットフライ×ダークスライム",
           "sourceUrl": "https://gamewith.jp/monsters4/591447",
           "result": "よるのていおう"
+        },
+        {
+          "type": "プラス値配合",
+          "parents": [
+            "魔獣系",
+            "ドラゴン系"
+          ],
+          "sourceUrl": "https://gamewith.jp/monsters4/571021",
+          "note": "異なる系統同士。配合後の子の＋値が条件を満たす場合の追加候補。",
+          "plusAfterMin": 11,
+          "plusKind": "family",
+          "plusSourceUrls": [
+            "https://gamewith.jp/monsters4/571021",
+            "https://gamerch.com/monsters4/1037868",
+            "https://gamerch.com/monsters4/1037844"
+          ],
+          "result": "よるのていおう"
         }
       ],
       "locations": [
@@ -27577,6 +29467,23 @@
           ],
           "note": "オーク×うずしおキング",
           "sourceUrl": "https://gamewith.jp/monsters4/591437",
+          "result": "オークキング"
+        },
+        {
+          "type": "プラス値配合",
+          "parents": [
+            "魔獣系",
+            "スライム系"
+          ],
+          "sourceUrl": "https://gamewith.jp/monsters4/571021",
+          "note": "異なる系統同士。配合後の子の＋値が条件を満たす場合の追加候補。",
+          "plusAfterMin": 21,
+          "plusKind": "family",
+          "plusSourceUrls": [
+            "https://gamewith.jp/monsters4/571021",
+            "https://gamerch.com/monsters4/1037868",
+            "https://gamerch.com/monsters4/1037844"
+          ],
           "result": "オークキング"
         }
       ],
@@ -28118,6 +30025,23 @@
           "note": "よるのていおう×シールドオーガ",
           "sourceUrl": "https://gamewith.jp/monsters4/591501",
           "result": "シールドヒッポ"
+        },
+        {
+          "type": "プラス値配合",
+          "parents": [
+            "魔獣系",
+            "物質系"
+          ],
+          "sourceUrl": "https://gamewith.jp/monsters4/571021",
+          "note": "異なる系統同士。配合後の子の＋値が条件を満たす場合の追加候補。",
+          "plusAfterMin": 21,
+          "plusKind": "family",
+          "plusSourceUrls": [
+            "https://gamewith.jp/monsters4/571021",
+            "https://gamerch.com/monsters4/1037868",
+            "https://gamerch.com/monsters4/1037844"
+          ],
+          "result": "シールドヒッポ"
         }
       ],
       "locations": [],
@@ -28228,6 +30152,23 @@
           ],
           "note": "シードッグ×デーモンレスラー",
           "sourceUrl": "https://gamewith.jp/monsters4/591434",
+          "result": "ダンビラムーチョ"
+        },
+        {
+          "type": "プラス値配合",
+          "parents": [
+            "魔獣系",
+            "悪魔系"
+          ],
+          "sourceUrl": "https://gamewith.jp/monsters4/571021",
+          "note": "異なる系統同士。配合後の子の＋値が条件を満たす場合の追加候補。",
+          "plusAfterMin": 21,
+          "plusKind": "family",
+          "plusSourceUrls": [
+            "https://gamewith.jp/monsters4/571021",
+            "https://gamerch.com/monsters4/1037868",
+            "https://gamerch.com/monsters4/1037844"
+          ],
           "result": "ダンビラムーチョ"
         }
       ],
@@ -28418,6 +30359,23 @@
           "note": "魔獣系×自然系",
           "sourceUrl": "https://gamewith.jp/monsters4/591432",
           "result": "マムー"
+        },
+        {
+          "type": "プラス値配合",
+          "parents": [
+            "魔獣系",
+            "自然系"
+          ],
+          "sourceUrl": "https://gamewith.jp/monsters4/571021",
+          "note": "異なる系統同士。配合後の子の＋値が条件を満たす場合の追加候補。",
+          "plusAfterMin": 21,
+          "plusKind": "family",
+          "plusSourceUrls": [
+            "https://gamewith.jp/monsters4/571021",
+            "https://gamerch.com/monsters4/1037868",
+            "https://gamerch.com/monsters4/1037844"
+          ],
+          "result": "マムー"
         }
       ],
       "locations": [],
@@ -28518,6 +30476,23 @@
           ],
           "note": "ビックアイ×クラウンヘッド",
           "sourceUrl": "https://gamewith.jp/monsters4/591143",
+          "result": "ムーンフェイス"
+        },
+        {
+          "type": "プラス値配合",
+          "parents": [
+            "魔獣系",
+            "ゾンビ系"
+          ],
+          "sourceUrl": "https://gamewith.jp/monsters4/571021",
+          "note": "異なる系統同士。配合後の子の＋値が条件を満たす場合の追加候補。",
+          "plusAfterMin": 21,
+          "plusKind": "family",
+          "plusSourceUrls": [
+            "https://gamewith.jp/monsters4/571021",
+            "https://gamerch.com/monsters4/1037868",
+            "https://gamerch.com/monsters4/1037844"
+          ],
           "result": "ムーンフェイス"
         }
       ],
@@ -28630,6 +30605,23 @@
           "note": "ウイングタイガー×キメラ",
           "sourceUrl": "https://gamewith.jp/monsters4/591507",
           "result": "ライオンヘッド"
+        },
+        {
+          "type": "プラス値配合",
+          "parents": [
+            "魔獣系",
+            "ドラゴン系"
+          ],
+          "sourceUrl": "https://gamewith.jp/monsters4/571021",
+          "note": "異なる系統同士。配合後の子の＋値が条件を満たす場合の追加候補。",
+          "plusAfterMin": 21,
+          "plusKind": "family",
+          "plusSourceUrls": [
+            "https://gamewith.jp/monsters4/571021",
+            "https://gamerch.com/monsters4/1037868",
+            "https://gamerch.com/monsters4/1037844"
+          ],
+          "result": "ライオンヘッド"
         }
       ],
       "locations": [],
@@ -28740,6 +30732,23 @@
           ],
           "note": "ウイングタイガー×キングリザード",
           "sourceUrl": "https://gamewith.jp/monsters4/591177",
+          "result": "ゲリュオン"
+        },
+        {
+          "type": "プラス値配合",
+          "parents": [
+            "魔獣系",
+            "悪魔系"
+          ],
+          "sourceUrl": "https://gamewith.jp/monsters4/571021",
+          "note": "異なる系統同士。配合後の子の＋値が条件を満たす場合の追加候補。",
+          "plusAfterMin": 36,
+          "plusKind": "family",
+          "plusSourceUrls": [
+            "https://gamewith.jp/monsters4/571021",
+            "https://gamerch.com/monsters4/1037868",
+            "https://gamerch.com/monsters4/1037844"
+          ],
           "result": "ゲリュオン"
         }
       ],
@@ -28913,6 +30922,23 @@
           ],
           "note": "キラーパンサー×えんまのつかい",
           "sourceUrl": "https://gamewith.jp/monsters4/591505",
+          "result": "シャドウパンサー"
+        },
+        {
+          "type": "プラス値配合",
+          "parents": [
+            "魔獣系",
+            "ゾンビ系"
+          ],
+          "sourceUrl": "https://gamewith.jp/monsters4/571021",
+          "note": "異なる系統同士。配合後の子の＋値が条件を満たす場合の追加候補。",
+          "plusAfterMin": 36,
+          "plusKind": "family",
+          "plusSourceUrls": [
+            "https://gamewith.jp/monsters4/571021",
+            "https://gamerch.com/monsters4/1037868",
+            "https://gamerch.com/monsters4/1037844"
+          ],
           "result": "シャドウパンサー"
         }
       ],
@@ -29204,6 +31230,23 @@
           "note": "ゆめにゅうどう×アンクルホーン",
           "sourceUrl": "https://gamewith.jp/monsters4/591468",
           "result": "パオーム"
+        },
+        {
+          "type": "プラス値配合",
+          "parents": [
+            "魔獣系",
+            "自然系"
+          ],
+          "sourceUrl": "https://gamewith.jp/monsters4/571021",
+          "note": "異なる系統同士。配合後の子の＋値が条件を満たす場合の追加候補。",
+          "plusAfterMin": 36,
+          "plusKind": "family",
+          "plusSourceUrls": [
+            "https://gamewith.jp/monsters4/571021",
+            "https://gamerch.com/monsters4/1037868",
+            "https://gamerch.com/monsters4/1037844"
+          ],
+          "result": "パオーム"
         }
       ],
       "locations": [
@@ -29309,6 +31352,23 @@
           ],
           "note": "ブラッドオックス×シャンタク",
           "sourceUrl": "https://gamewith.jp/monsters4/590893",
+          "result": "バッファロン"
+        },
+        {
+          "type": "プラス値配合",
+          "parents": [
+            "魔獣系",
+            "物質系"
+          ],
+          "sourceUrl": "https://gamewith.jp/monsters4/571021",
+          "note": "異なる系統同士。配合後の子の＋値が条件を満たす場合の追加候補。",
+          "plusAfterMin": 36,
+          "plusKind": "family",
+          "plusSourceUrls": [
+            "https://gamewith.jp/monsters4/571021",
+            "https://gamerch.com/monsters4/1037868",
+            "https://gamerch.com/monsters4/1037844"
+          ],
           "result": "バッファロン"
         }
       ],
@@ -29491,6 +31551,23 @@
           "note": "オークキング×スライムファング",
           "sourceUrl": "https://gamewith.jp/monsters4/591504",
           "result": "モヒカント"
+        },
+        {
+          "type": "プラス値配合",
+          "parents": [
+            "魔獣系",
+            "スライム系"
+          ],
+          "sourceUrl": "https://gamewith.jp/monsters4/571021",
+          "note": "異なる系統同士。配合後の子の＋値が条件を満たす場合の追加候補。",
+          "plusAfterMin": 36,
+          "plusKind": "family",
+          "plusSourceUrls": [
+            "https://gamewith.jp/monsters4/571021",
+            "https://gamerch.com/monsters4/1037868",
+            "https://gamerch.com/monsters4/1037844"
+          ],
+          "result": "モヒカント"
         }
       ],
       "locations": [
@@ -29600,6 +31677,23 @@
           ],
           "note": "ユニコーン×ヘルズクロウ",
           "sourceUrl": "https://gamewith.jp/monsters4/591498",
+          "result": "れんごく天馬"
+        },
+        {
+          "type": "プラス値配合",
+          "parents": [
+            "魔獣系",
+            "ドラゴン系"
+          ],
+          "sourceUrl": "https://gamewith.jp/monsters4/571021",
+          "note": "異なる系統同士。配合後の子の＋値が条件を満たす場合の追加候補。",
+          "plusAfterMin": 36,
+          "plusKind": "family",
+          "plusSourceUrls": [
+            "https://gamewith.jp/monsters4/571021",
+            "https://gamerch.com/monsters4/1037868",
+            "https://gamerch.com/monsters4/1037844"
+          ],
           "result": "れんごく天馬"
         }
       ],
@@ -32029,6 +34123,23 @@
           "note": "物質系×ゾンビ系",
           "sourceUrl": "https://gamewith.jp/monsters4/576130",
           "result": "ドラムゴート"
+        },
+        {
+          "type": "プラス値配合",
+          "parents": [
+            "物質系",
+            "ゾンビ系"
+          ],
+          "sourceUrl": "https://gamewith.jp/monsters4/571021",
+          "note": "異なる系統同士。配合後の子の＋値が条件を満たす場合の追加候補。",
+          "plusAfterMin": 2,
+          "plusKind": "family",
+          "plusSourceUrls": [
+            "https://gamewith.jp/monsters4/571021",
+            "https://gamerch.com/monsters4/1037868",
+            "https://gamerch.com/monsters4/1037844"
+          ],
+          "result": "ドラムゴート"
         }
       ],
       "locations": [
@@ -32145,6 +34256,23 @@
           "note": "はなカワセミ×物質系",
           "sourceUrl": "https://gamewith.jp/monsters4/576131",
           "result": "トルトリーナ"
+        },
+        {
+          "type": "プラス値配合",
+          "parents": [
+            "物質系",
+            "魔獣系"
+          ],
+          "sourceUrl": "https://gamewith.jp/monsters4/571021",
+          "note": "異なる系統同士。配合後の子の＋値が条件を満たす場合の追加候補。",
+          "plusAfterMin": 2,
+          "plusKind": "family",
+          "plusSourceUrls": [
+            "https://gamewith.jp/monsters4/571021",
+            "https://gamerch.com/monsters4/1037868",
+            "https://gamerch.com/monsters4/1037844"
+          ],
+          "result": "トルトリーナ"
         }
       ],
       "locations": [],
@@ -32246,6 +34374,23 @@
           "note": "どろにんぎょう×ゾンビ系",
           "sourceUrl": "https://gamewith.jp/monsters4/575973",
           "result": "ドロヌーバ"
+        },
+        {
+          "type": "プラス値配合",
+          "parents": [
+            "物質系",
+            "スライム系"
+          ],
+          "sourceUrl": "https://gamewith.jp/monsters4/571021",
+          "note": "異なる系統同士。配合後の子の＋値が条件を満たす場合の追加候補。",
+          "plusAfterMin": 2,
+          "plusKind": "family",
+          "plusSourceUrls": [
+            "https://gamewith.jp/monsters4/571021",
+            "https://gamerch.com/monsters4/1037868",
+            "https://gamerch.com/monsters4/1037844"
+          ],
+          "result": "ドロヌーバ"
         }
       ],
       "locations": [
@@ -32331,6 +34476,23 @@
           ],
           "note": "物質系×ドラゴン系",
           "sourceUrl": "https://gamewith.jp/monsters4/576132",
+          "result": "ビッグモアイ"
+        },
+        {
+          "type": "プラス値配合",
+          "parents": [
+            "物質系",
+            "ドラゴン系"
+          ],
+          "sourceUrl": "https://gamewith.jp/monsters4/571021",
+          "note": "異なる系統同士。配合後の子の＋値が条件を満たす場合の追加候補。",
+          "plusAfterMin": 2,
+          "plusKind": "family",
+          "plusSourceUrls": [
+            "https://gamewith.jp/monsters4/571021",
+            "https://gamerch.com/monsters4/1037868",
+            "https://gamerch.com/monsters4/1037844"
+          ],
           "result": "ビッグモアイ"
         }
       ],
@@ -32442,6 +34604,23 @@
           ],
           "note": "おばけキャンドル×物質系",
           "sourceUrl": "https://gamewith.jp/monsters4/576133",
+          "result": "ひとくいサーベル"
+        },
+        {
+          "type": "プラス値配合",
+          "parents": [
+            "物質系",
+            "悪魔系"
+          ],
+          "sourceUrl": "https://gamewith.jp/monsters4/571021",
+          "note": "異なる系統同士。配合後の子の＋値が条件を満たす場合の追加候補。",
+          "plusAfterMin": 2,
+          "plusKind": "family",
+          "plusSourceUrls": [
+            "https://gamewith.jp/monsters4/571021",
+            "https://gamerch.com/monsters4/1037868",
+            "https://gamerch.com/monsters4/1037844"
+          ],
           "result": "ひとくいサーベル"
         }
       ],
@@ -32725,6 +34904,23 @@
           "note": "どろにんぎょう×カバシラー",
           "sourceUrl": "https://gamewith.jp/monsters4/575996",
           "result": "ミステリドール"
+        },
+        {
+          "type": "プラス値配合",
+          "parents": [
+            "物質系",
+            "自然系"
+          ],
+          "sourceUrl": "https://gamewith.jp/monsters4/571021",
+          "note": "異なる系統同士。配合後の子の＋値が条件を満たす場合の追加候補。",
+          "plusAfterMin": 2,
+          "plusKind": "family",
+          "plusSourceUrls": [
+            "https://gamewith.jp/monsters4/571021",
+            "https://gamerch.com/monsters4/1037868",
+            "https://gamerch.com/monsters4/1037844"
+          ],
+          "result": "ミステリドール"
         }
       ],
       "locations": [
@@ -32985,6 +35181,23 @@
           "note": "トロピカルスライム×物質系",
           "sourceUrl": "https://gamewith.jp/monsters4/591144",
           "result": "おどるほうせき"
+        },
+        {
+          "type": "プラス値配合",
+          "parents": [
+            "物質系",
+            "スライム系"
+          ],
+          "sourceUrl": "https://gamewith.jp/monsters4/571021",
+          "note": "異なる系統同士。配合後の子の＋値が条件を満たす場合の追加候補。",
+          "plusAfterMin": 6,
+          "plusKind": "family",
+          "plusSourceUrls": [
+            "https://gamewith.jp/monsters4/571021",
+            "https://gamerch.com/monsters4/1037868",
+            "https://gamerch.com/monsters4/1037844"
+          ],
+          "result": "おどるほうせき"
         }
       ],
       "locations": [],
@@ -33177,6 +35390,23 @@
           "note": "ランタンこぞう×アクアスライム",
           "sourceUrl": "https://gamewith.jp/monsters4/591242",
           "result": "クリオネオン"
+        },
+        {
+          "type": "プラス値配合",
+          "parents": [
+            "物質系",
+            "自然系"
+          ],
+          "sourceUrl": "https://gamewith.jp/monsters4/571021",
+          "note": "異なる系統同士。配合後の子の＋値が条件を満たす場合の追加候補。",
+          "plusAfterMin": 6,
+          "plusKind": "family",
+          "plusSourceUrls": [
+            "https://gamewith.jp/monsters4/571021",
+            "https://gamerch.com/monsters4/1037868",
+            "https://gamerch.com/monsters4/1037844"
+          ],
+          "result": "クリオネオン"
         }
       ],
       "locations": [],
@@ -33354,6 +35584,23 @@
           "note": "物質系×魔獣系",
           "sourceUrl": "https://gamewith.jp/monsters4/590826",
           "result": "シールドオーガ"
+        },
+        {
+          "type": "プラス値配合",
+          "parents": [
+            "物質系",
+            "魔獣系"
+          ],
+          "sourceUrl": "https://gamewith.jp/monsters4/571021",
+          "note": "異なる系統同士。配合後の子の＋値が条件を満たす場合の追加候補。",
+          "plusAfterMin": 6,
+          "plusKind": "family",
+          "plusSourceUrls": [
+            "https://gamewith.jp/monsters4/571021",
+            "https://gamerch.com/monsters4/1037868",
+            "https://gamerch.com/monsters4/1037844"
+          ],
+          "result": "シールドオーガ"
         }
       ],
       "locations": [
@@ -33476,6 +35723,23 @@
           "note": "さまようよろい×悪魔系",
           "sourceUrl": "https://gamewith.jp/monsters4/591433",
           "result": "デビルアーマー"
+        },
+        {
+          "type": "プラス値配合",
+          "parents": [
+            "物質系",
+            "悪魔系"
+          ],
+          "sourceUrl": "https://gamewith.jp/monsters4/571021",
+          "note": "異なる系統同士。配合後の子の＋値が条件を満たす場合の追加候補。",
+          "plusAfterMin": 6,
+          "plusKind": "family",
+          "plusSourceUrls": [
+            "https://gamewith.jp/monsters4/571021",
+            "https://gamerch.com/monsters4/1037868",
+            "https://gamerch.com/monsters4/1037844"
+          ],
+          "result": "デビルアーマー"
         }
       ],
       "locations": [],
@@ -33587,6 +35851,23 @@
           "note": "たけやりへい×はりつきあくま",
           "sourceUrl": "https://gamewith.jp/monsters4/591439",
           "result": "とうろうへい"
+        },
+        {
+          "type": "プラス値配合",
+          "parents": [
+            "物質系",
+            "ゾンビ系"
+          ],
+          "sourceUrl": "https://gamewith.jp/monsters4/571021",
+          "note": "異なる系統同士。配合後の子の＋値が条件を満たす場合の追加候補。",
+          "plusAfterMin": 6,
+          "plusKind": "family",
+          "plusSourceUrls": [
+            "https://gamewith.jp/monsters4/571021",
+            "https://gamerch.com/monsters4/1037868",
+            "https://gamerch.com/monsters4/1037844"
+          ],
+          "result": "とうろうへい"
         }
       ],
       "locations": [
@@ -33682,6 +35963,23 @@
           ],
           "note": "ビッグモアイ×フーセンドラゴン",
           "sourceUrl": "https://gamewith.jp/monsters4/590934",
+          "result": "ばくだんいわ"
+        },
+        {
+          "type": "プラス値配合",
+          "parents": [
+            "物質系",
+            "ドラゴン系"
+          ],
+          "sourceUrl": "https://gamewith.jp/monsters4/571021",
+          "note": "異なる系統同士。配合後の子の＋値が条件を満たす場合の追加候補。",
+          "plusAfterMin": 6,
+          "plusKind": "family",
+          "plusSourceUrls": [
+            "https://gamewith.jp/monsters4/571021",
+            "https://gamerch.com/monsters4/1037868",
+            "https://gamerch.com/monsters4/1037844"
+          ],
           "result": "ばくだんいわ"
         }
       ],
@@ -34109,6 +36407,23 @@
           "note": "あくまのツボ×アサシンクロー",
           "sourceUrl": "https://gamewith.jp/monsters4/591471",
           "result": "いどまじん"
+        },
+        {
+          "type": "プラス値配合",
+          "parents": [
+            "物質系",
+            "魔獣系"
+          ],
+          "sourceUrl": "https://gamewith.jp/monsters4/571021",
+          "note": "異なる系統同士。配合後の子の＋値が条件を満たす場合の追加候補。",
+          "plusAfterMin": 11,
+          "plusKind": "family",
+          "plusSourceUrls": [
+            "https://gamewith.jp/monsters4/571021",
+            "https://gamerch.com/monsters4/1037868",
+            "https://gamerch.com/monsters4/1037844"
+          ],
+          "result": "いどまじん"
         }
       ],
       "locations": [],
@@ -34320,6 +36635,23 @@
           "note": "ビッグモアイ×ひとつめピエロ",
           "sourceUrl": "https://gamewith.jp/monsters4/591508",
           "result": "クラウンヘッド"
+        },
+        {
+          "type": "プラス値配合",
+          "parents": [
+            "物質系",
+            "悪魔系"
+          ],
+          "sourceUrl": "https://gamewith.jp/monsters4/571021",
+          "note": "異なる系統同士。配合後の子の＋値が条件を満たす場合の追加候補。",
+          "plusAfterMin": 11,
+          "plusKind": "family",
+          "plusSourceUrls": [
+            "https://gamewith.jp/monsters4/571021",
+            "https://gamerch.com/monsters4/1037868",
+            "https://gamerch.com/monsters4/1037844"
+          ],
+          "result": "クラウンヘッド"
         }
       ],
       "locations": [],
@@ -34420,6 +36752,23 @@
           ],
           "note": "ゴールドマン×タコメット",
           "sourceUrl": "https://gamewith.jp/monsters4/590956",
+          "result": "シーゴーレム"
+        },
+        {
+          "type": "プラス値配合",
+          "parents": [
+            "物質系",
+            "ドラゴン系"
+          ],
+          "sourceUrl": "https://gamewith.jp/monsters4/571021",
+          "note": "異なる系統同士。配合後の子の＋値が条件を満たす場合の追加候補。",
+          "plusAfterMin": 11,
+          "plusKind": "family",
+          "plusSourceUrls": [
+            "https://gamewith.jp/monsters4/571021",
+            "https://gamerch.com/monsters4/1037868",
+            "https://gamerch.com/monsters4/1037844"
+          ],
           "result": "シーゴーレム"
         }
       ],
@@ -34609,6 +36958,23 @@
           ],
           "note": "フロストギズモ×もみじこぞう",
           "sourceUrl": "https://gamewith.jp/monsters4/591247",
+          "result": "デビルスノー"
+        },
+        {
+          "type": "プラス値配合",
+          "parents": [
+            "物質系",
+            "スライム系"
+          ],
+          "sourceUrl": "https://gamewith.jp/monsters4/571021",
+          "note": "異なる系統同士。配合後の子の＋値が条件を満たす場合の追加候補。",
+          "plusAfterMin": 11,
+          "plusKind": "family",
+          "plusSourceUrls": [
+            "https://gamewith.jp/monsters4/571021",
+            "https://gamerch.com/monsters4/1037868",
+            "https://gamerch.com/monsters4/1037844"
+          ],
           "result": "デビルスノー"
         }
       ],
@@ -34952,6 +37318,23 @@
           "note": "フロストギズモ×ミニデーモン",
           "sourceUrl": "https://gamewith.jp/monsters4/591456",
           "result": "ブリザード"
+        },
+        {
+          "type": "プラス値配合",
+          "parents": [
+            "物質系",
+            "ゾンビ系"
+          ],
+          "sourceUrl": "https://gamewith.jp/monsters4/571021",
+          "note": "異なる系統同士。配合後の子の＋値が条件を満たす場合の追加候補。",
+          "plusAfterMin": 11,
+          "plusKind": "family",
+          "plusSourceUrls": [
+            "https://gamewith.jp/monsters4/571021",
+            "https://gamerch.com/monsters4/1037868",
+            "https://gamerch.com/monsters4/1037844"
+          ],
+          "result": "ブリザード"
         }
       ],
       "locations": [
@@ -35057,6 +37440,23 @@
           ],
           "note": "ヒートギズモ×ミニデーモン",
           "sourceUrl": "https://gamewith.jp/monsters4/591438",
+          "result": "フレイム"
+        },
+        {
+          "type": "プラス値配合",
+          "parents": [
+            "物質系",
+            "自然系"
+          ],
+          "sourceUrl": "https://gamewith.jp/monsters4/571021",
+          "note": "異なる系統同士。配合後の子の＋値が条件を満たす場合の追加候補。",
+          "plusAfterMin": 11,
+          "plusKind": "family",
+          "plusSourceUrls": [
+            "https://gamewith.jp/monsters4/571021",
+            "https://gamerch.com/monsters4/1037868",
+            "https://gamerch.com/monsters4/1037844"
+          ],
           "result": "フレイム"
         }
       ],
@@ -35660,6 +38060,23 @@
           "note": "スモーク×ガスミンク",
           "sourceUrl": "https://gamewith.jp/monsters4/591096",
           "result": "ブラッドミスト"
+        },
+        {
+          "type": "プラス値配合",
+          "parents": [
+            "物質系",
+            "悪魔系"
+          ],
+          "sourceUrl": "https://gamewith.jp/monsters4/571021",
+          "note": "異なる系統同士。配合後の子の＋値が条件を満たす場合の追加候補。",
+          "plusAfterMin": 21,
+          "plusKind": "family",
+          "plusSourceUrls": [
+            "https://gamewith.jp/monsters4/571021",
+            "https://gamerch.com/monsters4/1037868",
+            "https://gamerch.com/monsters4/1037844"
+          ],
+          "result": "ブラッドミスト"
         }
       ],
       "locations": [],
@@ -35770,6 +38187,23 @@
           ],
           "note": "つららスライム×シャドーサタン",
           "sourceUrl": "https://gamewith.jp/monsters4/591119",
+          "result": "ブリザードマン"
+        },
+        {
+          "type": "プラス値配合",
+          "parents": [
+            "物質系",
+            "ゾンビ系"
+          ],
+          "sourceUrl": "https://gamewith.jp/monsters4/571021",
+          "note": "異なる系統同士。配合後の子の＋値が条件を満たす場合の追加候補。",
+          "plusAfterMin": 21,
+          "plusKind": "family",
+          "plusSourceUrls": [
+            "https://gamewith.jp/monsters4/571021",
+            "https://gamerch.com/monsters4/1037868",
+            "https://gamerch.com/monsters4/1037844"
+          ],
           "result": "ブリザードマン"
         }
       ],
@@ -35917,6 +38351,23 @@
           "note": "スライムボーグ×ひとくいサーベル",
           "sourceUrl": "https://gamewith.jp/monsters4/590790",
           "result": "プロトキラー"
+        },
+        {
+          "type": "プラス値配合",
+          "parents": [
+            "物質系",
+            "自然系"
+          ],
+          "sourceUrl": "https://gamewith.jp/monsters4/571021",
+          "note": "異なる系統同士。配合後の子の＋値が条件を満たす場合の追加候補。",
+          "plusAfterMin": 21,
+          "plusKind": "family",
+          "plusSourceUrls": [
+            "https://gamewith.jp/monsters4/571021",
+            "https://gamerch.com/monsters4/1037868",
+            "https://gamerch.com/monsters4/1037844"
+          ],
+          "result": "プロトキラー"
         }
       ],
       "locations": [],
@@ -36037,6 +38488,23 @@
           ],
           "note": "石炭つむり×シャドーサタン",
           "sourceUrl": "https://gamewith.jp/monsters4/591103",
+          "result": "ほのおのせんし"
+        },
+        {
+          "type": "プラス値配合",
+          "parents": [
+            "物質系",
+            "ドラゴン系"
+          ],
+          "sourceUrl": "https://gamewith.jp/monsters4/571021",
+          "note": "異なる系統同士。配合後の子の＋値が条件を満たす場合の追加候補。",
+          "plusAfterMin": 21,
+          "plusKind": "family",
+          "plusSourceUrls": [
+            "https://gamewith.jp/monsters4/571021",
+            "https://gamerch.com/monsters4/1037868",
+            "https://gamerch.com/monsters4/1037844"
+          ],
           "result": "ほのおのせんし"
         }
       ],
@@ -36160,6 +38628,23 @@
           ],
           "note": "ドラムゴート×せつげんりゅう",
           "sourceUrl": "https://gamewith.jp/monsters4/591446",
+          "result": "ホワイトビート"
+        },
+        {
+          "type": "プラス値配合",
+          "parents": [
+            "物質系",
+            "スライム系"
+          ],
+          "sourceUrl": "https://gamewith.jp/monsters4/571021",
+          "note": "異なる系統同士。配合後の子の＋値が条件を満たす場合の追加候補。",
+          "plusAfterMin": 21,
+          "plusKind": "family",
+          "plusSourceUrls": [
+            "https://gamewith.jp/monsters4/571021",
+            "https://gamerch.com/monsters4/1037868",
+            "https://gamerch.com/monsters4/1037844"
+          ],
           "result": "ホワイトビート"
         }
       ],
@@ -36353,6 +38838,23 @@
           ],
           "note": "ばくだんいわ×バルンバ",
           "sourceUrl": "https://gamewith.jp/monsters4/591102",
+          "result": "メガザルロック"
+        },
+        {
+          "type": "プラス値配合",
+          "parents": [
+            "物質系",
+            "魔獣系"
+          ],
+          "sourceUrl": "https://gamewith.jp/monsters4/571021",
+          "note": "異なる系統同士。配合後の子の＋値が条件を満たす場合の追加候補。",
+          "plusAfterMin": 21,
+          "plusKind": "family",
+          "plusSourceUrls": [
+            "https://gamewith.jp/monsters4/571021",
+            "https://gamerch.com/monsters4/1037868",
+            "https://gamerch.com/monsters4/1037844"
+          ],
           "result": "メガザルロック"
         }
       ],
@@ -36617,7 +39119,13 @@
           ],
           "result": "キラーマシン2",
           "sourceUrl": "https://gamewith.jp/monsters4/590803",
-          "note": "キラーマシン×キラーマシン(配合後+20必要)"
+          "note": "キラーマシン×キラーマシン(配合後+20必要)",
+          "plusAfterMin": 20,
+          "plusKind": "special",
+          "plusSourceUrls": [
+            "https://gamerch.com/monsters4/1038641",
+            "https://gamewith.jp/monsters4/590803"
+          ]
         },
         {
           "type": "特殊配合",
@@ -36627,7 +39135,13 @@
           ],
           "result": "キラーマシン2",
           "sourceUrl": "https://gamewith.jp/monsters4/590803",
-          "note": "キラーマシン×キラーマシン(配合後+20必要)"
+          "note": "キラーマシン×キラーマシン(配合後+20必要)",
+          "plusAfterMin": 20,
+          "plusKind": "special",
+          "plusSourceUrls": [
+            "https://gamerch.com/monsters4/1038641",
+            "https://gamewith.jp/monsters4/590803"
+          ]
         },
         {
           "type": "特殊配合",
@@ -36676,6 +39190,23 @@
           ],
           "note": "ベビークラウド×りゅうはかせ",
           "sourceUrl": "https://gamewith.jp/monsters4/591097",
+          "result": "くもの大王"
+        },
+        {
+          "type": "プラス値配合",
+          "parents": [
+            "物質系",
+            "自然系"
+          ],
+          "sourceUrl": "https://gamewith.jp/monsters4/571021",
+          "note": "異なる系統同士。配合後の子の＋値が条件を満たす場合の追加候補。",
+          "plusAfterMin": 36,
+          "plusKind": "family",
+          "plusSourceUrls": [
+            "https://gamewith.jp/monsters4/571021",
+            "https://gamerch.com/monsters4/1037868",
+            "https://gamerch.com/monsters4/1037844"
+          ],
           "result": "くもの大王"
         }
       ],
@@ -36767,6 +39298,23 @@
           ],
           "note": "からくりエッグ×ぶちスライムベス",
           "sourceUrl": "https://gamewith.jp/monsters4/590858",
+          "result": "グレイトボンバー"
+        },
+        {
+          "type": "プラス値配合",
+          "parents": [
+            "物質系",
+            "スライム系"
+          ],
+          "sourceUrl": "https://gamewith.jp/monsters4/571021",
+          "note": "異なる系統同士。配合後の子の＋値が条件を満たす場合の追加候補。",
+          "plusAfterMin": 36,
+          "plusKind": "family",
+          "plusSourceUrls": [
+            "https://gamewith.jp/monsters4/571021",
+            "https://gamerch.com/monsters4/1037868",
+            "https://gamerch.com/monsters4/1037844"
+          ],
           "result": "グレイトボンバー"
         }
       ],
@@ -36961,6 +39509,23 @@
           "note": "ストーンマン×シールドヒッポ",
           "sourceUrl": "https://gamewith.jp/monsters4/590859",
           "result": "ゴーレム"
+        },
+        {
+          "type": "プラス値配合",
+          "parents": [
+            "物質系",
+            "魔獣系"
+          ],
+          "sourceUrl": "https://gamewith.jp/monsters4/571021",
+          "note": "異なる系統同士。配合後の子の＋値が条件を満たす場合の追加候補。",
+          "plusAfterMin": 36,
+          "plusKind": "family",
+          "plusSourceUrls": [
+            "https://gamewith.jp/monsters4/571021",
+            "https://gamerch.com/monsters4/1037868",
+            "https://gamerch.com/monsters4/1037844"
+          ],
+          "result": "ゴーレム"
         }
       ],
       "locations": [],
@@ -37074,6 +39639,23 @@
           "note": "デビルアーマー×サターンヘルム",
           "sourceUrl": "https://gamewith.jp/monsters4/591176",
           "result": "サタンメイル"
+        },
+        {
+          "type": "プラス値配合",
+          "parents": [
+            "物質系",
+            "悪魔系"
+          ],
+          "sourceUrl": "https://gamewith.jp/monsters4/571021",
+          "note": "異なる系統同士。配合後の子の＋値が条件を満たす場合の追加候補。",
+          "plusAfterMin": 36,
+          "plusKind": "family",
+          "plusSourceUrls": [
+            "https://gamewith.jp/monsters4/571021",
+            "https://gamerch.com/monsters4/1037868",
+            "https://gamerch.com/monsters4/1037844"
+          ],
+          "result": "サタンメイル"
         }
       ],
       "locations": [],
@@ -37165,6 +39747,23 @@
           "note": "ドロヌーバ×黄泉のほのお",
           "sourceUrl": "https://gamewith.jp/monsters4/591175",
           "result": "ジェリーマン"
+        },
+        {
+          "type": "プラス値配合",
+          "parents": [
+            "物質系",
+            "ゾンビ系"
+          ],
+          "sourceUrl": "https://gamewith.jp/monsters4/571021",
+          "note": "異なる系統同士。配合後の子の＋値が条件を満たす場合の追加候補。",
+          "plusAfterMin": 36,
+          "plusKind": "family",
+          "plusSourceUrls": [
+            "https://gamewith.jp/monsters4/571021",
+            "https://gamerch.com/monsters4/1037868",
+            "https://gamerch.com/monsters4/1037844"
+          ],
+          "result": "ジェリーマン"
         }
       ],
       "locations": [],
@@ -37255,6 +39854,23 @@
           ],
           "note": "シーゴーレム×ブリザードマン",
           "sourceUrl": "https://gamewith.jp/monsters4/591238",
+          "result": "スノーホムンクルス"
+        },
+        {
+          "type": "プラス値配合",
+          "parents": [
+            "物質系",
+            "ドラゴン系"
+          ],
+          "sourceUrl": "https://gamewith.jp/monsters4/571021",
+          "note": "異なる系統同士。配合後の子の＋値が条件を満たす場合の追加候補。",
+          "plusAfterMin": 36,
+          "plusKind": "family",
+          "plusSourceUrls": [
+            "https://gamewith.jp/monsters4/571021",
+            "https://gamerch.com/monsters4/1037868",
+            "https://gamerch.com/monsters4/1037844"
+          ],
           "result": "スノーホムンクルス"
         }
       ],
@@ -37507,6 +40123,12 @@
           ],
           "note": "キラーマシン×キラーマシン(配合後+20必要)",
           "sourceUrl": "https://gamewith.jp/monsters4/590803",
+          "plusAfterMin": 20,
+          "plusKind": "special",
+          "plusSourceUrls": [
+            "https://gamerch.com/monsters4/1038641",
+            "https://gamewith.jp/monsters4/590803"
+          ],
           "result": "キラーマシン2"
         }
       ],
@@ -38858,7 +41480,13 @@
           ],
           "result": "ジャンボドラキー",
           "sourceUrl": "https://gamewith.jp/monsters4/575993",
-          "note": "ドラキー×ドラキー(配合後+2必要)"
+          "note": "ドラキー×ドラキー(配合後+2必要)",
+          "plusAfterMin": 2,
+          "plusKind": "special",
+          "plusSourceUrls": [
+            "https://gamerch.com/monsters4/1038641",
+            "https://gamewith.jp/monsters4/575993"
+          ]
         },
         {
           "type": "特殊配合",
@@ -38868,7 +41496,13 @@
           ],
           "result": "ジャンボドラキー",
           "sourceUrl": "https://gamewith.jp/monsters4/575993",
-          "note": "ドラキー×ドラキー(配合後+2必要)"
+          "note": "ドラキー×ドラキー(配合後+2必要)",
+          "plusAfterMin": 2,
+          "plusKind": "special",
+          "plusSourceUrls": [
+            "https://gamerch.com/monsters4/1038641",
+            "https://gamewith.jp/monsters4/575993"
+          ]
         },
         {
           "type": "特殊配合",
@@ -39602,6 +42236,23 @@
           "note": "グレムリン×リリパット",
           "sourceUrl": "https://gamewith.jp/monsters4/575956",
           "result": "インプ"
+        },
+        {
+          "type": "プラス値配合",
+          "parents": [
+            "悪魔系",
+            "スライム系"
+          ],
+          "sourceUrl": "https://gamewith.jp/monsters4/571021",
+          "note": "異なる系統同士。配合後の子の＋値が条件を満たす場合の追加候補。",
+          "plusAfterMin": 2,
+          "plusKind": "family",
+          "plusSourceUrls": [
+            "https://gamewith.jp/monsters4/571021",
+            "https://gamerch.com/monsters4/1037868",
+            "https://gamerch.com/monsters4/1037844"
+          ],
+          "result": "インプ"
         }
       ],
       "locations": [
@@ -39709,6 +42360,23 @@
           ],
           "note": "悪魔系×魔獣系",
           "sourceUrl": "https://gamewith.jp/monsters4/576135",
+          "result": "くらやみハーピー"
+        },
+        {
+          "type": "プラス値配合",
+          "parents": [
+            "悪魔系",
+            "魔獣系"
+          ],
+          "sourceUrl": "https://gamewith.jp/monsters4/571021",
+          "note": "異なる系統同士。配合後の子の＋値が条件を満たす場合の追加候補。",
+          "plusAfterMin": 2,
+          "plusKind": "family",
+          "plusSourceUrls": [
+            "https://gamewith.jp/monsters4/571021",
+            "https://gamerch.com/monsters4/1037868",
+            "https://gamerch.com/monsters4/1037844"
+          ],
           "result": "くらやみハーピー"
         }
       ],
@@ -39836,6 +42504,23 @@
           "note": "メーダ×自然系",
           "sourceUrl": "https://gamewith.jp/monsters4/575964",
           "result": "シーメーダ"
+        },
+        {
+          "type": "プラス値配合",
+          "parents": [
+            "悪魔系",
+            "自然系"
+          ],
+          "sourceUrl": "https://gamewith.jp/monsters4/571021",
+          "note": "異なる系統同士。配合後の子の＋値が条件を満たす場合の追加候補。",
+          "plusAfterMin": 2,
+          "plusKind": "family",
+          "plusSourceUrls": [
+            "https://gamewith.jp/monsters4/571021",
+            "https://gamerch.com/monsters4/1037868",
+            "https://gamerch.com/monsters4/1037844"
+          ],
+          "result": "シーメーダ"
         }
       ],
       "locations": [
@@ -39955,6 +42640,12 @@
           ],
           "note": "ドラキー×ドラキー(配合後+2必要)",
           "sourceUrl": "https://gamewith.jp/monsters4/575993",
+          "plusAfterMin": 2,
+          "plusKind": "special",
+          "plusSourceUrls": [
+            "https://gamerch.com/monsters4/1038641",
+            "https://gamewith.jp/monsters4/575993"
+          ],
           "result": "ジャンボドラキー"
         }
       ],
@@ -40181,6 +42872,23 @@
           "note": "ランタンこぞう×悪魔系",
           "sourceUrl": "https://gamewith.jp/monsters4/576136",
           "result": "はりつきあくま"
+        },
+        {
+          "type": "プラス値配合",
+          "parents": [
+            "悪魔系",
+            "ゾンビ系"
+          ],
+          "sourceUrl": "https://gamewith.jp/monsters4/571021",
+          "note": "異なる系統同士。配合後の子の＋値が条件を満たす場合の追加候補。",
+          "plusAfterMin": 2,
+          "plusKind": "family",
+          "plusSourceUrls": [
+            "https://gamewith.jp/monsters4/571021",
+            "https://gamerch.com/monsters4/1037868",
+            "https://gamerch.com/monsters4/1037844"
+          ],
+          "result": "はりつきあくま"
         }
       ],
       "locations": [],
@@ -40372,6 +43080,23 @@
           ],
           "note": "悪魔系×ドラゴン系",
           "sourceUrl": "https://gamewith.jp/monsters4/576121",
+          "result": "マーマン"
+        },
+        {
+          "type": "プラス値配合",
+          "parents": [
+            "悪魔系",
+            "ドラゴン系"
+          ],
+          "sourceUrl": "https://gamewith.jp/monsters4/571021",
+          "note": "異なる系統同士。配合後の子の＋値が条件を満たす場合の追加候補。",
+          "plusAfterMin": 2,
+          "plusKind": "family",
+          "plusSourceUrls": [
+            "https://gamewith.jp/monsters4/571021",
+            "https://gamerch.com/monsters4/1037868",
+            "https://gamerch.com/monsters4/1037844"
+          ],
           "result": "マーマン"
         }
       ],
@@ -40623,6 +43348,23 @@
           "note": "リリパット×ランタンこぞう",
           "sourceUrl": "https://gamewith.jp/monsters4/576137",
           "result": "ランドセーラー"
+        },
+        {
+          "type": "プラス値配合",
+          "parents": [
+            "悪魔系",
+            "物質系"
+          ],
+          "sourceUrl": "https://gamewith.jp/monsters4/571021",
+          "note": "異なる系統同士。配合後の子の＋値が条件を満たす場合の追加候補。",
+          "plusAfterMin": 2,
+          "plusKind": "family",
+          "plusSourceUrls": [
+            "https://gamewith.jp/monsters4/571021",
+            "https://gamerch.com/monsters4/1037868",
+            "https://gamerch.com/monsters4/1037844"
+          ],
+          "result": "ランドセーラー"
         }
       ],
       "locations": [
@@ -40739,6 +43481,23 @@
           "note": "インプ×たけやりへい",
           "sourceUrl": "https://gamewith.jp/monsters4/591459",
           "result": "あおだけ童子"
+        },
+        {
+          "type": "プラス値配合",
+          "parents": [
+            "悪魔系",
+            "自然系"
+          ],
+          "sourceUrl": "https://gamewith.jp/monsters4/571021",
+          "note": "異なる系統同士。配合後の子の＋値が条件を満たす場合の追加候補。",
+          "plusAfterMin": 6,
+          "plusKind": "family",
+          "plusSourceUrls": [
+            "https://gamewith.jp/monsters4/571021",
+            "https://gamerch.com/monsters4/1037868",
+            "https://gamerch.com/monsters4/1037844"
+          ],
+          "result": "あおだけ童子"
         }
       ],
       "locations": [
@@ -40843,6 +43602,23 @@
           "note": "くらやみハーピー×サボテンボール",
           "sourceUrl": "https://gamewith.jp/monsters4/591157",
           "result": "エンプーサ"
+        },
+        {
+          "type": "プラス値配合",
+          "parents": [
+            "悪魔系",
+            "魔獣系"
+          ],
+          "sourceUrl": "https://gamewith.jp/monsters4/571021",
+          "note": "異なる系統同士。配合後の子の＋値が条件を満たす場合の追加候補。",
+          "plusAfterMin": 6,
+          "plusKind": "family",
+          "plusSourceUrls": [
+            "https://gamewith.jp/monsters4/571021",
+            "https://gamerch.com/monsters4/1037868",
+            "https://gamerch.com/monsters4/1037844"
+          ],
+          "result": "エンプーサ"
         }
       ],
       "locations": [],
@@ -40933,6 +43709,23 @@
           ],
           "note": "ランドセーラー×おおきづち",
           "sourceUrl": "https://gamewith.jp/monsters4/591222",
+          "result": "オーガー"
+        },
+        {
+          "type": "プラス値配合",
+          "parents": [
+            "悪魔系",
+            "物質系"
+          ],
+          "sourceUrl": "https://gamewith.jp/monsters4/571021",
+          "note": "異なる系統同士。配合後の子の＋値が条件を満たす場合の追加候補。",
+          "plusAfterMin": 6,
+          "plusKind": "family",
+          "plusSourceUrls": [
+            "https://gamewith.jp/monsters4/571021",
+            "https://gamerch.com/monsters4/1037868",
+            "https://gamerch.com/monsters4/1037844"
+          ],
           "result": "オーガー"
         }
       ],
@@ -41275,6 +44068,23 @@
           "note": "やみつきサタン×とらおとこ",
           "sourceUrl": "https://gamewith.jp/monsters4/591431",
           "result": "デーモンレスラー"
+        },
+        {
+          "type": "プラス値配合",
+          "parents": [
+            "悪魔系",
+            "ドラゴン系"
+          ],
+          "sourceUrl": "https://gamewith.jp/monsters4/571021",
+          "note": "異なる系統同士。配合後の子の＋値が条件を満たす場合の追加候補。",
+          "plusAfterMin": 6,
+          "plusKind": "family",
+          "plusSourceUrls": [
+            "https://gamewith.jp/monsters4/571021",
+            "https://gamerch.com/monsters4/1037868",
+            "https://gamerch.com/monsters4/1037844"
+          ],
+          "result": "デーモンレスラー"
         }
       ],
       "locations": [
@@ -41472,6 +44282,23 @@
           "note": "はりつきあくま×まほうつかい",
           "sourceUrl": "https://gamewith.jp/monsters4/590862",
           "result": "ひとつめピエロ"
+        },
+        {
+          "type": "プラス値配合",
+          "parents": [
+            "悪魔系",
+            "ゾンビ系"
+          ],
+          "sourceUrl": "https://gamewith.jp/monsters4/571021",
+          "note": "異なる系統同士。配合後の子の＋値が条件を満たす場合の追加候補。",
+          "plusAfterMin": 6,
+          "plusKind": "family",
+          "plusSourceUrls": [
+            "https://gamewith.jp/monsters4/571021",
+            "https://gamerch.com/monsters4/1037868",
+            "https://gamerch.com/monsters4/1037844"
+          ],
+          "result": "ひとつめピエロ"
         }
       ],
       "locations": [],
@@ -41664,6 +44491,23 @@
           "note": "ベビーサタン×ジャングラー",
           "sourceUrl": "https://gamewith.jp/monsters4/591185",
           "result": "ミニデーモン"
+        },
+        {
+          "type": "プラス値配合",
+          "parents": [
+            "悪魔系",
+            "スライム系"
+          ],
+          "sourceUrl": "https://gamewith.jp/monsters4/571021",
+          "note": "異なる系統同士。配合後の子の＋値が条件を満たす場合の追加候補。",
+          "plusAfterMin": 6,
+          "plusKind": "family",
+          "plusSourceUrls": [
+            "https://gamewith.jp/monsters4/571021",
+            "https://gamerch.com/monsters4/1037868",
+            "https://gamerch.com/monsters4/1037844"
+          ],
+          "result": "ミニデーモン"
         }
       ],
       "locations": [],
@@ -41774,6 +44618,23 @@
           ],
           "note": "きめんどうし×ガルーダ",
           "sourceUrl": "https://gamewith.jp/monsters4/590857",
+          "result": "サイレス"
+        },
+        {
+          "type": "プラス値配合",
+          "parents": [
+            "悪魔系",
+            "自然系"
+          ],
+          "sourceUrl": "https://gamewith.jp/monsters4/571021",
+          "note": "異なる系統同士。配合後の子の＋値が条件を満たす場合の追加候補。",
+          "plusAfterMin": 11,
+          "plusKind": "family",
+          "plusSourceUrls": [
+            "https://gamewith.jp/monsters4/571021",
+            "https://gamerch.com/monsters4/1037868",
+            "https://gamerch.com/monsters4/1037844"
+          ],
           "result": "サイレス"
         }
       ],
@@ -41898,6 +44759,23 @@
           ],
           "note": "オーガー×シャドウベビー",
           "sourceUrl": "https://gamewith.jp/monsters4/591135",
+          "result": "シャドーサタン"
+        },
+        {
+          "type": "プラス値配合",
+          "parents": [
+            "悪魔系",
+            "ゾンビ系"
+          ],
+          "sourceUrl": "https://gamewith.jp/monsters4/571021",
+          "note": "異なる系統同士。配合後の子の＋値が条件を満たす場合の追加候補。",
+          "plusAfterMin": 11,
+          "plusKind": "family",
+          "plusSourceUrls": [
+            "https://gamewith.jp/monsters4/571021",
+            "https://gamerch.com/monsters4/1037868",
+            "https://gamerch.com/monsters4/1037844"
+          ],
           "result": "シャドーサタン"
         }
       ],
@@ -42111,6 +44989,23 @@
           "note": "ミニデーモン×ねこまどう",
           "sourceUrl": "https://gamewith.jp/monsters4/591173",
           "result": "シルバーデビル"
+        },
+        {
+          "type": "プラス値配合",
+          "parents": [
+            "悪魔系",
+            "魔獣系"
+          ],
+          "sourceUrl": "https://gamewith.jp/monsters4/571021",
+          "note": "異なる系統同士。配合後の子の＋値が条件を満たす場合の追加候補。",
+          "plusAfterMin": 11,
+          "plusKind": "family",
+          "plusSourceUrls": [
+            "https://gamewith.jp/monsters4/571021",
+            "https://gamerch.com/monsters4/1037868",
+            "https://gamerch.com/monsters4/1037844"
+          ],
+          "result": "シルバーデビル"
         }
       ],
       "locations": [
@@ -42256,6 +45151,23 @@
           ],
           "note": "リップス×マタンゴ",
           "sourceUrl": "https://gamewith.jp/monsters4/591234",
+          "result": "ブチュチュンパ"
+        },
+        {
+          "type": "プラス値配合",
+          "parents": [
+            "悪魔系",
+            "スライム系"
+          ],
+          "sourceUrl": "https://gamewith.jp/monsters4/571021",
+          "note": "異なる系統同士。配合後の子の＋値が条件を満たす場合の追加候補。",
+          "plusAfterMin": 11,
+          "plusKind": "family",
+          "plusSourceUrls": [
+            "https://gamewith.jp/monsters4/571021",
+            "https://gamerch.com/monsters4/1037868",
+            "https://gamerch.com/monsters4/1037844"
+          ],
           "result": "ブチュチュンパ"
         }
       ],
@@ -42550,6 +45462,23 @@
           "note": "デーモンレスラー×シールドオーガ",
           "sourceUrl": "https://gamewith.jp/monsters4/591435",
           "result": "マッスルガード"
+        },
+        {
+          "type": "プラス値配合",
+          "parents": [
+            "悪魔系",
+            "ドラゴン系"
+          ],
+          "sourceUrl": "https://gamewith.jp/monsters4/571021",
+          "note": "異なる系統同士。配合後の子の＋値が条件を満たす場合の追加候補。",
+          "plusAfterMin": 11,
+          "plusKind": "family",
+          "plusSourceUrls": [
+            "https://gamewith.jp/monsters4/571021",
+            "https://gamerch.com/monsters4/1037868",
+            "https://gamerch.com/monsters4/1037844"
+          ],
+          "result": "マッスルガード"
         }
       ],
       "locations": [],
@@ -42775,6 +45704,23 @@
           "note": "デーモンレスラー×さまようよろい",
           "sourceUrl": "https://gamewith.jp/monsters4/590899",
           "result": "よろいのきし"
+        },
+        {
+          "type": "プラス値配合",
+          "parents": [
+            "悪魔系",
+            "物質系"
+          ],
+          "sourceUrl": "https://gamewith.jp/monsters4/571021",
+          "note": "異なる系統同士。配合後の子の＋値が条件を満たす場合の追加候補。",
+          "plusAfterMin": 11,
+          "plusKind": "family",
+          "plusSourceUrls": [
+            "https://gamewith.jp/monsters4/571021",
+            "https://gamerch.com/monsters4/1037868",
+            "https://gamerch.com/monsters4/1037844"
+          ],
+          "result": "よろいのきし"
         }
       ],
       "locations": [
@@ -42909,6 +45855,23 @@
           "note": "メッサーラ×オーガー",
           "sourceUrl": "https://gamewith.jp/monsters4/591495",
           "result": "アンクルホーン"
+        },
+        {
+          "type": "プラス値配合",
+          "parents": [
+            "悪魔系",
+            "ドラゴン系"
+          ],
+          "sourceUrl": "https://gamewith.jp/monsters4/571021",
+          "note": "異なる系統同士。配合後の子の＋値が条件を満たす場合の追加候補。",
+          "plusAfterMin": 21,
+          "plusKind": "family",
+          "plusSourceUrls": [
+            "https://gamewith.jp/monsters4/571021",
+            "https://gamerch.com/monsters4/1037868",
+            "https://gamerch.com/monsters4/1037844"
+          ],
+          "result": "アンクルホーン"
         }
       ],
       "locations": [
@@ -43025,6 +45988,23 @@
           "note": "シルバーデビル×クラウンヘッド",
           "sourceUrl": "https://gamewith.jp/monsters4/591146",
           "result": "エビルマスター"
+        },
+        {
+          "type": "プラス値配合",
+          "parents": [
+            "悪魔系",
+            "物質系"
+          ],
+          "sourceUrl": "https://gamewith.jp/monsters4/571021",
+          "note": "異なる系統同士。配合後の子の＋値が条件を満たす場合の追加候補。",
+          "plusAfterMin": 21,
+          "plusKind": "family",
+          "plusSourceUrls": [
+            "https://gamewith.jp/monsters4/571021",
+            "https://gamerch.com/monsters4/1037868",
+            "https://gamerch.com/monsters4/1037844"
+          ],
+          "result": "エビルマスター"
         }
       ],
       "locations": [],
@@ -43125,6 +46105,23 @@
           ],
           "note": "あおだけ童子×タタリ御前",
           "sourceUrl": "https://gamewith.jp/monsters4/591228",
+          "result": "えんまのつかい"
+        },
+        {
+          "type": "プラス値配合",
+          "parents": [
+            "悪魔系",
+            "ゾンビ系"
+          ],
+          "sourceUrl": "https://gamewith.jp/monsters4/571021",
+          "note": "異なる系統同士。配合後の子の＋値が条件を満たす場合の追加候補。",
+          "plusAfterMin": 21,
+          "plusKind": "family",
+          "plusSourceUrls": [
+            "https://gamewith.jp/monsters4/571021",
+            "https://gamerch.com/monsters4/1037868",
+            "https://gamerch.com/monsters4/1037844"
+          ],
           "result": "えんまのつかい"
         }
       ],
@@ -43492,6 +46489,23 @@
           "note": "ドラキー×ジャンガラ",
           "sourceUrl": "https://gamewith.jp/monsters4/590854",
           "result": "ドラキーマ"
+        },
+        {
+          "type": "プラス値配合",
+          "parents": [
+            "悪魔系",
+            "スライム系"
+          ],
+          "sourceUrl": "https://gamewith.jp/monsters4/571021",
+          "note": "異なる系統同士。配合後の子の＋値が条件を満たす場合の追加候補。",
+          "plusAfterMin": 21,
+          "plusKind": "family",
+          "plusSourceUrls": [
+            "https://gamewith.jp/monsters4/571021",
+            "https://gamerch.com/monsters4/1037868",
+            "https://gamerch.com/monsters4/1037844"
+          ],
+          "result": "ドラキーマ"
         }
       ],
       "locations": [],
@@ -43858,6 +46872,23 @@
           "note": "スペクテット×つららスライム",
           "sourceUrl": "https://gamewith.jp/monsters4/591492",
           "result": "ブルーイーター"
+        },
+        {
+          "type": "プラス値配合",
+          "parents": [
+            "悪魔系",
+            "自然系"
+          ],
+          "sourceUrl": "https://gamewith.jp/monsters4/571021",
+          "note": "異なる系統同士。配合後の子の＋値が条件を満たす場合の追加候補。",
+          "plusAfterMin": 21,
+          "plusKind": "family",
+          "plusSourceUrls": [
+            "https://gamewith.jp/monsters4/571021",
+            "https://gamerch.com/monsters4/1037868",
+            "https://gamerch.com/monsters4/1037844"
+          ],
+          "result": "ブルーイーター"
         }
       ],
       "locations": [],
@@ -43948,6 +46979,23 @@
           ],
           "note": "おおめだま×石炭つむり",
           "sourceUrl": "https://gamewith.jp/monsters4/591232",
+          "result": "レッドイーター"
+        },
+        {
+          "type": "プラス値配合",
+          "parents": [
+            "悪魔系",
+            "魔獣系"
+          ],
+          "sourceUrl": "https://gamewith.jp/monsters4/571021",
+          "note": "異なる系統同士。配合後の子の＋値が条件を満たす場合の追加候補。",
+          "plusAfterMin": 21,
+          "plusKind": "family",
+          "plusSourceUrls": [
+            "https://gamewith.jp/monsters4/571021",
+            "https://gamerch.com/monsters4/1037868",
+            "https://gamerch.com/monsters4/1037844"
+          ],
           "result": "レッドイーター"
         }
       ],
@@ -44050,6 +47098,23 @@
           "note": "デザートデーモン×ボボンガー",
           "sourceUrl": "https://gamewith.jp/monsters4/591499",
           "result": "アークデーモン"
+        },
+        {
+          "type": "プラス値配合",
+          "parents": [
+            "悪魔系",
+            "ドラゴン系"
+          ],
+          "sourceUrl": "https://gamewith.jp/monsters4/571021",
+          "note": "異なる系統同士。配合後の子の＋値が条件を満たす場合の追加候補。",
+          "plusAfterMin": 36,
+          "plusKind": "family",
+          "plusSourceUrls": [
+            "https://gamewith.jp/monsters4/571021",
+            "https://gamerch.com/monsters4/1037868",
+            "https://gamerch.com/monsters4/1037844"
+          ],
+          "result": "アークデーモン"
         }
       ],
       "locations": [],
@@ -44140,6 +47205,23 @@
           ],
           "note": "サンダーシャウト×りゅうはかせ",
           "sourceUrl": "https://gamewith.jp/monsters4/591510",
+          "result": "アークマージ"
+        },
+        {
+          "type": "プラス値配合",
+          "parents": [
+            "悪魔系",
+            "ゾンビ系"
+          ],
+          "sourceUrl": "https://gamewith.jp/monsters4/571021",
+          "note": "異なる系統同士。配合後の子の＋値が条件を満たす場合の追加候補。",
+          "plusAfterMin": 36,
+          "plusKind": "family",
+          "plusSourceUrls": [
+            "https://gamewith.jp/monsters4/571021",
+            "https://gamerch.com/monsters4/1037868",
+            "https://gamerch.com/monsters4/1037844"
+          ],
           "result": "アークマージ"
         }
       ],
@@ -44414,6 +47496,23 @@
           "note": "ボストロール×ムーンフェイス",
           "sourceUrl": "https://gamewith.jp/monsters4/590885",
           "result": "ギガンテス"
+        },
+        {
+          "type": "プラス値配合",
+          "parents": [
+            "悪魔系",
+            "スライム系"
+          ],
+          "sourceUrl": "https://gamewith.jp/monsters4/571021",
+          "note": "異なる系統同士。配合後の子の＋値が条件を満たす場合の追加候補。",
+          "plusAfterMin": 36,
+          "plusKind": "family",
+          "plusSourceUrls": [
+            "https://gamewith.jp/monsters4/571021",
+            "https://gamerch.com/monsters4/1037868",
+            "https://gamerch.com/monsters4/1037844"
+          ],
+          "result": "ギガンテス"
         }
       ],
       "locations": [],
@@ -44606,6 +47705,23 @@
           "note": "ずしおうまる×コアトル",
           "sourceUrl": "https://gamewith.jp/monsters4/590887",
           "result": "セルゲイナス"
+        },
+        {
+          "type": "プラス値配合",
+          "parents": [
+            "悪魔系",
+            "魔獣系"
+          ],
+          "sourceUrl": "https://gamewith.jp/monsters4/571021",
+          "note": "異なる系統同士。配合後の子の＋値が条件を満たす場合の追加候補。",
+          "plusAfterMin": 36,
+          "plusKind": "family",
+          "plusSourceUrls": [
+            "https://gamewith.jp/monsters4/571021",
+            "https://gamerch.com/monsters4/1037868",
+            "https://gamerch.com/monsters4/1037844"
+          ],
+          "result": "セルゲイナス"
         }
       ],
       "locations": [
@@ -44787,6 +47903,23 @@
           "note": "メッサーラ×アームライオン",
           "sourceUrl": "https://gamewith.jp/monsters4/591226",
           "result": "バルバロッサ"
+        },
+        {
+          "type": "プラス値配合",
+          "parents": [
+            "悪魔系",
+            "自然系"
+          ],
+          "sourceUrl": "https://gamewith.jp/monsters4/571021",
+          "note": "異なる系統同士。配合後の子の＋値が条件を満たす場合の追加候補。",
+          "plusAfterMin": 36,
+          "plusKind": "family",
+          "plusSourceUrls": [
+            "https://gamewith.jp/monsters4/571021",
+            "https://gamerch.com/monsters4/1037868",
+            "https://gamerch.com/monsters4/1037844"
+          ],
+          "result": "バルバロッサ"
         }
       ],
       "locations": [],
@@ -44887,6 +48020,23 @@
           ],
           "note": "マッスルガード×ボスガルム",
           "sourceUrl": "https://gamewith.jp/monsters4/591448",
+          "result": "メガトンケイル"
+        },
+        {
+          "type": "プラス値配合",
+          "parents": [
+            "悪魔系",
+            "物質系"
+          ],
+          "sourceUrl": "https://gamewith.jp/monsters4/571021",
+          "note": "異なる系統同士。配合後の子の＋値が条件を満たす場合の追加候補。",
+          "plusAfterMin": 36,
+          "plusKind": "family",
+          "plusSourceUrls": [
+            "https://gamewith.jp/monsters4/571021",
+            "https://gamerch.com/monsters4/1037868",
+            "https://gamerch.com/monsters4/1037844"
+          ],
           "result": "メガトンケイル"
         }
       ],
@@ -47784,6 +50934,23 @@
           "note": "おばけキノコ×プチアーノン",
           "sourceUrl": "https://gamewith.jp/monsters4/575948",
           "result": "おばけヒトデ"
+        },
+        {
+          "type": "プラス値配合",
+          "parents": [
+            "ゾンビ系",
+            "スライム系"
+          ],
+          "sourceUrl": "https://gamewith.jp/monsters4/571021",
+          "note": "異なる系統同士。配合後の子の＋値が条件を満たす場合の追加候補。",
+          "plusAfterMin": 2,
+          "plusKind": "family",
+          "plusSourceUrls": [
+            "https://gamewith.jp/monsters4/571021",
+            "https://gamerch.com/monsters4/1037868",
+            "https://gamerch.com/monsters4/1037844"
+          ],
+          "result": "おばけヒトデ"
         }
       ],
       "locations": [
@@ -47889,6 +51056,23 @@
           ],
           "note": "がいこつ×アニマルゾンビ",
           "sourceUrl": "https://gamewith.jp/monsters4/575958",
+          "result": "くさった死体"
+        },
+        {
+          "type": "プラス値配合",
+          "parents": [
+            "ゾンビ系",
+            "魔獣系"
+          ],
+          "sourceUrl": "https://gamewith.jp/monsters4/571021",
+          "note": "異なる系統同士。配合後の子の＋値が条件を満たす場合の追加候補。",
+          "plusAfterMin": 2,
+          "plusKind": "family",
+          "plusSourceUrls": [
+            "https://gamewith.jp/monsters4/571021",
+            "https://gamerch.com/monsters4/1037868",
+            "https://gamerch.com/monsters4/1037844"
+          ],
           "result": "くさった死体"
         }
       ],
@@ -48117,6 +51301,23 @@
           "note": "ゴースト×おばけキャンドル",
           "sourceUrl": "https://gamewith.jp/monsters4/575907",
           "result": "シャドー"
+        },
+        {
+          "type": "プラス値配合",
+          "parents": [
+            "ゾンビ系",
+            "悪魔系"
+          ],
+          "sourceUrl": "https://gamewith.jp/monsters4/571021",
+          "note": "異なる系統同士。配合後の子の＋値が条件を満たす場合の追加候補。",
+          "plusAfterMin": 2,
+          "plusKind": "family",
+          "plusSourceUrls": [
+            "https://gamewith.jp/monsters4/571021",
+            "https://gamerch.com/monsters4/1037868",
+            "https://gamerch.com/monsters4/1037844"
+          ],
+          "result": "シャドー"
         }
       ],
       "locations": [
@@ -48222,6 +51423,23 @@
           ],
           "note": "ゾンビ系×ドラゴン系",
           "sourceUrl": "https://gamewith.jp/monsters4/576118",
+          "result": "スカルライダー"
+        },
+        {
+          "type": "プラス値配合",
+          "parents": [
+            "ゾンビ系",
+            "ドラゴン系"
+          ],
+          "sourceUrl": "https://gamewith.jp/monsters4/571021",
+          "note": "異なる系統同士。配合後の子の＋値が条件を満たす場合の追加候補。",
+          "plusAfterMin": 2,
+          "plusKind": "family",
+          "plusSourceUrls": [
+            "https://gamewith.jp/monsters4/571021",
+            "https://gamerch.com/monsters4/1037868",
+            "https://gamerch.com/monsters4/1037844"
+          ],
           "result": "スカルライダー"
         }
       ],
@@ -48417,6 +51635,23 @@
           "note": "ドロザラー×ゾンビ系",
           "sourceUrl": "https://gamewith.jp/monsters4/575897",
           "result": "マドハンド"
+        },
+        {
+          "type": "プラス値配合",
+          "parents": [
+            "ゾンビ系",
+            "物質系"
+          ],
+          "sourceUrl": "https://gamewith.jp/monsters4/571021",
+          "note": "異なる系統同士。配合後の子の＋値が条件を満たす場合の追加候補。",
+          "plusAfterMin": 2,
+          "plusKind": "family",
+          "plusSourceUrls": [
+            "https://gamewith.jp/monsters4/571021",
+            "https://gamerch.com/monsters4/1037868",
+            "https://gamerch.com/monsters4/1037844"
+          ],
+          "result": "マドハンド"
         }
       ],
       "locations": [
@@ -48611,6 +51846,23 @@
           ],
           "note": "ゾンビ系×自然系",
           "sourceUrl": "https://gamewith.jp/monsters4/575903",
+          "result": "むくろカサゴ"
+        },
+        {
+          "type": "プラス値配合",
+          "parents": [
+            "ゾンビ系",
+            "自然系"
+          ],
+          "sourceUrl": "https://gamewith.jp/monsters4/571021",
+          "note": "異なる系統同士。配合後の子の＋値が条件を満たす場合の追加候補。",
+          "plusAfterMin": 2,
+          "plusKind": "family",
+          "plusSourceUrls": [
+            "https://gamewith.jp/monsters4/571021",
+            "https://gamerch.com/monsters4/1037868",
+            "https://gamerch.com/monsters4/1037844"
+          ],
           "result": "むくろカサゴ"
         }
       ],
@@ -48914,6 +52166,23 @@
           ],
           "note": "メラゴースト×さんぞくウルフ",
           "sourceUrl": "https://gamewith.jp/monsters4/591243",
+          "result": "きつねび"
+        },
+        {
+          "type": "プラス値配合",
+          "parents": [
+            "ゾンビ系",
+            "魔獣系"
+          ],
+          "sourceUrl": "https://gamewith.jp/monsters4/571021",
+          "note": "異なる系統同士。配合後の子の＋値が条件を満たす場合の追加候補。",
+          "plusAfterMin": 6,
+          "plusKind": "family",
+          "plusSourceUrls": [
+            "https://gamewith.jp/monsters4/571021",
+            "https://gamerch.com/monsters4/1037868",
+            "https://gamerch.com/monsters4/1037844"
+          ],
           "result": "きつねび"
         }
       ],
@@ -49239,6 +52508,23 @@
           "note": "がいこつ×ウィングスネーク",
           "sourceUrl": "https://gamewith.jp/monsters4/591108",
           "result": "スカルサーペント"
+        },
+        {
+          "type": "プラス値配合",
+          "parents": [
+            "ゾンビ系",
+            "ドラゴン系"
+          ],
+          "sourceUrl": "https://gamewith.jp/monsters4/571021",
+          "note": "異なる系統同士。配合後の子の＋値が条件を満たす場合の追加候補。",
+          "plusAfterMin": 6,
+          "plusKind": "family",
+          "plusSourceUrls": [
+            "https://gamewith.jp/monsters4/571021",
+            "https://gamerch.com/monsters4/1037868",
+            "https://gamerch.com/monsters4/1037844"
+          ],
+          "result": "スカルサーペント"
         }
       ],
       "locations": [
@@ -49526,6 +52812,23 @@
           "note": "ドロル×まほうつかい",
           "sourceUrl": "https://gamewith.jp/monsters4/591133",
           "result": "ドロルメイジ"
+        },
+        {
+          "type": "プラス値配合",
+          "parents": [
+            "ゾンビ系",
+            "スライム系"
+          ],
+          "sourceUrl": "https://gamewith.jp/monsters4/571021",
+          "note": "異なる系統同士。配合後の子の＋値が条件を満たす場合の追加候補。",
+          "plusAfterMin": 6,
+          "plusKind": "family",
+          "plusSourceUrls": [
+            "https://gamewith.jp/monsters4/571021",
+            "https://gamerch.com/monsters4/1037868",
+            "https://gamerch.com/monsters4/1037844"
+          ],
+          "result": "ドロルメイジ"
         }
       ],
       "locations": [],
@@ -49636,6 +52939,23 @@
           ],
           "note": "むくろカサゴ×物質系",
           "sourceUrl": "https://gamewith.jp/monsters4/591246",
+          "result": "のろいのマスク"
+        },
+        {
+          "type": "プラス値配合",
+          "parents": [
+            "ゾンビ系",
+            "物質系"
+          ],
+          "sourceUrl": "https://gamewith.jp/monsters4/571021",
+          "note": "異なる系統同士。配合後の子の＋値が条件を満たす場合の追加候補。",
+          "plusAfterMin": 6,
+          "plusKind": "family",
+          "plusSourceUrls": [
+            "https://gamewith.jp/monsters4/571021",
+            "https://gamerch.com/monsters4/1037868",
+            "https://gamerch.com/monsters4/1037844"
+          ],
           "result": "のろいのマスク"
         }
       ],
@@ -49890,6 +53210,23 @@
           "note": "おばけキノコ×ゆめにゅうどう",
           "sourceUrl": "https://gamewith.jp/monsters4/591427",
           "result": "マタンゴ"
+        },
+        {
+          "type": "プラス値配合",
+          "parents": [
+            "ゾンビ系",
+            "自然系"
+          ],
+          "sourceUrl": "https://gamewith.jp/monsters4/571021",
+          "note": "異なる系統同士。配合後の子の＋値が条件を満たす場合の追加候補。",
+          "plusAfterMin": 6,
+          "plusKind": "family",
+          "plusSourceUrls": [
+            "https://gamewith.jp/monsters4/571021",
+            "https://gamerch.com/monsters4/1037868",
+            "https://gamerch.com/monsters4/1037844"
+          ],
+          "result": "マタンゴ"
         }
       ],
       "locations": [],
@@ -50061,6 +53398,23 @@
           ],
           "note": "くらやみハーピー×ミステリドール",
           "sourceUrl": "https://gamewith.jp/monsters4/590807",
+          "result": "メイデンドール"
+        },
+        {
+          "type": "プラス値配合",
+          "parents": [
+            "ゾンビ系",
+            "悪魔系"
+          ],
+          "sourceUrl": "https://gamewith.jp/monsters4/571021",
+          "note": "異なる系統同士。配合後の子の＋値が条件を満たす場合の追加候補。",
+          "plusAfterMin": 6,
+          "plusKind": "family",
+          "plusSourceUrls": [
+            "https://gamewith.jp/monsters4/571021",
+            "https://gamerch.com/monsters4/1037868",
+            "https://gamerch.com/monsters4/1037844"
+          ],
           "result": "メイデンドール"
         }
       ],
@@ -50324,6 +53678,23 @@
           ],
           "note": "ギルティバブル×ゴースト",
           "sourceUrl": "https://gamewith.jp/monsters4/591469",
+          "result": "エビルスピリッツ"
+        },
+        {
+          "type": "プラス値配合",
+          "parents": [
+            "ゾンビ系",
+            "悪魔系"
+          ],
+          "sourceUrl": "https://gamewith.jp/monsters4/571021",
+          "note": "異なる系統同士。配合後の子の＋値が条件を満たす場合の追加候補。",
+          "plusAfterMin": 11,
+          "plusKind": "family",
+          "plusSourceUrls": [
+            "https://gamewith.jp/monsters4/571021",
+            "https://gamerch.com/monsters4/1037868",
+            "https://gamerch.com/monsters4/1037844"
+          ],
           "result": "エビルスピリッツ"
         }
       ],
@@ -50935,6 +54306,23 @@
           "note": "スカルサーペント×ドラゴン",
           "sourceUrl": "https://gamewith.jp/monsters4/591230",
           "result": "ドラゴンゾンビ"
+        },
+        {
+          "type": "プラス値配合",
+          "parents": [
+            "ゾンビ系",
+            "ドラゴン系"
+          ],
+          "sourceUrl": "https://gamewith.jp/monsters4/571021",
+          "note": "異なる系統同士。配合後の子の＋値が条件を満たす場合の追加候補。",
+          "plusAfterMin": 11,
+          "plusKind": "family",
+          "plusSourceUrls": [
+            "https://gamewith.jp/monsters4/571021",
+            "https://gamerch.com/monsters4/1037868",
+            "https://gamerch.com/monsters4/1037844"
+          ],
+          "result": "ドラゴンゾンビ"
         }
       ],
       "locations": [],
@@ -51036,6 +54424,23 @@
           "note": "スキッパー×クリオネオン",
           "sourceUrl": "https://gamewith.jp/monsters4/591494",
           "result": "ナイトウォーカー"
+        },
+        {
+          "type": "プラス値配合",
+          "parents": [
+            "ゾンビ系",
+            "物質系"
+          ],
+          "sourceUrl": "https://gamewith.jp/monsters4/571021",
+          "note": "異なる系統同士。配合後の子の＋値が条件を満たす場合の追加候補。",
+          "plusAfterMin": 11,
+          "plusKind": "family",
+          "plusSourceUrls": [
+            "https://gamewith.jp/monsters4/571021",
+            "https://gamerch.com/monsters4/1037868",
+            "https://gamerch.com/monsters4/1037844"
+          ],
+          "result": "ナイトウォーカー"
         }
       ],
       "locations": [
@@ -51135,6 +54540,23 @@
           ],
           "note": "スカルライダー×デビルアーマー",
           "sourceUrl": "https://gamewith.jp/monsters4/591425",
+          "result": "ボーンナイト"
+        },
+        {
+          "type": "プラス値配合",
+          "parents": [
+            "ゾンビ系",
+            "魔獣系"
+          ],
+          "sourceUrl": "https://gamewith.jp/monsters4/571021",
+          "note": "異なる系統同士。配合後の子の＋値が条件を満たす場合の追加候補。",
+          "plusAfterMin": 11,
+          "plusKind": "family",
+          "plusSourceUrls": [
+            "https://gamewith.jp/monsters4/571021",
+            "https://gamerch.com/monsters4/1037868",
+            "https://gamerch.com/monsters4/1037844"
+          ],
           "result": "ボーンナイト"
         }
       ],
@@ -51246,6 +54668,23 @@
           ],
           "note": "スカルサーペント×魔獣系",
           "sourceUrl": "https://gamewith.jp/monsters4/591137",
+          "result": "ほねリーダー"
+        },
+        {
+          "type": "プラス値配合",
+          "parents": [
+            "ゾンビ系",
+            "自然系"
+          ],
+          "sourceUrl": "https://gamewith.jp/monsters4/571021",
+          "note": "異なる系統同士。配合後の子の＋値が条件を満たす場合の追加候補。",
+          "plusAfterMin": 11,
+          "plusKind": "family",
+          "plusSourceUrls": [
+            "https://gamewith.jp/monsters4/571021",
+            "https://gamerch.com/monsters4/1037868",
+            "https://gamerch.com/monsters4/1037844"
+          ],
           "result": "ほねリーダー"
         }
       ],
@@ -51370,6 +54809,23 @@
           ],
           "note": "ホイップゴースト×ばくだんベビー",
           "sourceUrl": "https://gamewith.jp/monsters4/591428",
+          "result": "ポムポムボム"
+        },
+        {
+          "type": "プラス値配合",
+          "parents": [
+            "ゾンビ系",
+            "スライム系"
+          ],
+          "sourceUrl": "https://gamewith.jp/monsters4/571021",
+          "note": "異なる系統同士。配合後の子の＋値が条件を満たす場合の追加候補。",
+          "plusAfterMin": 11,
+          "plusKind": "family",
+          "plusSourceUrls": [
+            "https://gamewith.jp/monsters4/571021",
+            "https://gamerch.com/monsters4/1037868",
+            "https://gamerch.com/monsters4/1037844"
+          ],
           "result": "ポムポムボム"
         }
       ],
@@ -51639,6 +55095,23 @@
           "note": "のろいのマスク×シャドーサタン",
           "sourceUrl": "https://gamewith.jp/monsters4/591417",
           "result": "サターンヘルム"
+        },
+        {
+          "type": "プラス値配合",
+          "parents": [
+            "ゾンビ系",
+            "悪魔系"
+          ],
+          "sourceUrl": "https://gamewith.jp/monsters4/571021",
+          "note": "異なる系統同士。配合後の子の＋値が条件を満たす場合の追加候補。",
+          "plusAfterMin": 21,
+          "plusKind": "family",
+          "plusSourceUrls": [
+            "https://gamewith.jp/monsters4/571021",
+            "https://gamerch.com/monsters4/1037868",
+            "https://gamerch.com/monsters4/1037844"
+          ],
+          "result": "サターンヘルム"
         }
       ],
       "locations": [
@@ -51824,6 +55297,23 @@
           "note": "ビーンファイター×かればなドラゴ",
           "sourceUrl": "https://gamewith.jp/monsters4/591462",
           "result": "ソイソルジャー"
+        },
+        {
+          "type": "プラス値配合",
+          "parents": [
+            "ゾンビ系",
+            "自然系"
+          ],
+          "sourceUrl": "https://gamewith.jp/monsters4/571021",
+          "note": "異なる系統同士。配合後の子の＋値が条件を満たす場合の追加候補。",
+          "plusAfterMin": 21,
+          "plusKind": "family",
+          "plusSourceUrls": [
+            "https://gamewith.jp/monsters4/571021",
+            "https://gamerch.com/monsters4/1037868",
+            "https://gamerch.com/monsters4/1037844"
+          ],
+          "result": "ソイソルジャー"
         }
       ],
       "locations": [
@@ -51990,6 +55480,23 @@
           "note": "よろいのきし×オーガー",
           "sourceUrl": "https://gamewith.jp/monsters4/591449",
           "result": "デュラハーン"
+        },
+        {
+          "type": "プラス値配合",
+          "parents": [
+            "ゾンビ系",
+            "物質系"
+          ],
+          "sourceUrl": "https://gamewith.jp/monsters4/571021",
+          "note": "異なる系統同士。配合後の子の＋値が条件を満たす場合の追加候補。",
+          "plusAfterMin": 21,
+          "plusKind": "family",
+          "plusSourceUrls": [
+            "https://gamewith.jp/monsters4/571021",
+            "https://gamerch.com/monsters4/1037868",
+            "https://gamerch.com/monsters4/1037844"
+          ],
+          "result": "デュラハーン"
         }
       ],
       "locations": [],
@@ -52080,6 +55587,23 @@
           ],
           "note": "ほねリーダー×しびれくらげ",
           "sourceUrl": "https://gamewith.jp/monsters4/591445",
+          "result": "どくろクラゲ"
+        },
+        {
+          "type": "プラス値配合",
+          "parents": [
+            "ゾンビ系",
+            "スライム系"
+          ],
+          "sourceUrl": "https://gamewith.jp/monsters4/571021",
+          "note": "異なる系統同士。配合後の子の＋値が条件を満たす場合の追加候補。",
+          "plusAfterMin": 21,
+          "plusKind": "family",
+          "plusSourceUrls": [
+            "https://gamewith.jp/monsters4/571021",
+            "https://gamerch.com/monsters4/1037868",
+            "https://gamerch.com/monsters4/1037844"
+          ],
           "result": "どくろクラゲ"
         }
       ],
@@ -52389,6 +55913,23 @@
           "note": "きつねび×ジャンガラ",
           "sourceUrl": "https://gamewith.jp/monsters4/591484",
           "result": "黄泉のほのお"
+        },
+        {
+          "type": "プラス値配合",
+          "parents": [
+            "ゾンビ系",
+            "ドラゴン系"
+          ],
+          "sourceUrl": "https://gamewith.jp/monsters4/571021",
+          "note": "異なる系統同士。配合後の子の＋値が条件を満たす場合の追加候補。",
+          "plusAfterMin": 21,
+          "plusKind": "family",
+          "plusSourceUrls": [
+            "https://gamewith.jp/monsters4/571021",
+            "https://gamerch.com/monsters4/1037868",
+            "https://gamerch.com/monsters4/1037844"
+          ],
+          "result": "黄泉のほのお"
         }
       ],
       "locations": [],
@@ -52509,6 +56050,23 @@
           ],
           "note": "くさった死体×ガスミンク",
           "sourceUrl": "https://gamewith.jp/monsters4/591488",
+          "result": "リビングデッド"
+        },
+        {
+          "type": "プラス値配合",
+          "parents": [
+            "ゾンビ系",
+            "魔獣系"
+          ],
+          "sourceUrl": "https://gamewith.jp/monsters4/571021",
+          "note": "異なる系統同士。配合後の子の＋値が条件を満たす場合の追加候補。",
+          "plusAfterMin": 21,
+          "plusKind": "family",
+          "plusSourceUrls": [
+            "https://gamewith.jp/monsters4/571021",
+            "https://gamerch.com/monsters4/1037868",
+            "https://gamerch.com/monsters4/1037844"
+          ],
           "result": "リビングデッド"
         }
       ],
@@ -52785,6 +56343,23 @@
           "note": "ボーンナイト×ナイトリッチ",
           "sourceUrl": "https://gamewith.jp/monsters4/591081",
           "result": "しにがみきぞく"
+        },
+        {
+          "type": "プラス値配合",
+          "parents": [
+            "ゾンビ系",
+            "魔獣系"
+          ],
+          "sourceUrl": "https://gamewith.jp/monsters4/571021",
+          "note": "異なる系統同士。配合後の子の＋値が条件を満たす場合の追加候補。",
+          "plusAfterMin": 36,
+          "plusKind": "family",
+          "plusSourceUrls": [
+            "https://gamewith.jp/monsters4/571021",
+            "https://gamerch.com/monsters4/1037868",
+            "https://gamerch.com/monsters4/1037844"
+          ],
+          "result": "しにがみきぞく"
         }
       ],
       "locations": [
@@ -52898,6 +56473,23 @@
           ],
           "note": "ドラゴンゾンビ×ライオンヘッド",
           "sourceUrl": "https://gamewith.jp/monsters4/591231",
+          "result": "スカルドン"
+        },
+        {
+          "type": "プラス値配合",
+          "parents": [
+            "ゾンビ系",
+            "ドラゴン系"
+          ],
+          "sourceUrl": "https://gamewith.jp/monsters4/571021",
+          "note": "異なる系統同士。配合後の子の＋値が条件を満たす場合の追加候補。",
+          "plusAfterMin": 36,
+          "plusKind": "family",
+          "plusSourceUrls": [
+            "https://gamewith.jp/monsters4/571021",
+            "https://gamerch.com/monsters4/1037868",
+            "https://gamerch.com/monsters4/1037844"
+          ],
           "result": "スカルドン"
         }
       ],
@@ -53071,6 +56663,23 @@
           "note": "どくろクラゲ×ブラックベジター",
           "sourceUrl": "https://gamewith.jp/monsters4/591124",
           "result": "フーラズーラ"
+        },
+        {
+          "type": "プラス値配合",
+          "parents": [
+            "ゾンビ系",
+            "物質系"
+          ],
+          "sourceUrl": "https://gamewith.jp/monsters4/571021",
+          "note": "異なる系統同士。配合後の子の＋値が条件を満たす場合の追加候補。",
+          "plusAfterMin": 36,
+          "plusKind": "family",
+          "plusSourceUrls": [
+            "https://gamewith.jp/monsters4/571021",
+            "https://gamerch.com/monsters4/1037868",
+            "https://gamerch.com/monsters4/1037844"
+          ],
+          "result": "フーラズーラ"
         }
       ],
       "locations": [],
@@ -53182,6 +56791,23 @@
           "note": "エビルスピリッツ×デスペクテル",
           "sourceUrl": "https://gamewith.jp/monsters4/591503",
           "result": "フェイスボール"
+        },
+        {
+          "type": "プラス値配合",
+          "parents": [
+            "ゾンビ系",
+            "スライム系"
+          ],
+          "sourceUrl": "https://gamewith.jp/monsters4/571021",
+          "note": "異なる系統同士。配合後の子の＋値が条件を満たす場合の追加候補。",
+          "plusAfterMin": 36,
+          "plusKind": "family",
+          "plusSourceUrls": [
+            "https://gamewith.jp/monsters4/571021",
+            "https://gamerch.com/monsters4/1037868",
+            "https://gamerch.com/monsters4/1037844"
+          ],
+          "result": "フェイスボール"
         }
       ],
       "locations": [],
@@ -53292,6 +56918,23 @@
           ],
           "note": "がいこつけんし×こうてつまじん",
           "sourceUrl": "https://gamewith.jp/monsters4/591460",
+          "result": "まおうのつかい"
+        },
+        {
+          "type": "プラス値配合",
+          "parents": [
+            "ゾンビ系",
+            "悪魔系"
+          ],
+          "sourceUrl": "https://gamewith.jp/monsters4/571021",
+          "note": "異なる系統同士。配合後の子の＋値が条件を満たす場合の追加候補。",
+          "plusAfterMin": 36,
+          "plusKind": "family",
+          "plusSourceUrls": [
+            "https://gamewith.jp/monsters4/571021",
+            "https://gamerch.com/monsters4/1037868",
+            "https://gamerch.com/monsters4/1037844"
+          ],
           "result": "まおうのつかい"
         }
       ],
@@ -53514,6 +57157,23 @@
           ],
           "note": "ドクロイド×ネーレウス",
           "sourceUrl": "https://gamewith.jp/monsters4/591486",
+          "result": "ゆうれいせんちょう"
+        },
+        {
+          "type": "プラス値配合",
+          "parents": [
+            "ゾンビ系",
+            "自然系"
+          ],
+          "sourceUrl": "https://gamewith.jp/monsters4/571021",
+          "note": "異なる系統同士。配合後の子の＋値が条件を満たす場合の追加候補。",
+          "plusAfterMin": 36,
+          "plusKind": "family",
+          "plusSourceUrls": [
+            "https://gamewith.jp/monsters4/571021",
+            "https://gamerch.com/monsters4/1037868",
+            "https://gamerch.com/monsters4/1037844"
+          ],
           "result": "ゆうれいせんちょう"
         }
       ],

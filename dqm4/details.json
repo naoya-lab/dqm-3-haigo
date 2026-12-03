@@ -20345,7 +20345,7 @@
       "sourceUrl": "https://gamewith.jp/monsters4/576291"
     },
     "1〜3回行動": {
-      "description": "たまに2〜3回連続で行動する。命令してもしなくても行動回数は変わらない。能力値の上限が少し下がる。",
+      "description": "たまに1〜3回連続で行動する。命令してもしなくても行動回数は変わらない。能力値の上限が少し下がる。",
       "category": "特性",
       "sourceUrl": "https://gamewith.jp/monsters4/576290"
     },
