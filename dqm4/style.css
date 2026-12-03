@@ -1791,3 +1791,5 @@ h2,.plan-title{font-size:17px;line-height:1.5;margin:0 0 14px;color:#173c50}.car
   main{padding:12px 10px}.card{padding:14px;border-radius:12px;margin-bottom:12px}.card h2{font-size:16px}.name{font-size:18px}.plan-subtab{font-size:13px}.material-progress-row{font-size:14px;padding:11px 8px}.material-progress-route>summary{font-size:15px}.material-rank-group{padding:10px;font-size:13px}
   .saved-plan-row{gap:10px}.sortrow{flex-wrap:wrap}.sortrow select{font-size:16px}.plan-controls{gap:8px}.plan-controls input{font-size:16px}
 }
+
+.preparation-note{background:#e8f1f6;border:1px solid #c3d7e3;color:#36576b;font-size:13px;padding:12px 14px;line-height:1.7}

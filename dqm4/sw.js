@@ -1,5 +1,5 @@
-const CACHE='dqm4-v20';
-const CORE=['./','./index.html','./style.css?v=20','./common.js?v=20','./maps.js?v=20','./monsters.js?v=20','./skills.js?v=20','./recommend.js?v=20','./storage.js?v=20','./plan.js?v=20','./app.js?v=20','./data.json?v=20','./skills.json?v=20','./recommendations.json?v=20','./details.json?v=20','./recipe_conditions.json?v=20','./manifest.webmanifest','./icon-192.png','./icon-512.png'];
+const CACHE='dqm4-v21';
+const CORE=['./','./index.html','./style.css?v=21','./common.js?v=21','./maps.js?v=21','./monsters.js?v=21','./skills.js?v=21','./recommend.js?v=21','./storage.js?v=21','./plan.js?v=21','./app.js?v=21','./data.json?v=21','./skills.json?v=21','./recommendations.json?v=21','./details.json?v=21','./recipe_conditions.json?v=21','./manifest.webmanifest','./icon-192.png','./icon-512.png'];
 self.addEventListener('install',event=>{
   event.waitUntil(caches.open(CACHE).then(cache=>cache.addAll(CORE)).then(()=>self.skipWaiting()));
 });
