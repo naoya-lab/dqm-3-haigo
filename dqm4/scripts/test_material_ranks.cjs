@@ -59,3 +59,16 @@ context.window.changePlanRoute('ルート切替テスト::0','0');context.window
 context.window.togglePlanCheck('ルート切替テスト::0.0','物質系',true);assert.equal(context.collectSavedPlanMaterials()['物質系'],1);
 context.window.clearPlanChecks();assert.equal(context.collectSavedPlanMaterials()['物質系'],2);
 console.log('PASS prepared-branch hiding/undo, route/check/rank synchronization, stale descendant invalidation, other-route isolation');
+// Re-render may reset browser scroll and change row offsets. Keep the clicked
+// row at its original viewport position through both layout frames.
+let rowOffset=1500,focusedAgain=false,calls=[];context.window.scrollY=1200;
+const check={type:'checkbox',focus:options=>{assert.equal(options.preventScroll,true);focusedAgain=true;}};
+const anchor={contains:element=>element===check,getBoundingClientRect:()=>({top:rowOffset-context.window.scrollY}),querySelector:()=>check};
+context.document.activeElement=check;
+const oldGet=context.document.getElementById;context.document.getElementById=id=>id==='anchor'?anchor:oldGet(id);
+const oldDetail={open:false,querySelector:()=>({textContent:'saved route'})};let detail=oldDetail;
+context.document.querySelectorAll=()=>[detail];
+context.scrollTo=options=>{assert.equal(options.behavior,'instant');context.window.scrollY=options.top;calls.push(options.top);};
+context.renderPlanKeepingPosition(()=>{context.window.scrollY=0;rowOffset=1700;detail={open:true,querySelector:()=>({textContent:'saved route'})};},'anchor');
+assert.equal(context.window.scrollY,1400);assert.equal(rowOffset-context.window.scrollY,300);assert.equal(detail.open,false);assert(focusedAgain);assert.equal(calls.length,3);
+console.log('PASS viewport row anchoring after layout changes, instant scroll, focus without scrolling, collapsed-route preservation');

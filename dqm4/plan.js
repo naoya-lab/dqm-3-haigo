@@ -1026,34 +1026,37 @@ function visiblePlanDepth(node,depth=0){
 }
 
 
-function renderPlanKeepingPosition(renderer=renderPlan){
-  const tree=
-    document.querySelector('.plan-tree');
-
-  const treeScrollLeft=
-    tree?.scrollLeft
-    ||0;
-
-  const pageScrollY=
-    window.scrollY
-    ||0;
-
+function materialProgressRowId(index,key){
+  return 'material-progress-'+index+'-'+encodeURIComponent(key);
+}
+function renderPlanKeepingPosition(renderer=renderPlan,anchorId=''){
+  const tree=document.querySelector('.plan-tree');
+  const treeScrollLeft=tree?.scrollLeft||0;
+  const pageScrollY=window.scrollY||0;
+  const anchor=anchorId?document.getElementById(anchorId):null;
+  const anchorTop=anchor?.getBoundingClientRect?.().top;
+  const focused=anchor?.contains?.(document.activeElement)
+    &&document.activeElement?.type==='checkbox';
+  // Preserve collapsed saved routes as well as the position within the page.
+  const closed=new Set(Array.from(document.querySelectorAll?.('.material-progress-route')||[])
+    .filter(detail=>!detail.open).map(detail=>detail.querySelector('summary')?.textContent));
   renderer();
-
-  requestAnimationFrame(()=>{
-    const nextTree=
-      document.querySelector('.plan-tree');
-
-    if(nextTree){
-      nextTree.scrollLeft=
-        treeScrollLeft;
-    }
-
-    scrollTo({
-      top:pageScrollY,
-      behavior:'auto'
-    });
-  });
+  for(const detail of document.querySelectorAll?.('.material-progress-route')||[]){
+    if(closed.has(detail.querySelector('summary')?.textContent))detail.open=false;
+  }
+  const restore=()=>{
+    const nextTree=document.querySelector('.plan-tree');
+    if(nextTree)nextTree.scrollLeft=treeScrollLeft;
+    const next=anchorId?document.getElementById(anchorId):null;
+    // Anchor to the row, since adding/removing branches can change its offset.
+    const top=Number.isFinite(anchorTop)&&next?.getBoundingClientRect
+      ? (window.scrollY||0)+next.getBoundingClientRect().top-anchorTop
+      : pageScrollY;
+    scrollTo({top,behavior:'instant'});
+    if(focused)next?.querySelector?.('input[type="checkbox"]')?.focus({preventScroll:true});
+  };
+  restore();
+  requestAnimationFrame(()=>{restore();requestAnimationFrame(restore);});
 }
 
 
@@ -1086,7 +1089,7 @@ function savedMaterialChecklistHtml(){
       const ranks=node.children.map(child=>saved.materialRanks?.[child.key]||child.monster?.rank||'');
       const satisfied=required&&ranks.some(value=>value&&(required[2]==='以上'?PLAN_RANK_ORDER[value]>=PLAN_RANK_ORDER[required[1]]:required[2]==='以下'?PLAN_RANK_ORDER[value]<=PLAN_RANK_ORDER[required[1]]:value===required[1]));
       const assessment=required?(satisfied?' ✓ 選択ランクで条件達成':ranks.every(Boolean)?' ⚠ 選択ランクでは条件を満たしません':' ／ 親のランクを選んでください'):'';
-      return `<div class="material-progress-row" style="margin-left:${Math.min(depth,5)*12}px"><label><input type="checkbox" ${checked||auto?'checked':''} ${auto?'disabled':''} onchange='toggleSavedMaterial(${index},${JSON.stringify(node.key)},${JSON.stringify(node.name)},this.checked)'> ${esc(node.name)}${node.monster?.rank?'（'+esc(node.monster.rank)+'）':''} ${checked?'✓ 入手・作成済み':''}</label> ${select}${condition&&!checked&&!auto?`<div class="small">親の条件：${esc(condition)}${esc(assessment)}</div>`:''}</div>`+(!checked&&!auto?node.children.map(child=>row(child,depth+1)).join(''):'');
+      return `<div id="${esc(materialProgressRowId(index,node.key))}" class="material-progress-row" style="margin-left:${Math.min(depth,5)*12}px"><label><input type="checkbox" ${checked||auto?'checked':''} ${auto?'disabled':''} onchange='toggleSavedMaterial(${index},${JSON.stringify(node.key)},${JSON.stringify(node.name)},this.checked)'> ${esc(node.name)}${node.monster?.rank?'（'+esc(node.monster.rank)+'）':''} ${checked?'✓ 入手・作成済み':''}</label> ${select}${condition&&!checked&&!auto?`<div class="small">親の条件：${esc(condition)}${esc(assessment)}</div>`:''}</div>`+(!checked&&!auto?node.children.map(child=>row(child,depth+1)).join(''):'');
     }
     html+=`<details class="material-progress-route" open><summary>${esc(saved.target)}</summary>${row(root)}</details>`;
   });}finally{planState=original;}
@@ -1103,7 +1106,7 @@ function updateSavedMaterial(index,key,change){
     planState.materialRanks=clonePlanState(saved.materialRanks||{});
     savePlanState();
   }
-  renderPlanKeepingPosition(renderSavedMaterialTotals);
+  renderPlanKeepingPosition(renderSavedMaterialTotals,materialProgressRowId(index,key));
 }
 window.toggleSavedMaterial=function(index,key,name,checked){
   updateSavedMaterial(index,key,saved=>{saved.checked||={};saved.checked[key]=Boolean(checked);});
