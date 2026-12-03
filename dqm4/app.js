@@ -234,6 +234,7 @@ planMinRankEnabled.addEventListener(
     planMinRank.disabled=
       !planState.minRankEnabled;
 
+    syncSavedMaterialProgress();
     savePlanState();
 
     if(mode==='plan' && planView==='current'){
@@ -248,6 +249,7 @@ planMinRank.addEventListener(
     planState.minRank=
       planMinRank.value;
 
+    syncSavedMaterialProgress();
     savePlanState();
 
     if(mode==='plan' && planView==='current'){
@@ -382,7 +384,7 @@ loadPlanPanelState();
 loadRecommendPanelState();
 
 Promise.all(['data.json','skills.json','recommendations.json','details.json','recipe_conditions.json'].map(async file=>{
-  const response=await fetch('./'+file+'?v=14',{cache:'no-store'});
+  const response=await fetch('./'+file+'?v=15',{cache:'no-store'});
   if(!response.ok)throw new Error(file);
   return response.json();
 })).then(([monsterData,skillData,recommendationData,detailData,conditionData])=>{
@@ -423,7 +425,7 @@ Promise.all(['data.json','skills.json','recommendations.json','details.json','re
 if('serviceWorker' in navigator){
   navigator.serviceWorker
     .register(
-      './sw.js?v=14'
+      './sw.js?v=15'
     )
     .catch(error=>
       console.warn(

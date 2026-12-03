@@ -256,6 +256,7 @@ function planNodeHtml(node,depth=0){
             : ''
         }
 
+        ${node.generic&&node.name.endsWith('系')?materialRankSelectHtml(node):''}
         ${acquiredMonsters.has(node.name) ? '<span class="mini-badge acquired-badge">✓ 入手済み</span>' : ''}
         ${manualChecked && !autoChecked ? '<span class="mini-badge manual-check-badge">✓ 作成済み</span>' : ''}
         ${autoChecked ? `
@@ -940,8 +941,17 @@ window.togglePlanCheck=
 
 window.changePlanRoute=
   function(key,value){
-    planState.routes[key]=
-      Number(value);
+    const route=Number(value);
+    if(!Number.isSafeInteger(route)||route<0||Number(planState.routes[key]||0)===route)return;
+    // Descendant paths now refer to different monsters; old checks/ranks must not
+    // mark the replacement parents as already prepared.
+    for(const field of ['checked','routes','materialRanks']){
+      for(const path of Object.keys(planState[field]||{})){
+        if(path.startsWith(key+'.'))delete planState[field][path];
+      }
+    }
+    planState.routes[key]=route;
+    syncSavedMaterialProgress();
 
     savePlanState();
     renderPlanKeepingPosition();
@@ -1052,11 +1062,13 @@ function renderPlanKeepingPosition(renderer=renderPlan){
 function syncSavedMaterialProgress(){
   const saved=savedPlans.find(item=>item.target===planState.target);
   if(!saved)return;
-  // Only synchronize checks when the selected route is the saved route.
-  if(JSON.stringify(saved.routes||{})!==JSON.stringify(planState.routes||{}))return;
+  const previous=clonePlanState(saved);
+  saved.routes=clonePlanState(planState.routes||{});
+  saved.minRankEnabled=Boolean(planState.minRankEnabled);
+  saved.minRank=planState.minRank||'D';
   saved.checked=clonePlanState(planState.checked||{});
   saved.materialRanks=clonePlanState(planState.materialRanks||{});
-  saveSavedPlans();
+  if(!saveSavedPlans())Object.assign(saved,previous);
 }
 function savedMaterialChecklistHtml(){
   const original=planState;
@@ -1064,7 +1076,7 @@ function savedMaterialChecklistHtml(){
   try{savedPlans.forEach((saved,index)=>{
     planState={...saved,minRankEnabled:original.minRankEnabled,minRank:original.minRank};
     const root=buildPlanNode(saved.target);
-    function row(node,blocked=false,depth=0){
+    function row(node,depth=0){
       const checked=Boolean(saved.checked?.[node.key]);
       const auto=Boolean(node.monster&&shouldStopAtMinRank(node.monster));
       const rank=saved.materialRanks?.[node.key]||'';
@@ -1074,11 +1086,11 @@ function savedMaterialChecklistHtml(){
       const ranks=node.children.map(child=>saved.materialRanks?.[child.key]||child.monster?.rank||'');
       const satisfied=required&&ranks.some(value=>value&&(required[2]==='以上'?PLAN_RANK_ORDER[value]>=PLAN_RANK_ORDER[required[1]]:required[2]==='以下'?PLAN_RANK_ORDER[value]<=PLAN_RANK_ORDER[required[1]]:value===required[1]));
       const assessment=required?(satisfied?' ✓ 選択ランクで条件達成':ranks.every(Boolean)?' ⚠ 選択ランクでは条件を満たしません':' ／ 親のランクを選んでください'):'';
-      return `<div class="material-progress-row" style="margin-left:${Math.min(depth,5)*12}px"><label><input type="checkbox" ${checked||auto?'checked':''} ${blocked||auto?'disabled':''} onchange='toggleSavedMaterial(${index},${JSON.stringify(node.key)},${JSON.stringify(node.name)},this.checked)'> ${esc(node.name)}${node.monster?.rank?'（'+esc(node.monster.rank)+'）':''} ${checked?'✓ 入手・作成済み':''}${blocked?'（親を確保済み）':''}</label> ${select}${condition?`<div class="small">親の条件：${esc(condition)}${esc(assessment)}</div>`:''}</div>`+node.children.map(child=>row(child,blocked||checked||auto,depth+1)).join('');
+      return `<div class="material-progress-row" style="margin-left:${Math.min(depth,5)*12}px"><label><input type="checkbox" ${checked||auto?'checked':''} ${auto?'disabled':''} onchange='toggleSavedMaterial(${index},${JSON.stringify(node.key)},${JSON.stringify(node.name)},this.checked)'> ${esc(node.name)}${node.monster?.rank?'（'+esc(node.monster.rank)+'）':''} ${checked?'✓ 入手・作成済み':''}</label> ${select}${condition&&!checked&&!auto?`<div class="small">親の条件：${esc(condition)}${esc(assessment)}</div>`:''}</div>`+(!checked&&!auto?node.children.map(child=>row(child,depth+1)).join(''):'');
     }
     html+=`<details class="material-progress-route" open><summary>${esc(saved.target)}</summary>${row(root)}</details>`;
   });}finally{planState=original;}
-  return `<section class="card"><h2>入手・作成チェック／系統ランク</h2><p class="small">保存ルートごとに1体ずつチェックします。チェックすると、その枝の素材を残り合計から除外します。解除すると戻ります。系統のランクはチェック前にも選べます。ランクの選択だけでは入手済みになりません。</p>${html}</section>`;
+  return `<section class="card"><h2>入手・作成チェック／系統ランク</h2><p class="small">保存ルートごとに1体ずつチェックします。チェックすると、その枝の素材を残り合計から除外します。その下の系統も非表示になります。解除すると戻ります。系統のランクはチェック前にも選べます。ランクの選択だけでは入手済みになりません。</p>${html}</section>`;
 }
 function updateSavedMaterial(index,key,change){
   const saved=savedPlans[index];
@@ -1100,4 +1112,17 @@ window.toggleSavedMaterial=function(index,key,name,checked){
 window.setSavedMaterialRank=function(index,key,rank){
   if(rank!==''&&!Object.hasOwn(PLAN_RANK_ORDER,rank))return;
   updateSavedMaterial(index,key,saved=>{saved.materialRanks||={};saved.materialRanks[key]=rank;});
+};
+
+function materialRankSelectHtml(node){
+  const rank=planState.materialRanks?.[node.key]||'';
+  return `<select aria-label="${esc(node.name)}のランク" onchange='setPlanMaterialRank(${JSON.stringify(node.key)},this.value)'><option value="">ランク未選択</option>${Object.keys(PLAN_RANK_ORDER).map(value=>`<option value="${value}" ${rank===value?'selected':''}>${value}ランク</option>`).join('')}</select>`;
+}
+window.setPlanMaterialRank=function(key,rank){
+  if(rank!==''&&!Object.hasOwn(PLAN_RANK_ORDER,rank))return;
+  planState.materialRanks||={};
+  planState.materialRanks[key]=rank;
+  syncSavedMaterialProgress();
+  savePlanState();
+  renderPlanKeepingPosition();
 };

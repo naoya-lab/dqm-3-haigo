@@ -44,3 +44,18 @@ context.window.toggleSavedMaterial(0,'デビルアーマー::0','デビルアー
 context.window.togglePlanCheck('デビルアーマー::0.1','悪魔系',true);assert.equal(context.savedPlans[0].checked['デビルアーマー::0.1'],true);
 context.saveSavedPlans=()=>false;const snapshot=JSON.stringify(context.savedPlans);context.window.toggleSavedMaterial(0,'デビルアーマー::0','デビルアーマー',true);assert.equal(JSON.stringify(context.savedPlans),snapshot);
 console.log('PASS total-view occurrence checks, undo, current/saved sync, rank selection, condition validation, write-failure rollback');
+// Prepared parent stays available for undo; descendants and their conditions vanish.
+context.saveSavedPlans=()=>true;
+context.savedPlans=[{target:'デビルアーマー',routes:{},checked:{'デビルアーマー::0':true}}];
+checklist=context.savedMaterialChecklistHtml();assert(checklist.includes('デビルアーマー（E）'));assert(!checklist.includes('物質系'));assert(!checklist.includes('親の条件：'));
+context.window.toggleSavedMaterial(0,'デビルアーマー::0','デビルアーマー',false);assert(context.savedMaterialChecklistHtml().includes('物質系'));
+// Route changes sync without another save, and invalidate only descendants.
+context.planState={target:'ルート切替テスト',routes:{},checked:{'ルート切替テスト::0.0':true,unrelated:true},materialRanks:{'ルート切替テスト::0.0':'E'},minRankEnabled:false,minRank:'D'};
+context.savedPlans=[{target:'ルート切替テスト',routes:{},checked:{}},{target:'デビルアーマー',routes:{},checked:{}}];
+context.window.changePlanRoute('ルート切替テスト::0','1');
+assert.equal(context.savedPlans[0].routes['ルート切替テスト::0'],1);assert.equal(context.savedPlans[0].checked['ルート切替テスト::0.0'],undefined);assert.equal(context.planState.checked.unrelated,true);assert.equal(context.savedPlans[0].materialRanks['ルート切替テスト::0.0'],undefined);
+assert.equal(context.collectSavedPlanMaterials()['スライム'],2);assert.equal(context.savedPlans[1].routes['ルート切替テスト::0'],undefined);
+context.window.changePlanRoute('ルート切替テスト::0','0');context.window.setPlanMaterialRank('ルート切替テスト::0.0','E');assert.equal(context.savedPlans[0].materialRanks['ルート切替テスト::0.0'],'E');assert(context.materialRankSelectHtml({name:'物質系',key:'ルート切替テスト::0.0'}).includes('value="E" selected'));
+context.window.togglePlanCheck('ルート切替テスト::0.0','物質系',true);assert.equal(context.collectSavedPlanMaterials()['物質系'],1);
+context.window.clearPlanChecks();assert.equal(context.collectSavedPlanMaterials()['物質系'],2);
+console.log('PASS prepared-branch hiding/undo, route/check/rank synchronization, stale descendant invalidation, other-route isolation');
