@@ -381,11 +381,11 @@ loadAcquiredMonsters();
 loadPlanPanelState();
 loadRecommendPanelState();
 
-Promise.all(['data.json','skills.json','recommendations.json','details.json'].map(async file=>{
-  const response=await fetch('./'+file+'?v=11',{cache:'no-store'});
+Promise.all(['data.json','skills.json','recommendations.json','details.json','recipe_conditions.json'].map(async file=>{
+  const response=await fetch('./'+file+'?v=12',{cache:'no-store'});
   if(!response.ok)throw new Error(file);
   return response.json();
-})).then(([monsterData,skillData,recommendationData,detailData])=>{
+})).then(([monsterData,skillData,recommendationData,detailData,conditionData])=>{
   if(monsterData.game!=='DQM4'||!Array.isArray(monsterData.monsters)||!Array.isArray(skillData.skills)||!Array.isArray(recommendationData.teams))throw new Error('Invalid DQM4 database');
   DB=monsterData;SKILL_DB=skillData;RECOMMEND_DB=recommendationData;
   if(detailData.game!=='DQM4'||!detailData.monsters||!detailData.traits||!detailData.abilities)throw new Error('Invalid DQM4 details');
@@ -397,6 +397,8 @@ Promise.all(['data.json','skills.json','recommendations.json','details.json'].ma
       if(match?.level!=null)trait.level=match.level;
     }
   });
+  if(conditionData.game!=='DQM4'||!Array.isArray(conditionData.recipes))throw new Error('Invalid recipe conditions');
+  applyRecipeRankConditions(DB,conditionData);
   prepareStatThresholds();renderMonsterFilters();
   for(const [key,label] of STAT_FIELDS){
     const option=sortSelect.querySelector('option[value="'+key+'"]');
@@ -413,7 +415,7 @@ Promise.all(['data.json','skills.json','recommendations.json','details.json'].ma
 
   results.innerHTML=`
     <div class="empty">
-      data.json・skills.json・recommendations.json・details.json \u3092\u78ba\u8a8d\u3057\u3066\u304f\u3060\u3055\u3044\u3002
+      data.json・skills.json・recommendations.json・details.json・recipe_conditions.json \u3092\u78ba\u8a8d\u3057\u3066\u304f\u3060\u3055\u3044\u3002
     </div>
   `;
 });
@@ -421,7 +423,7 @@ Promise.all(['data.json','skills.json','recommendations.json','details.json'].ma
 if('serviceWorker' in navigator){
   navigator.serviceWorker
     .register(
-      './sw.js?v=11'
+      './sw.js?v=12'
     )
     .catch(error=>
       console.warn(

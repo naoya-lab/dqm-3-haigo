@@ -162,6 +162,7 @@ function recipeText(r){
       <span class="arrow">\u2192</span>
 
       ${esc(r.result||'')}
+      ${recipeRankConditionHtml(r)}
       ${r.note?`<div class="small">条件：${esc(r.note)}</div>`:''}
       ${sourceLink(r.sourceUrl)}
     </div>
@@ -186,6 +187,7 @@ function useText(u){
       <span class="arrow">\u2192</span>
 
       ${monsterButton(u.result)}
+      ${recipeRankConditionHtml(u)}
       ${u.note?`<div class="small">条件：${esc(u.note)}</div>`:''}
     </div>
   `;
@@ -643,6 +645,7 @@ function renderMonsters(){
       ...(m.recipes||[])
         .flatMap(r=>[
           ...(r.parents||[]),
+          recipeRankCondition(r),
           r.result
         ]),
 

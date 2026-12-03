@@ -1,0 +1,27 @@
+const fs=require('node:fs'),vm=require('node:vm'),assert=require('node:assert/strict'),path=require('node:path');
+const root=path.resolve(__dirname,'..');
+const context={window:{},document:{getElementById:()=>({})}};vm.createContext(context);
+vm.runInContext(fs.readFileSync(path.join(root,'common.js'),'utf8'),context);
+vm.runInContext(fs.readFileSync(path.join(root,'monsters.js'),'utf8'),context);
+const data=JSON.parse(fs.readFileSync(path.join(root,'data.json'))),conditions=JSON.parse(fs.readFileSync(path.join(root,'recipe_conditions.json')));
+const original=JSON.stringify(data.monsters.map(m=>[m.id,m.recipes.map(r=>[r.parents,r.note])]));
+context.applyRecipeRankConditions(data,conditions);
+const devil=data.monsters.find(m=>m.name==='デビルアーマー'),saber=data.monsters.find(m=>m.name==='ひとくいサーベル');
+const normal=m=>m.recipes.find(r=>r.type==='通常配合');
+assert.equal(context.recipeRankCondition(normal(devil)),'どちらかがEランク');
+assert.equal(context.recipeRankCondition(normal(saber)),'どちらかがFランク');
+assert(context.recipeText(normal(devil)).includes('親の条件：どちらかがEランク'));
+assert.equal(context.recipeRankCondition({rankCondition:'どちらかE以上'}),'どちらかがEランク以上');
+assert.equal(context.recipeRankCondition({rankCondition:'いずれかがDランク以下'}),'いずれかがDランク以下');
+assert.equal(context.recipeRankCondition({parents:['物質系','悪魔系']}),'ランク条件：未確認');
+assert.equal(context.recipeRankCondition({parents:['スライム','スライム']}),'');
+assert(!context.recipeRankConditionHtml({rankCondition:'<img onerror=x>'}).includes('<img'));
+assert.equal(JSON.stringify(data.monsters.map(m=>[m.id,m.recipes.map(r=>[r.parents,r.note])])),original);
+let count=0;
+for(const m of data.monsters)for(const r of m.recipes){if(r.parents.length===2&&r.parents.every(p=>p.endsWith('系'))){assert(r.rankCondition,m.name);count++;}}
+const fixture={monsters:[{name:'結果',recipes:[{parents:['悪魔系','物質系']}],uses:[]},{name:'物質系',recipes:[],uses:[{result:'結果',source:'物質系',otherParents:['悪魔系']}]}]};
+context.applyRecipeRankConditions(fixture,{recipes:[{result:'結果',parents:['物質系','悪魔系'],condition:'どちらかE以上'}]});
+assert.equal(fixture.monsters[0].recipes[0].rankCondition,'どちらかE以上');
+assert.equal(fixture.monsters[1].uses[0].rankCondition,'どちらかE以上');
+const plan=fs.readFileSync(path.join(root,'plan.js'),'utf8');assert(plan.includes('recipeRankConditionHtml(node.recipe)'));assert(plan.includes('recipeRankCondition(recipe)'));
+console.log('PASS '+count+' family recipes: verified ranks, exact/at-least distinctions, unknown conditions, reverse routes, plan labels and existing data preservation');

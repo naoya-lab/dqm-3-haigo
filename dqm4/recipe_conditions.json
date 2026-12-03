@@ -1,0 +1,2275 @@
+{
+  "game": "DQM4",
+  "checkedAt": "2026-12-03",
+  "failedMonsters": [],
+  "recipes": [
+    {
+      "result": "あおだけ童子",
+      "parents": [
+        "悪魔系",
+        "自然系"
+      ],
+      "condition": "どちらかE",
+      "sourceUrl": "https://gamewith.jp/monsters4/563442"
+    },
+    {
+      "result": "あばれうしどり",
+      "parents": [
+        "自然系",
+        "魔獣系"
+      ],
+      "condition": "どちらかF",
+      "sourceUrl": "https://gamewith.jp/monsters4/563442"
+    },
+    {
+      "result": "いたずらもぐら",
+      "parents": [
+        "魔獣系",
+        "物質系"
+      ],
+      "condition": "どちらかG",
+      "sourceUrl": "https://gamewith.jp/monsters4/575910"
+    },
+    {
+      "result": "いっかく竜",
+      "parents": [
+        "ドラゴン系",
+        "物質系"
+      ],
+      "condition": "どちらかG",
+      "sourceUrl": "https://gamewith.jp/monsters4/575974"
+    },
+    {
+      "result": "いどまじん",
+      "parents": [
+        "物質系",
+        "魔獣系"
+      ],
+      "condition": "どちらかD",
+      "sourceUrl": "https://gamewith.jp/monsters4/563442"
+    },
+    {
+      "result": "えんまのつかい",
+      "parents": [
+        "悪魔系",
+        "ゾンビ系"
+      ],
+      "condition": "どちらかC",
+      "sourceUrl": "https://gamewith.jp/monsters4/563442"
+    },
+    {
+      "result": "おおさそり",
+      "parents": [
+        "自然系",
+        "ドラゴン系"
+      ],
+      "condition": "どちらかF",
+      "sourceUrl": "https://gamewith.jp/monsters4/563442"
+    },
+    {
+      "result": "おおねずみ",
+      "parents": [
+        "魔獣系",
+        "ゾンビ系"
+      ],
+      "condition": "どちらかG",
+      "sourceUrl": "https://gamewith.jp/monsters4/575896"
+    },
+    {
+      "result": "おおめだま",
+      "parents": [
+        "悪魔系",
+        "スライム系"
+      ],
+      "condition": "どちらかG",
+      "sourceUrl": "https://gamewith.jp/monsters4/575892"
+    },
+    {
+      "result": "おどるほうせき",
+      "parents": [
+        "物質系",
+        "スライム系"
+      ],
+      "condition": "どちらかE",
+      "sourceUrl": "https://gamewith.jp/monsters4/563442"
+    },
+    {
+      "result": "おばけキャンドル",
+      "parents": [
+        "ゾンビ系",
+        "物質系"
+      ],
+      "condition": "どちらかG",
+      "sourceUrl": "https://gamewith.jp/monsters4/575887"
+    },
+    {
+      "result": "おばけヒトデ",
+      "parents": [
+        "ゾンビ系",
+        "スライム系"
+      ],
+      "condition": "どちらかF",
+      "sourceUrl": "https://gamewith.jp/monsters4/563442"
+    },
+    {
+      "result": "かくとうパンサー",
+      "parents": [
+        "魔獣系",
+        "物質系"
+      ],
+      "condition": "どちらかE",
+      "sourceUrl": "https://gamewith.jp/monsters4/563442"
+    },
+    {
+      "result": "かまいたち",
+      "parents": [
+        "自然系",
+        "物質系"
+      ],
+      "condition": "どちらかF",
+      "sourceUrl": "https://gamewith.jp/monsters4/575952"
+    },
+    {
+      "result": "かればなドラゴ",
+      "parents": [
+        "ドラゴン系",
+        "ゾンビ系"
+      ],
+      "condition": "どちらかD",
+      "sourceUrl": "https://gamewith.jp/monsters4/563442"
+    },
+    {
+      "result": "がいこつ",
+      "parents": [
+        "ゾンビ系",
+        "悪魔系"
+      ],
+      "condition": "どちらかG",
+      "sourceUrl": "https://gamewith.jp/monsters4/575969"
+    },
+    {
+      "result": "きつねび",
+      "parents": [
+        "ゾンビ系",
+        "魔獣系"
+      ],
+      "condition": "どちらかE",
+      "sourceUrl": "https://gamewith.jp/monsters4/563442"
+    },
+    {
+      "result": "きりかぶおばけ",
+      "parents": [
+        "ゾンビ系",
+        "自然系"
+      ],
+      "condition": "どちらかG",
+      "sourceUrl": "https://gamewith.jp/monsters4/575895"
+    },
+    {
+      "result": "くさった死体",
+      "parents": [
+        "ゾンビ系",
+        "魔獣系"
+      ],
+      "condition": "どちらかF",
+      "sourceUrl": "https://gamewith.jp/monsters4/563442"
+    },
+    {
+      "result": "くびながイタチ",
+      "parents": [
+        "魔獣系",
+        "ドラゴン系"
+      ],
+      "condition": "どちらかG",
+      "sourceUrl": "https://gamewith.jp/monsters4/575889"
+    },
+    {
+      "result": "くみひもこぞう",
+      "parents": [
+        "物質系",
+        "悪魔系"
+      ],
+      "condition": "どちらかG",
+      "sourceUrl": "https://gamewith.jp/monsters4/575921"
+    },
+    {
+      "result": "くもの大王",
+      "parents": [
+        "物質系",
+        "自然系"
+      ],
+      "condition": "どちらかB",
+      "sourceUrl": "https://gamewith.jp/monsters4/563442"
+    },
+    {
+      "result": "くらやみハーピー",
+      "parents": [
+        "悪魔系",
+        "魔獣系"
+      ],
+      "condition": "どちらかF",
+      "sourceUrl": "https://gamewith.jp/monsters4/576135"
+    },
+    {
+      "result": "さそりアーマー",
+      "parents": [
+        "自然系",
+        "物質系"
+      ],
+      "condition": "どちらかC",
+      "sourceUrl": "https://gamewith.jp/monsters4/563442"
+    },
+    {
+      "result": "さんぞくウルフ",
+      "parents": [
+        "魔獣系",
+        "物質系"
+      ],
+      "condition": "どちらかF",
+      "sourceUrl": "https://gamewith.jp/monsters4/563442"
+    },
+    {
+      "result": "しにがみきぞく",
+      "parents": [
+        "ゾンビ系",
+        "魔獣系"
+      ],
+      "condition": "どちらかB",
+      "sourceUrl": "https://gamewith.jp/monsters4/563442"
+    },
+    {
+      "result": "しびれくらげ",
+      "parents": [
+        "スライム系",
+        "ゾンビ系"
+      ],
+      "condition": "どちらかE",
+      "sourceUrl": "https://gamewith.jp/monsters4/563442"
+    },
+    {
+      "result": "じごくのたまねぎ",
+      "parents": [
+        "自然系",
+        "ゾンビ系"
+      ],
+      "condition": "どちらかC",
+      "sourceUrl": "https://gamewith.jp/monsters4/563442"
+    },
+    {
+      "result": "じごくのハサミ",
+      "parents": [
+        "自然系",
+        "魔獣系"
+      ],
+      "condition": "どちらかD",
+      "sourceUrl": "https://gamewith.jp/monsters4/563442"
+    },
+    {
+      "result": "たまねぎスライム",
+      "parents": [
+        "スライム系",
+        "自然系"
+      ],
+      "condition": "どちらかF",
+      "sourceUrl": "https://gamewith.jp/monsters4/563442"
+    },
+    {
+      "result": "だんごスライム",
+      "parents": [
+        "スライム系",
+        "自然系"
+      ],
+      "condition": "どちらかB",
+      "sourceUrl": "https://gamewith.jp/monsters4/563442"
+    },
+    {
+      "result": "とうろうへい",
+      "parents": [
+        "物質系",
+        "ゾンビ系"
+      ],
+      "condition": "どちらかE",
+      "sourceUrl": "https://gamewith.jp/monsters4/563442"
+    },
+    {
+      "result": "とげぼうず",
+      "parents": [
+        "物質系",
+        "スライム系"
+      ],
+      "condition": "どちらかG",
+      "sourceUrl": "https://gamewith.jp/monsters4/575924"
+    },
+    {
+      "result": "とさかへび",
+      "parents": [
+        "ドラゴン系",
+        "ゾンビ系"
+      ],
+      "condition": "どちらかG",
+      "sourceUrl": "https://gamewith.jp/monsters4/575977"
+    },
+    {
+      "result": "とつげきうお",
+      "parents": [
+        "自然系",
+        "魔獣系"
+      ],
+      "condition": "どちらかE",
+      "sourceUrl": "https://gamewith.jp/monsters4/563442"
+    },
+    {
+      "result": "どくろクラゲ",
+      "parents": [
+        "ゾンビ系",
+        "スライム系"
+      ],
+      "condition": "どちらかC",
+      "sourceUrl": "https://gamewith.jp/monsters4/563442"
+    },
+    {
+      "result": "どんぐりベビー",
+      "parents": [
+        "自然系",
+        "スライム系"
+      ],
+      "condition": "どちらかF",
+      "sourceUrl": "https://gamewith.jp/monsters4/563442"
+    },
+    {
+      "result": "ぬすっとウサギ",
+      "parents": [
+        "魔獣系",
+        "悪魔系"
+      ],
+      "condition": "どちらかF",
+      "sourceUrl": "https://gamewith.jp/monsters4/563442"
+    },
+    {
+      "result": "ねこまどう",
+      "parents": [
+        "魔獣系",
+        "悪魔系"
+      ],
+      "condition": "どちらかE",
+      "sourceUrl": "https://gamewith.jp/monsters4/563442"
+    },
+    {
+      "result": "のろいのマスク",
+      "parents": [
+        "ゾンビ系",
+        "物質系"
+      ],
+      "condition": "どちらかE",
+      "sourceUrl": "https://gamewith.jp/monsters4/563442"
+    },
+    {
+      "result": "はなまきドラゴ",
+      "parents": [
+        "ドラゴン系",
+        "自然系"
+      ],
+      "condition": "どちらかG",
+      "sourceUrl": "https://gamewith.jp/monsters4/575876"
+    },
+    {
+      "result": "はりつきあくま",
+      "parents": [
+        "悪魔系",
+        "ゾンビ系"
+      ],
+      "condition": "どちらかF",
+      "sourceUrl": "https://gamewith.jp/monsters4/563442"
+    },
+    {
+      "result": "ばくだんいわ",
+      "parents": [
+        "物質系",
+        "ドラゴン系"
+      ],
+      "condition": "どちらかE",
+      "sourceUrl": "https://gamewith.jp/monsters4/563442"
+    },
+    {
+      "result": "ひくいどり",
+      "parents": [
+        "自然系",
+        "ドラゴン系"
+      ],
+      "condition": "どちらかB",
+      "sourceUrl": "https://gamewith.jp/monsters4/563442"
+    },
+    {
+      "result": "ひとくいそう",
+      "parents": [
+        "自然系",
+        "ゾンビ系"
+      ],
+      "condition": "どちらかD",
+      "sourceUrl": "https://gamewith.jp/monsters4/563442"
+    },
+    {
+      "result": "ひとくいサーベル",
+      "parents": [
+        "物質系",
+        "悪魔系"
+      ],
+      "condition": "どちらかF",
+      "sourceUrl": "https://gamewith.jp/monsters4/563442"
+    },
+    {
+      "result": "ひとつめピエロ",
+      "parents": [
+        "悪魔系",
+        "ゾンビ系"
+      ],
+      "condition": "どちらかE",
+      "sourceUrl": "https://gamewith.jp/monsters4/563442"
+    },
+    {
+      "result": "ふうらいスライム",
+      "parents": [
+        "スライム系",
+        "悪魔系"
+      ],
+      "condition": "どちらかB",
+      "sourceUrl": "https://gamewith.jp/monsters4/591235"
+    },
+    {
+      "result": "ぶちスライム",
+      "parents": [
+        "スライム系",
+        "魔獣系"
+      ],
+      "condition": "どちらかF",
+      "sourceUrl": "https://gamewith.jp/monsters4/563442"
+    },
+    {
+      "result": "ぶちスライムベス",
+      "parents": [
+        "スライム系",
+        "魔獣系"
+      ],
+      "condition": "どちらかC",
+      "sourceUrl": "https://gamewith.jp/monsters4/563442"
+    },
+    {
+      "result": "ほねリーダー",
+      "parents": [
+        "ゾンビ系",
+        "自然系"
+      ],
+      "condition": "どちらかD",
+      "sourceUrl": "https://gamewith.jp/monsters4/563442"
+    },
+    {
+      "result": "ほのおのせんし",
+      "parents": [
+        "物質系",
+        "ドラゴン系"
+      ],
+      "condition": "どちらかC",
+      "sourceUrl": "https://gamewith.jp/monsters4/563442"
+    },
+    {
+      "result": "まいまいテイル",
+      "parents": [
+        "魔獣系",
+        "スライム系"
+      ],
+      "condition": "どちらかD",
+      "sourceUrl": "https://gamewith.jp/monsters4/563442"
+    },
+    {
+      "result": "まおうのつかい",
+      "parents": [
+        "ゾンビ系",
+        "悪魔系"
+      ],
+      "condition": "どちらかB",
+      "sourceUrl": "https://gamewith.jp/monsters4/563442"
+    },
+    {
+      "result": "むくろカサゴ",
+      "parents": [
+        "ゾンビ系",
+        "自然系"
+      ],
+      "condition": "どちらかF",
+      "sourceUrl": "https://gamewith.jp/monsters4/575903"
+    },
+    {
+      "result": "もりもりスライム",
+      "parents": [
+        "スライム系",
+        "魔獣系"
+      ],
+      "condition": "どちらかE",
+      "sourceUrl": "https://gamewith.jp/monsters4/563442"
+    },
+    {
+      "result": "ゆうれいせんちょう",
+      "parents": [
+        "ゾンビ系",
+        "自然系"
+      ],
+      "condition": "どちらかB",
+      "sourceUrl": "https://gamewith.jp/monsters4/563442"
+    },
+    {
+      "result": "よるのていおう",
+      "parents": [
+        "魔獣系",
+        "ドラゴン系"
+      ],
+      "condition": "どちらかD",
+      "sourceUrl": "https://gamewith.jp/monsters4/563442"
+    },
+    {
+      "result": "よろいのきし",
+      "parents": [
+        "悪魔系",
+        "物質系"
+      ],
+      "condition": "どちらかD",
+      "sourceUrl": "https://gamewith.jp/monsters4/563442"
+    },
+    {
+      "result": "れんごく天馬",
+      "parents": [
+        "魔獣系",
+        "ドラゴン系"
+      ],
+      "condition": "どちらかB",
+      "sourceUrl": "https://gamewith.jp/monsters4/563442"
+    },
+    {
+      "result": "アイアンタートル",
+      "parents": [
+        "ドラゴン系",
+        "物質系"
+      ],
+      "condition": "どちらかF",
+      "sourceUrl": "https://gamewith.jp/monsters4/576119"
+    },
+    {
+      "result": "アカリリス",
+      "parents": [
+        "魔獣系",
+        "自然系"
+      ],
+      "condition": "どちらかF",
+      "sourceUrl": "https://gamewith.jp/monsters4/563442"
+    },
+    {
+      "result": "アックスドラゴン",
+      "parents": [
+        "ドラゴン系",
+        "魔獣系"
+      ],
+      "condition": "どちらかD",
+      "sourceUrl": "https://gamewith.jp/monsters4/563442"
+    },
+    {
+      "result": "アニマルゾンビ",
+      "parents": [
+        "ゾンビ系",
+        "魔獣系"
+      ],
+      "condition": "どちらかG",
+      "sourceUrl": "https://gamewith.jp/monsters4/575988"
+    },
+    {
+      "result": "アルゴングレート",
+      "parents": [
+        "ドラゴン系",
+        "スライム系"
+      ],
+      "condition": "どちらかC",
+      "sourceUrl": "https://gamewith.jp/monsters4/563442"
+    },
+    {
+      "result": "アンクルホーン",
+      "parents": [
+        "悪魔系",
+        "ドラゴン系"
+      ],
+      "condition": "どちらかC",
+      "sourceUrl": "https://gamewith.jp/monsters4/563442"
+    },
+    {
+      "result": "アークデーモン",
+      "parents": [
+        "悪魔系",
+        "ドラゴン系"
+      ],
+      "condition": "どちらかB",
+      "sourceUrl": "https://gamewith.jp/monsters4/563442"
+    },
+    {
+      "result": "アークマージ",
+      "parents": [
+        "悪魔系",
+        "ゾンビ系"
+      ],
+      "condition": "どちらかB",
+      "sourceUrl": "https://gamewith.jp/monsters4/563442"
+    },
+    {
+      "result": "インプ",
+      "parents": [
+        "悪魔系",
+        "スライム系"
+      ],
+      "condition": "どちらかF",
+      "sourceUrl": "https://gamewith.jp/monsters4/563442"
+    },
+    {
+      "result": "ウィングスネーク",
+      "parents": [
+        "ドラゴン系",
+        "悪魔系"
+      ],
+      "condition": "どちらかF",
+      "sourceUrl": "https://gamewith.jp/monsters4/563442"
+    },
+    {
+      "result": "ウパソルジャー",
+      "parents": [
+        "自然系",
+        "スライム系"
+      ],
+      "condition": "どちらかE",
+      "sourceUrl": "https://gamewith.jp/monsters4/563442"
+    },
+    {
+      "result": "ウルフドラゴン",
+      "parents": [
+        "ドラゴン系",
+        "魔獣系"
+      ],
+      "condition": "どちらかB",
+      "sourceUrl": "https://gamewith.jp/monsters4/563442"
+    },
+    {
+      "result": "エビルアップル",
+      "parents": [
+        "自然系",
+        "悪魔系"
+      ],
+      "condition": "どちらかD",
+      "sourceUrl": "https://gamewith.jp/monsters4/563442"
+    },
+    {
+      "result": "エビルスピリッツ",
+      "parents": [
+        "ゾンビ系",
+        "悪魔系"
+      ],
+      "condition": "どちらかD",
+      "sourceUrl": "https://gamewith.jp/monsters4/563442"
+    },
+    {
+      "result": "エビルマスター",
+      "parents": [
+        "悪魔系",
+        "物質系"
+      ],
+      "condition": "どちらかC",
+      "sourceUrl": "https://gamewith.jp/monsters4/563442"
+    },
+    {
+      "result": "エンプーサ",
+      "parents": [
+        "悪魔系",
+        "魔獣系"
+      ],
+      "condition": "どちらかE",
+      "sourceUrl": "https://gamewith.jp/monsters4/563442"
+    },
+    {
+      "result": "オニオーン",
+      "parents": [
+        "自然系",
+        "魔獣系"
+      ],
+      "condition": "どちらかG",
+      "sourceUrl": "https://gamewith.jp/monsters4/575975"
+    },
+    {
+      "result": "オーガー",
+      "parents": [
+        "悪魔系",
+        "物質系"
+      ],
+      "condition": "どちらかE",
+      "sourceUrl": "https://gamewith.jp/monsters4/563442"
+    },
+    {
+      "result": "オークキング",
+      "parents": [
+        "魔獣系",
+        "スライム系"
+      ],
+      "condition": "どちらかC",
+      "sourceUrl": "https://gamewith.jp/monsters4/563442"
+    },
+    {
+      "result": "オーシャンクロー",
+      "parents": [
+        "ドラゴン系",
+        "自然系"
+      ],
+      "condition": "どちらかB",
+      "sourceUrl": "https://gamewith.jp/monsters4/563442"
+    },
+    {
+      "result": "カバシラー",
+      "parents": [
+        "自然系",
+        "悪魔系"
+      ],
+      "condition": "どちらかG",
+      "sourceUrl": "https://gamewith.jp/monsters4/575979"
+    },
+    {
+      "result": "ガスミンク",
+      "parents": [
+        "魔獣系",
+        "ゾンビ系"
+      ],
+      "condition": "どちらかD",
+      "sourceUrl": "https://gamewith.jp/monsters4/563442"
+    },
+    {
+      "result": "ガップリン",
+      "parents": [
+        "自然系",
+        "ゾンビ系"
+      ],
+      "condition": "どちらかF",
+      "sourceUrl": "https://gamewith.jp/monsters4/563442"
+    },
+    {
+      "result": "ガメゴン",
+      "parents": [
+        "ドラゴン系",
+        "自然系"
+      ],
+      "condition": "どちらかE",
+      "sourceUrl": "https://gamewith.jp/monsters4/563442"
+    },
+    {
+      "result": "ガルーダ",
+      "parents": [
+        "自然系",
+        "ドラゴン系"
+      ],
+      "condition": "どちらかE",
+      "sourceUrl": "https://gamewith.jp/monsters4/563442"
+    },
+    {
+      "result": "ガーゴイル",
+      "parents": [
+        "魔獣系",
+        "悪魔系"
+      ],
+      "condition": "どちらかD",
+      "sourceUrl": "https://gamewith.jp/monsters4/563442"
+    },
+    {
+      "result": "キメラ",
+      "parents": [
+        "自然系",
+        "悪魔系"
+      ],
+      "condition": "どちらかE",
+      "sourceUrl": "https://gamewith.jp/monsters4/563442"
+    },
+    {
+      "result": "キャタピラー",
+      "parents": [
+        "自然系",
+        "ドラゴン系"
+      ],
+      "condition": "どちらかG",
+      "sourceUrl": "https://gamewith.jp/monsters4/575980"
+    },
+    {
+      "result": "キャットフライ",
+      "parents": [
+        "魔獣系",
+        "ドラゴン系"
+      ],
+      "condition": "どちらかF",
+      "sourceUrl": "https://gamewith.jp/monsters4/563442"
+    },
+    {
+      "result": "キラーコーン",
+      "parents": [
+        "自然系",
+        "悪魔系"
+      ],
+      "condition": "どちらかF",
+      "sourceUrl": "https://gamewith.jp/monsters4/563442"
+    },
+    {
+      "result": "キラーパンサー",
+      "parents": [
+        "魔獣系",
+        "自然系"
+      ],
+      "condition": "どちらかD",
+      "sourceUrl": "https://gamewith.jp/monsters4/563442"
+    },
+    {
+      "result": "キングジョーカー",
+      "parents": [
+        "スライム系",
+        "ゾンビ系"
+      ],
+      "condition": "どちらかB",
+      "sourceUrl": "https://gamewith.jp/monsters4/563442"
+    },
+    {
+      "result": "キングリザード",
+      "parents": [
+        "ドラゴン系",
+        "悪魔系"
+      ],
+      "condition": "どちらかC",
+      "sourceUrl": "https://gamewith.jp/monsters4/563442"
+    },
+    {
+      "result": "ギガンテス",
+      "parents": [
+        "悪魔系",
+        "スライム系"
+      ],
+      "condition": "どちらかB",
+      "sourceUrl": "https://gamewith.jp/monsters4/563442"
+    },
+    {
+      "result": "ギガントドラゴン",
+      "parents": [
+        "ドラゴン系",
+        "スライム系"
+      ],
+      "condition": "どちらかB",
+      "sourceUrl": "https://gamewith.jp/monsters4/563442"
+    },
+    {
+      "result": "ギズモ",
+      "parents": [
+        "物質系",
+        "自然系"
+      ],
+      "condition": "どちらかG",
+      "sourceUrl": "https://gamewith.jp/monsters4/575934"
+    },
+    {
+      "result": "ギャオース",
+      "parents": [
+        "ドラゴン系",
+        "自然系"
+      ],
+      "condition": "どちらかF",
+      "sourceUrl": "https://gamewith.jp/monsters4/576139"
+    },
+    {
+      "result": "クラウンヘッド",
+      "parents": [
+        "物質系",
+        "悪魔系"
+      ],
+      "condition": "どちらかD",
+      "sourceUrl": "https://gamewith.jp/monsters4/563442"
+    },
+    {
+      "result": "クリオネオン",
+      "parents": [
+        "物質系",
+        "自然系"
+      ],
+      "condition": "どちらかE",
+      "sourceUrl": "https://gamewith.jp/monsters4/563442"
+    },
+    {
+      "result": "グリズリー",
+      "parents": [
+        "魔獣系",
+        "自然系"
+      ],
+      "condition": "どちらかE",
+      "sourceUrl": "https://gamewith.jp/monsters4/563442"
+    },
+    {
+      "result": "グレイトボンバー",
+      "parents": [
+        "物質系",
+        "スライム系"
+      ],
+      "condition": "どちらかB",
+      "sourceUrl": "https://gamewith.jp/monsters4/563442"
+    },
+    {
+      "result": "グレムリン",
+      "parents": [
+        "悪魔系",
+        "魔獣系"
+      ],
+      "condition": "どちらかG",
+      "sourceUrl": "https://gamewith.jp/monsters4/575885"
+    },
+    {
+      "result": "グレンデル",
+      "parents": [
+        "魔獣系",
+        "物質系"
+      ],
+      "condition": "どちらかD",
+      "sourceUrl": "https://gamewith.jp/monsters4/563442"
+    },
+    {
+      "result": "ゲリュオン",
+      "parents": [
+        "魔獣系",
+        "悪魔系"
+      ],
+      "condition": "どちらかB",
+      "sourceUrl": "https://gamewith.jp/monsters4/563442"
+    },
+    {
+      "result": "コアトル",
+      "parents": [
+        "ドラゴン系",
+        "ゾンビ系"
+      ],
+      "condition": "どちらかC",
+      "sourceUrl": "https://gamewith.jp/monsters4/563442"
+    },
+    {
+      "result": "コドラ",
+      "parents": [
+        "ドラゴン系",
+        "魔獣系"
+      ],
+      "condition": "どちらかG",
+      "sourceUrl": "https://gamewith.jp/monsters4/575905"
+    },
+    {
+      "result": "ゴースト",
+      "parents": [
+        "ゾンビ系",
+        "スライム系"
+      ],
+      "condition": "どちらかG",
+      "sourceUrl": "https://gamewith.jp/monsters4/575877"
+    },
+    {
+      "result": "ゴーレム",
+      "parents": [
+        "物質系",
+        "魔獣系"
+      ],
+      "condition": "どちらかB",
+      "sourceUrl": "https://gamewith.jp/monsters4/563442"
+    },
+    {
+      "result": "サイレス",
+      "parents": [
+        "悪魔系",
+        "自然系"
+      ],
+      "condition": "どちらかD",
+      "sourceUrl": "https://gamewith.jp/monsters4/563442"
+    },
+    {
+      "result": "サタンメイル",
+      "parents": [
+        "物質系",
+        "悪魔系"
+      ],
+      "condition": "どちらかB",
+      "sourceUrl": "https://gamewith.jp/monsters4/563442"
+    },
+    {
+      "result": "サターンヘルム",
+      "parents": [
+        "ゾンビ系",
+        "悪魔系"
+      ],
+      "condition": "どちらかC",
+      "sourceUrl": "https://gamewith.jp/monsters4/563442"
+    },
+    {
+      "result": "サバクくじら",
+      "parents": [
+        "ドラゴン系",
+        "自然系"
+      ],
+      "condition": "どちらかC",
+      "sourceUrl": "https://gamewith.jp/monsters4/563442"
+    },
+    {
+      "result": "サンダーフロッグ",
+      "parents": [
+        "自然系",
+        "ドラゴン系"
+      ],
+      "condition": "どちらかD",
+      "sourceUrl": "https://gamewith.jp/monsters4/563442"
+    },
+    {
+      "result": "シャドウパンサー",
+      "parents": [
+        "魔獣系",
+        "ゾンビ系"
+      ],
+      "condition": "どちらかB",
+      "sourceUrl": "https://gamewith.jp/monsters4/563442"
+    },
+    {
+      "result": "シャドウベビー",
+      "parents": [
+        "魔獣系",
+        "ゾンビ系"
+      ],
+      "condition": "どちらかE",
+      "sourceUrl": "https://gamewith.jp/monsters4/563442"
+    },
+    {
+      "result": "シャドー",
+      "parents": [
+        "ゾンビ系",
+        "悪魔系"
+      ],
+      "condition": "どちらかF",
+      "sourceUrl": "https://gamewith.jp/monsters4/563442"
+    },
+    {
+      "result": "シャドーサタン",
+      "parents": [
+        "悪魔系",
+        "ゾンビ系"
+      ],
+      "condition": "どちらかD",
+      "sourceUrl": "https://gamewith.jp/monsters4/563442"
+    },
+    {
+      "result": "シュプリンガー",
+      "parents": [
+        "ドラゴン系",
+        "悪魔系"
+      ],
+      "condition": "どちらかB",
+      "sourceUrl": "https://gamewith.jp/monsters4/563442"
+    },
+    {
+      "result": "シルバーデビル",
+      "parents": [
+        "悪魔系",
+        "魔獣系"
+      ],
+      "condition": "どちらかD",
+      "sourceUrl": "https://gamewith.jp/monsters4/563442"
+    },
+    {
+      "result": "シーゴーレム",
+      "parents": [
+        "物質系",
+        "ドラゴン系"
+      ],
+      "condition": "どちらかD",
+      "sourceUrl": "https://gamewith.jp/monsters4/563442"
+    },
+    {
+      "result": "シーメーダ",
+      "parents": [
+        "悪魔系",
+        "自然系"
+      ],
+      "condition": "どちらかF",
+      "sourceUrl": "https://gamewith.jp/monsters4/563442"
+    },
+    {
+      "result": "シールドオーガ",
+      "parents": [
+        "物質系",
+        "魔獣系"
+      ],
+      "condition": "どちらかE",
+      "sourceUrl": "https://gamewith.jp/monsters4/590826"
+    },
+    {
+      "result": "シールドヒッポ",
+      "parents": [
+        "魔獣系",
+        "物質系"
+      ],
+      "condition": "どちらかC",
+      "sourceUrl": "https://gamewith.jp/monsters4/563442"
+    },
+    {
+      "result": "ジェリーマン",
+      "parents": [
+        "物質系",
+        "ゾンビ系"
+      ],
+      "condition": "どちらかB",
+      "sourceUrl": "https://gamewith.jp/monsters4/563442"
+    },
+    {
+      "result": "スカルガルー",
+      "parents": [
+        "魔獣系",
+        "ゾンビ系"
+      ],
+      "condition": "どちらかF",
+      "sourceUrl": "https://gamewith.jp/monsters4/563442"
+    },
+    {
+      "result": "スカルサーペント",
+      "parents": [
+        "ゾンビ系",
+        "ドラゴン系"
+      ],
+      "condition": "どちらかE",
+      "sourceUrl": "https://gamewith.jp/monsters4/563442"
+    },
+    {
+      "result": "スカルドン",
+      "parents": [
+        "ゾンビ系",
+        "ドラゴン系"
+      ],
+      "condition": "どちらかB",
+      "sourceUrl": "https://gamewith.jp/monsters4/563442"
+    },
+    {
+      "result": "スカルライダー",
+      "parents": [
+        "ゾンビ系",
+        "ドラゴン系"
+      ],
+      "condition": "どちらかF",
+      "sourceUrl": "https://gamewith.jp/monsters4/576118"
+    },
+    {
+      "result": "スターキメラ",
+      "parents": [
+        "自然系",
+        "魔獣系"
+      ],
+      "condition": "どちらかB",
+      "sourceUrl": "https://gamewith.jp/monsters4/563442"
+    },
+    {
+      "result": "ストーンスライム",
+      "parents": [
+        "スライム系",
+        "ドラゴン系"
+      ],
+      "condition": "どちらかE",
+      "sourceUrl": "https://gamewith.jp/monsters4/563442"
+    },
+    {
+      "result": "スノーホムンクルス",
+      "parents": [
+        "物質系",
+        "ドラゴン系"
+      ],
+      "condition": "どちらかB",
+      "sourceUrl": "https://gamewith.jp/monsters4/563442"
+    },
+    {
+      "result": "スノーム",
+      "parents": [
+        "スライム系",
+        "ゾンビ系"
+      ],
+      "condition": "どちらかF",
+      "sourceUrl": "https://gamewith.jp/monsters4/575947"
+    },
+    {
+      "result": "スピンスライム",
+      "parents": [
+        "スライム系",
+        "物質系"
+      ],
+      "condition": "どちらかE",
+      "sourceUrl": "https://gamewith.jp/monsters4/563442"
+    },
+    {
+      "result": "スマイルリザード",
+      "parents": [
+        "ドラゴン系",
+        "スライム系"
+      ],
+      "condition": "どちらかF",
+      "sourceUrl": "https://gamewith.jp/monsters4/563442"
+    },
+    {
+      "result": "スライムカルゴ",
+      "parents": [
+        "スライム系",
+        "物質系"
+      ],
+      "condition": "どちらかF",
+      "sourceUrl": "https://gamewith.jp/monsters4/563442"
+    },
+    {
+      "result": "スライムジェネラル",
+      "parents": [
+        "スライム系",
+        "ドラゴン系"
+      ],
+      "condition": "どちらかB",
+      "sourceUrl": "https://gamewith.jp/monsters4/563442"
+    },
+    {
+      "result": "スライムジョーカー",
+      "parents": [
+        "スライム系",
+        "物質系"
+      ],
+      "condition": "どちらかC",
+      "sourceUrl": "https://gamewith.jp/monsters4/563442"
+    },
+    {
+      "result": "スライムタワー",
+      "parents": [
+        "スライム系",
+        "魔獣系"
+      ],
+      "condition": "どちらかG",
+      "sourceUrl": "https://gamewith.jp/monsters4/575978"
+    },
+    {
+      "result": "スライムツリー",
+      "parents": [
+        "スライム系",
+        "自然系"
+      ],
+      "condition": "どちらかG",
+      "sourceUrl": "https://gamewith.jp/monsters4/575894"
+    },
+    {
+      "result": "スライムナイト",
+      "parents": [
+        "スライム系",
+        "悪魔系"
+      ],
+      "condition": "どちらかF",
+      "sourceUrl": "https://gamewith.jp/monsters4/563442"
+    },
+    {
+      "result": "スライムフェアリー",
+      "parents": [
+        "スライム系",
+        "ドラゴン系"
+      ],
+      "condition": "どちらかC",
+      "sourceUrl": "https://gamewith.jp/monsters4/563442"
+    },
+    {
+      "result": "スライムブレス",
+      "parents": [
+        "スライム系",
+        "ドラゴン系"
+      ],
+      "condition": "どちらかD",
+      "sourceUrl": "https://gamewith.jp/monsters4/563442"
+    },
+    {
+      "result": "スライムベホマズン",
+      "parents": [
+        "スライム系",
+        "魔獣系"
+      ],
+      "condition": "どちらかB",
+      "sourceUrl": "https://gamewith.jp/monsters4/563442"
+    },
+    {
+      "result": "スライムボーグ",
+      "parents": [
+        "スライム系",
+        "物質系"
+      ],
+      "condition": "どちらかD",
+      "sourceUrl": "https://gamewith.jp/monsters4/563442"
+    },
+    {
+      "result": "スラッピー",
+      "parents": [
+        "スライム系",
+        "魔獣系"
+      ],
+      "condition": "どちらかD",
+      "sourceUrl": "https://gamewith.jp/monsters4/563442"
+    },
+    {
+      "result": "ズッキーニャ",
+      "parents": [
+        "自然系",
+        "物質系"
+      ],
+      "condition": "どちらかG",
+      "sourceUrl": "https://gamewith.jp/monsters4/575981"
+    },
+    {
+      "result": "セルゲイナス",
+      "parents": [
+        "悪魔系",
+        "魔獣系"
+      ],
+      "condition": "どちらかB",
+      "sourceUrl": "https://gamewith.jp/monsters4/563442"
+    },
+    {
+      "result": "ソイソルジャー",
+      "parents": [
+        "ゾンビ系",
+        "自然系"
+      ],
+      "condition": "どちらかC",
+      "sourceUrl": "https://gamewith.jp/monsters4/563442"
+    },
+    {
+      "result": "ソードドラゴン",
+      "parents": [
+        "ドラゴン系",
+        "物質系"
+      ],
+      "condition": "どちらかE",
+      "sourceUrl": "https://gamewith.jp/monsters4/563442"
+    },
+    {
+      "result": "タコメット",
+      "parents": [
+        "自然系",
+        "物質系"
+      ],
+      "condition": "どちらかE",
+      "sourceUrl": "https://gamewith.jp/monsters4/563442"
+    },
+    {
+      "result": "タマゴロン",
+      "parents": [
+        "スライム系",
+        "ドラゴン系"
+      ],
+      "condition": "どちらかG",
+      "sourceUrl": "https://gamewith.jp/monsters4/575945"
+    },
+    {
+      "result": "タールキング",
+      "parents": [
+        "スライム系",
+        "物質系"
+      ],
+      "condition": "どちらかB",
+      "sourceUrl": "https://gamewith.jp/monsters4/563442"
+    },
+    {
+      "result": "ダックカイト",
+      "parents": [
+        "自然系",
+        "ゾンビ系"
+      ],
+      "condition": "どちらかE",
+      "sourceUrl": "https://gamewith.jp/monsters4/563442"
+    },
+    {
+      "result": "ダックスビル",
+      "parents": [
+        "魔獣系",
+        "ドラゴン系"
+      ],
+      "condition": "どちらかE",
+      "sourceUrl": "https://gamewith.jp/monsters4/563442"
+    },
+    {
+      "result": "ダッシュラン",
+      "parents": [
+        "ドラゴン系",
+        "魔獣系"
+      ],
+      "condition": "どちらかF",
+      "sourceUrl": "https://gamewith.jp/monsters4/563442"
+    },
+    {
+      "result": "ダンジョンえび",
+      "parents": [
+        "自然系",
+        "物質系"
+      ],
+      "condition": "どちらかD",
+      "sourceUrl": "https://gamewith.jp/monsters4/563442"
+    },
+    {
+      "result": "ダンビラムーチョ",
+      "parents": [
+        "魔獣系",
+        "悪魔系"
+      ],
+      "condition": "どちらかC",
+      "sourceUrl": "https://gamewith.jp/monsters4/563442"
+    },
+    {
+      "result": "ダークキング",
+      "parents": [
+        "スライム系",
+        "悪魔系"
+      ],
+      "condition": "どちらかC",
+      "sourceUrl": "https://gamewith.jp/monsters4/563442"
+    },
+    {
+      "result": "ダークスライム",
+      "parents": [
+        "スライム系",
+        "悪魔系"
+      ],
+      "condition": "どちらかE",
+      "sourceUrl": "https://gamewith.jp/monsters4/563442"
+    },
+    {
+      "result": "テールイーター",
+      "parents": [
+        "自然系",
+        "ゾンビ系"
+      ],
+      "condition": "どちらかG",
+      "sourceUrl": "https://gamewith.jp/monsters4/575983"
+    },
+    {
+      "result": "デビルアーマー",
+      "parents": [
+        "物質系",
+        "悪魔系"
+      ],
+      "condition": "どちらかE",
+      "sourceUrl": "https://gamewith.jp/monsters4/563442"
+    },
+    {
+      "result": "デビルスノー",
+      "parents": [
+        "物質系",
+        "スライム系"
+      ],
+      "condition": "どちらかD",
+      "sourceUrl": "https://gamewith.jp/monsters4/563442"
+    },
+    {
+      "result": "デビルパイン",
+      "parents": [
+        "悪魔系",
+        "自然系"
+      ],
+      "condition": "どちらかG",
+      "sourceUrl": "https://gamewith.jp/monsters4/575970"
+    },
+    {
+      "result": "デュラハーン",
+      "parents": [
+        "ゾンビ系",
+        "物質系"
+      ],
+      "condition": "どちらかC",
+      "sourceUrl": "https://gamewith.jp/monsters4/563442"
+    },
+    {
+      "result": "デンタザウルス",
+      "parents": [
+        "ドラゴン系",
+        "魔獣系"
+      ],
+      "condition": "どちらかE",
+      "sourceUrl": "https://gamewith.jp/monsters4/563442"
+    },
+    {
+      "result": "デーモンレスラー",
+      "parents": [
+        "悪魔系",
+        "ドラゴン系"
+      ],
+      "condition": "どちらかE",
+      "sourceUrl": "https://gamewith.jp/monsters4/563442"
+    },
+    {
+      "result": "トマトマーレ",
+      "parents": [
+        "スライム系",
+        "自然系"
+      ],
+      "condition": "どちらかE",
+      "sourceUrl": "https://gamewith.jp/monsters4/563442"
+    },
+    {
+      "result": "トルトリーナ",
+      "parents": [
+        "物質系",
+        "魔獣系"
+      ],
+      "condition": "どちらかF",
+      "sourceUrl": "https://gamewith.jp/monsters4/563442"
+    },
+    {
+      "result": "ドラキー",
+      "parents": [
+        "悪魔系",
+        "ドラゴン系"
+      ],
+      "condition": "どちらかG",
+      "sourceUrl": "https://gamewith.jp/monsters4/575867"
+    },
+    {
+      "result": "ドラキーマ",
+      "parents": [
+        "悪魔系",
+        "スライム系"
+      ],
+      "condition": "どちらかC",
+      "sourceUrl": "https://gamewith.jp/monsters4/563442"
+    },
+    {
+      "result": "ドラゴスライム",
+      "parents": [
+        "スライム系",
+        "ドラゴン系"
+      ],
+      "condition": "どちらかF",
+      "sourceUrl": "https://gamewith.jp/monsters4/563442"
+    },
+    {
+      "result": "ドラゴンキッズ",
+      "parents": [
+        "ドラゴン系",
+        "スライム系"
+      ],
+      "condition": "どちらかG",
+      "sourceUrl": "https://gamewith.jp/monsters4/575871"
+    },
+    {
+      "result": "ドラゴンゾンビ",
+      "parents": [
+        "ゾンビ系",
+        "ドラゴン系"
+      ],
+      "condition": "どちらかD",
+      "sourceUrl": "https://gamewith.jp/monsters4/563442"
+    },
+    {
+      "result": "ドラゴンマッド",
+      "parents": [
+        "ドラゴン系",
+        "ゾンビ系"
+      ],
+      "condition": "どちらかE",
+      "sourceUrl": "https://gamewith.jp/monsters4/563442"
+    },
+    {
+      "result": "ドラゴンライダー",
+      "parents": [
+        "ドラゴン系",
+        "悪魔系"
+      ],
+      "condition": "どちらかD",
+      "sourceUrl": "https://gamewith.jp/monsters4/563442"
+    },
+    {
+      "result": "ドラムゴート",
+      "parents": [
+        "物質系",
+        "ゾンビ系"
+      ],
+      "condition": "どちらかF",
+      "sourceUrl": "https://gamewith.jp/monsters4/576130"
+    },
+    {
+      "result": "ドルイド",
+      "parents": [
+        "悪魔系",
+        "ゾンビ系"
+      ],
+      "condition": "どちらかG",
+      "sourceUrl": "https://gamewith.jp/monsters4/576117"
+    },
+    {
+      "result": "ドロザラー",
+      "parents": [
+        "物質系",
+        "ゾンビ系"
+      ],
+      "condition": "どちらかG",
+      "sourceUrl": "https://gamewith.jp/monsters4/575949"
+    },
+    {
+      "result": "ドロヌーバ",
+      "parents": [
+        "物質系",
+        "スライム系"
+      ],
+      "condition": "どちらかF",
+      "sourceUrl": "https://gamewith.jp/monsters4/563442"
+    },
+    {
+      "result": "ドロルメイジ",
+      "parents": [
+        "ゾンビ系",
+        "スライム系"
+      ],
+      "condition": "どちらかE",
+      "sourceUrl": "https://gamewith.jp/monsters4/563442"
+    },
+    {
+      "result": "ナイトウォーカー",
+      "parents": [
+        "ゾンビ系",
+        "物質系"
+      ],
+      "condition": "どちらかD",
+      "sourceUrl": "https://gamewith.jp/monsters4/563442"
+    },
+    {
+      "result": "ニードルフィン",
+      "parents": [
+        "自然系",
+        "スライム系"
+      ],
+      "condition": "どちらかB",
+      "sourceUrl": "https://gamewith.jp/monsters4/563442"
+    },
+    {
+      "result": "ハデスナイト",
+      "parents": [
+        "ドラゴン系",
+        "ゾンビ系"
+      ],
+      "condition": "どちらかB",
+      "sourceUrl": "https://gamewith.jp/monsters4/563442"
+    },
+    {
+      "result": "バッファロン",
+      "parents": [
+        "魔獣系",
+        "物質系"
+      ],
+      "condition": "どちらかB",
+      "sourceUrl": "https://gamewith.jp/monsters4/563442"
+    },
+    {
+      "result": "バトルレックス",
+      "parents": [
+        "ドラゴン系",
+        "物質系"
+      ],
+      "condition": "どちらかB",
+      "sourceUrl": "https://gamewith.jp/monsters4/563442"
+    },
+    {
+      "result": "バブルキング",
+      "parents": [
+        "スライム系",
+        "ゾンビ系"
+      ],
+      "condition": "どちらかC",
+      "sourceUrl": "https://gamewith.jp/monsters4/563442"
+    },
+    {
+      "result": "バブルスライム",
+      "parents": [
+        "スライム系",
+        "ゾンビ系"
+      ],
+      "condition": "どちらかG",
+      "sourceUrl": "https://gamewith.jp/monsters4/575884"
+    },
+    {
+      "result": "バルバロッサ",
+      "parents": [
+        "悪魔系",
+        "自然系"
+      ],
+      "condition": "どちらかB",
+      "sourceUrl": "https://gamewith.jp/monsters4/563442"
+    },
+    {
+      "result": "バルンバ",
+      "parents": [
+        "ドラゴン系",
+        "スライム系"
+      ],
+      "condition": "どちらかD",
+      "sourceUrl": "https://gamewith.jp/monsters4/563442"
+    },
+    {
+      "result": "バルーン",
+      "parents": [
+        "自然系",
+        "ドラゴン系"
+      ],
+      "condition": "どちらかC",
+      "sourceUrl": "https://gamewith.jp/monsters4/563442"
+    },
+    {
+      "result": "パオーム",
+      "parents": [
+        "魔獣系",
+        "自然系"
+      ],
+      "condition": "どちらかB",
+      "sourceUrl": "https://gamewith.jp/monsters4/563442"
+    },
+    {
+      "result": "パールスライム",
+      "parents": [
+        "スライム系",
+        "物質系"
+      ],
+      "condition": "どちらかG",
+      "sourceUrl": "https://gamewith.jp/monsters4/575944"
+    },
+    {
+      "result": "ビッグモアイ",
+      "parents": [
+        "物質系",
+        "ドラゴン系"
+      ],
+      "condition": "どちらかF",
+      "sourceUrl": "https://gamewith.jp/monsters4/576132"
+    },
+    {
+      "result": "ピエロスライム",
+      "parents": [
+        "スライム系",
+        "ゾンビ系"
+      ],
+      "condition": "どちらかD",
+      "sourceUrl": "https://gamewith.jp/monsters4/563442"
+    },
+    {
+      "result": "ファンキーバード",
+      "parents": [
+        "自然系",
+        "スライム系"
+      ],
+      "condition": "どちらかD",
+      "sourceUrl": "https://gamewith.jp/monsters4/563442"
+    },
+    {
+      "result": "ファーラット",
+      "parents": [
+        "魔獣系",
+        "自然系"
+      ],
+      "condition": "どちらかG",
+      "sourceUrl": "https://gamewith.jp/monsters4/575939"
+    },
+    {
+      "result": "フェイスボール",
+      "parents": [
+        "ゾンビ系",
+        "スライム系"
+      ],
+      "condition": "どちらかB",
+      "sourceUrl": "https://gamewith.jp/monsters4/563442"
+    },
+    {
+      "result": "フォンデュ",
+      "parents": [
+        "物質系",
+        "魔獣系"
+      ],
+      "condition": "どちらかG",
+      "sourceUrl": "https://gamewith.jp/monsters4/575943"
+    },
+    {
+      "result": "フレイム",
+      "parents": [
+        "物質系",
+        "自然系"
+      ],
+      "condition": "どちらかD",
+      "sourceUrl": "https://gamewith.jp/monsters4/563442"
+    },
+    {
+      "result": "フーラズーラ",
+      "parents": [
+        "ゾンビ系",
+        "物質系"
+      ],
+      "condition": "どちらかB",
+      "sourceUrl": "https://gamewith.jp/monsters4/563442"
+    },
+    {
+      "result": "ブチュチュンパ",
+      "parents": [
+        "悪魔系",
+        "スライム系"
+      ],
+      "condition": "どちらかD",
+      "sourceUrl": "https://gamewith.jp/monsters4/563442"
+    },
+    {
+      "result": "ブラックベジター",
+      "parents": [
+        "自然系",
+        "悪魔系"
+      ],
+      "condition": "どちらかC",
+      "sourceUrl": "https://gamewith.jp/monsters4/563442"
+    },
+    {
+      "result": "ブラッドミスト",
+      "parents": [
+        "物質系",
+        "悪魔系"
+      ],
+      "condition": "どちらかC",
+      "sourceUrl": "https://gamewith.jp/monsters4/563442"
+    },
+    {
+      "result": "ブリザード",
+      "parents": [
+        "物質系",
+        "ゾンビ系"
+      ],
+      "condition": "どちらかD",
+      "sourceUrl": "https://gamewith.jp/monsters4/563442"
+    },
+    {
+      "result": "ブリザードマン",
+      "parents": [
+        "物質系",
+        "ゾンビ系"
+      ],
+      "condition": "どちらかC",
+      "sourceUrl": "https://gamewith.jp/monsters4/563442"
+    },
+    {
+      "result": "ブルベリーノ",
+      "parents": [
+        "自然系",
+        "スライム系"
+      ],
+      "condition": "どちらかC",
+      "sourceUrl": "https://gamewith.jp/monsters4/563442"
+    },
+    {
+      "result": "ブルーイーター",
+      "parents": [
+        "悪魔系",
+        "自然系"
+      ],
+      "condition": "どちらかC",
+      "sourceUrl": "https://gamewith.jp/monsters4/563442"
+    },
+    {
+      "result": "プチアーノン",
+      "parents": [
+        "自然系",
+        "スライム系"
+      ],
+      "condition": "どちらかG",
+      "sourceUrl": "https://gamewith.jp/monsters4/575900"
+    },
+    {
+      "result": "プテラノドン",
+      "parents": [
+        "ドラゴン系",
+        "悪魔系"
+      ],
+      "condition": "どちらかG",
+      "sourceUrl": "https://gamewith.jp/monsters4/575899"
+    },
+    {
+      "result": "プリズニャン",
+      "parents": [
+        "魔獣系",
+        "スライム系"
+      ],
+      "condition": "どちらかE",
+      "sourceUrl": "https://gamewith.jp/monsters4/563442"
+    },
+    {
+      "result": "プロトキラー",
+      "parents": [
+        "物質系",
+        "自然系"
+      ],
+      "condition": "どちらかC",
+      "sourceUrl": "https://gamewith.jp/monsters4/563442"
+    },
+    {
+      "result": "ヘルズクロウ",
+      "parents": [
+        "自然系",
+        "魔獣系"
+      ],
+      "condition": "どちらかC",
+      "sourceUrl": "https://gamewith.jp/monsters4/563442"
+    },
+    {
+      "result": "ヘルダイバー",
+      "parents": [
+        "ドラゴン系",
+        "自然系"
+      ],
+      "condition": "どちらかD",
+      "sourceUrl": "https://gamewith.jp/monsters4/563442"
+    },
+    {
+      "result": "ベビーニュート",
+      "parents": [
+        "ドラゴン系",
+        "スライム系"
+      ],
+      "condition": "どちらかE",
+      "sourceUrl": "https://gamewith.jp/monsters4/563442"
+    },
+    {
+      "result": "ベビーパンサー",
+      "parents": [
+        "魔獣系",
+        "スライム系"
+      ],
+      "condition": "どちらかG",
+      "sourceUrl": "https://gamewith.jp/monsters4/575906"
+    },
+    {
+      "result": "ベホマスライム",
+      "parents": [
+        "スライム系",
+        "自然系"
+      ],
+      "condition": "どちらかC",
+      "sourceUrl": "https://gamewith.jp/monsters4/563442"
+    },
+    {
+      "result": "ホイミスライム",
+      "parents": [
+        "スライム系",
+        "悪魔系"
+      ],
+      "condition": "どちらかG",
+      "sourceUrl": "https://gamewith.jp/monsters4/575874"
+    },
+    {
+      "result": "ホエールマージ",
+      "parents": [
+        "自然系",
+        "悪魔系"
+      ],
+      "condition": "どちらかB",
+      "sourceUrl": "https://gamewith.jp/monsters4/563442"
+    },
+    {
+      "result": "ホワイトビート",
+      "parents": [
+        "物質系",
+        "スライム系"
+      ],
+      "condition": "どちらかC",
+      "sourceUrl": "https://gamewith.jp/monsters4/563442"
+    },
+    {
+      "result": "ボスガルム",
+      "parents": [
+        "ドラゴン系",
+        "魔獣系"
+      ],
+      "condition": "どちらかC",
+      "sourceUrl": "https://gamewith.jp/monsters4/563442"
+    },
+    {
+      "result": "ボボンガー",
+      "parents": [
+        "ドラゴン系",
+        "物質系"
+      ],
+      "condition": "どちらかC",
+      "sourceUrl": "https://gamewith.jp/monsters4/563442"
+    },
+    {
+      "result": "ボーンナイト",
+      "parents": [
+        "ゾンビ系",
+        "魔獣系"
+      ],
+      "condition": "どちらかD",
+      "sourceUrl": "https://gamewith.jp/monsters4/563442"
+    },
+    {
+      "result": "ポムポムボム",
+      "parents": [
+        "ゾンビ系",
+        "スライム系"
+      ],
+      "condition": "どちらかD",
+      "sourceUrl": "https://gamewith.jp/monsters4/563442"
+    },
+    {
+      "result": "ポンポコだぬき",
+      "parents": [
+        "魔獣系",
+        "スライム系"
+      ],
+      "condition": "どちらかF",
+      "sourceUrl": "https://gamewith.jp/monsters4/563442"
+    },
+    {
+      "result": "マタンゴ",
+      "parents": [
+        "ゾンビ系",
+        "自然系"
+      ],
+      "condition": "どちらかE",
+      "sourceUrl": "https://gamewith.jp/monsters4/563442"
+    },
+    {
+      "result": "マッスルガード",
+      "parents": [
+        "悪魔系",
+        "ドラゴン系"
+      ],
+      "condition": "どちらかD",
+      "sourceUrl": "https://gamewith.jp/monsters4/563442"
+    },
+    {
+      "result": "マドハンド",
+      "parents": [
+        "ゾンビ系",
+        "物質系"
+      ],
+      "condition": "どちらかF",
+      "sourceUrl": "https://gamewith.jp/monsters4/563442"
+    },
+    {
+      "result": "マムー",
+      "parents": [
+        "魔獣系",
+        "自然系"
+      ],
+      "condition": "どちらかC",
+      "sourceUrl": "https://gamewith.jp/monsters4/591432"
+    },
+    {
+      "result": "マンイーター",
+      "parents": [
+        "自然系",
+        "ゾンビ系"
+      ],
+      "condition": "どちらかB",
+      "sourceUrl": "https://gamewith.jp/monsters4/563442"
+    },
+    {
+      "result": "マーマン",
+      "parents": [
+        "悪魔系",
+        "ドラゴン系"
+      ],
+      "condition": "どちらかF",
+      "sourceUrl": "https://gamewith.jp/monsters4/576121"
+    },
+    {
+      "result": "ミステリドール",
+      "parents": [
+        "物質系",
+        "自然系"
+      ],
+      "condition": "どちらかF",
+      "sourceUrl": "https://gamewith.jp/monsters4/563442"
+    },
+    {
+      "result": "ミニデーモン",
+      "parents": [
+        "悪魔系",
+        "スライム系"
+      ],
+      "condition": "どちらかE",
+      "sourceUrl": "https://gamewith.jp/monsters4/563442"
+    },
+    {
+      "result": "ムーンフェイス",
+      "parents": [
+        "魔獣系",
+        "ゾンビ系"
+      ],
+      "condition": "どちらかC",
+      "sourceUrl": "https://gamewith.jp/monsters4/563442"
+    },
+    {
+      "result": "メイデンドール",
+      "parents": [
+        "ゾンビ系",
+        "悪魔系"
+      ],
+      "condition": "どちらかE",
+      "sourceUrl": "https://gamewith.jp/monsters4/563442"
+    },
+    {
+      "result": "メガザルロック",
+      "parents": [
+        "物質系",
+        "魔獣系"
+      ],
+      "condition": "どちらかC",
+      "sourceUrl": "https://gamewith.jp/monsters4/563442"
+    },
+    {
+      "result": "メガトンケイル",
+      "parents": [
+        "悪魔系",
+        "物質系"
+      ],
+      "condition": "どちらかB",
+      "sourceUrl": "https://gamewith.jp/monsters4/563442"
+    },
+    {
+      "result": "メソコボルト",
+      "parents": [
+        "魔獣系",
+        "悪魔系"
+      ],
+      "condition": "どちらかG",
+      "sourceUrl": "https://gamewith.jp/monsters4/575957"
+    },
+    {
+      "result": "メタッピー",
+      "parents": [
+        "物質系",
+        "ドラゴン系"
+      ],
+      "condition": "どちらかG",
+      "sourceUrl": "https://gamewith.jp/monsters4/575982"
+    },
+    {
+      "result": "メタルドラゴン",
+      "parents": [
+        "ドラゴン系",
+        "物質系"
+      ],
+      "condition": "どちらかD",
+      "sourceUrl": "https://gamewith.jp/monsters4/563442"
+    },
+    {
+      "result": "メタルライダー",
+      "parents": [
+        "スライム系",
+        "悪魔系"
+      ],
+      "condition": "どちらかD",
+      "sourceUrl": "https://gamewith.jp/monsters4/563442"
+    },
+    {
+      "result": "メラゴースト",
+      "parents": [
+        "ゾンビ系",
+        "ドラゴン系"
+      ],
+      "condition": "どちらかG",
+      "sourceUrl": "https://gamewith.jp/monsters4/575936"
+    },
+    {
+      "result": "モヒカント",
+      "parents": [
+        "魔獣系",
+        "スライム系"
+      ],
+      "condition": "どちらかB",
+      "sourceUrl": "https://gamewith.jp/monsters4/563442"
+    },
+    {
+      "result": "ライオンヘッド",
+      "parents": [
+        "魔獣系",
+        "ドラゴン系"
+      ],
+      "condition": "どちらかC",
+      "sourceUrl": "https://gamewith.jp/monsters4/563442"
+    },
+    {
+      "result": "ランドセーラー",
+      "parents": [
+        "悪魔系",
+        "物質系"
+      ],
+      "condition": "どちらかF",
+      "sourceUrl": "https://gamewith.jp/monsters4/563442"
+    },
+    {
+      "result": "リザードマン",
+      "parents": [
+        "ドラゴン系",
+        "悪魔系"
+      ],
+      "condition": "どちらかE",
+      "sourceUrl": "https://gamewith.jp/monsters4/563442"
+    },
+    {
+      "result": "リビングデッド",
+      "parents": [
+        "ゾンビ系",
+        "魔獣系"
+      ],
+      "condition": "どちらかC",
+      "sourceUrl": "https://gamewith.jp/monsters4/563442"
+    },
+    {
+      "result": "リリパット",
+      "parents": [
+        "悪魔系",
+        "物質系"
+      ],
+      "condition": "どちらかG",
+      "sourceUrl": "https://gamewith.jp/monsters4/575920"
+    },
+    {
+      "result": "レッドイーター",
+      "parents": [
+        "悪魔系",
+        "魔獣系"
+      ],
+      "condition": "どちらかC",
+      "sourceUrl": "https://gamewith.jp/monsters4/563442"
+    },
+    {
+      "result": "ロックちょう",
+      "parents": [
+        "自然系",
+        "物質系"
+      ],
+      "condition": "どちらかB",
+      "sourceUrl": "https://gamewith.jp/monsters4/563442"
+    },
+    {
+      "result": "毒つぼドラゴン",
+      "parents": [
+        "ドラゴン系",
+        "ゾンビ系"
+      ],
+      "condition": "どちらかF",
+      "sourceUrl": "https://gamewith.jp/monsters4/563442"
+    },
+    {
+      "result": "石炭つむり",
+      "parents": [
+        "スライム系",
+        "自然系"
+      ],
+      "condition": "どちらかD",
+      "sourceUrl": "https://gamewith.jp/monsters4/563442"
+    },
+    {
+      "result": "黄泉のほのお",
+      "parents": [
+        "ゾンビ系",
+        "ドラゴン系"
+      ],
+      "condition": "どちらかC",
+      "sourceUrl": "https://gamewith.jp/monsters4/563442"
+    }
+  ]
+}

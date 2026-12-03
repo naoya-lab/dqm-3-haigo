@@ -1753,3 +1753,5 @@ footer{
 .habitat-residents{display:grid;gap:8px}.habitat-resident{display:flex;flex-wrap:wrap;gap:6px;align-items:center;padding:8px;border-bottom:1px solid #c9dae2;overflow-wrap:anywhere}.habitat-resident>span{font-size:.85rem}.habitat-resident.is-target{background:#fff3cb;border-radius:8px}.habitat-map button:focus-visible,.habitat-map select:focus-visible,.habitat-viewport:focus-visible{outline:3px solid #176d9d;outline-offset:2px}
 
 .habitat-time-buttons{display:flex;gap:4px;flex-wrap:wrap}.habitat-time-button[aria-pressed="true"]{background:#176d9d;color:#fff;border:2px solid #105378;font-weight:700}.habitat-time-button[aria-pressed="false"]{background:#fff;color:#244251;border:1px solid #7798ad}
+
+.recipe-rank-condition{display:block;margin:8px 0;padding:9px 12px;border-left:4px solid #ae6500;background:#fff1ce;color:#603700;border-radius:5px;font-weight:700;line-height:1.5;overflow-wrap:anywhere}

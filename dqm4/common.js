@@ -143,3 +143,28 @@ function sourceLink(url){
   try{if(new URL(url).protocol!=='https:')return '';}catch{return '';}
   return `<a class="small" target="_blank" rel="noopener noreferrer" href="${esc(url)}">出典を確認</a>`;
 }
+
+function recipeConditionKey(result,parents){return JSON.stringify([result,[...parents].sort()]);}
+function applyRecipeRankConditions(database,conditionData){
+  const index=new Map(conditionData.recipes.map(row=>[recipeConditionKey(row.result,row.parents),row]));
+  for(const monster of database.monsters){
+    for(const recipe of monster.recipes||[]){
+      const row=index.get(recipeConditionKey(monster.name,recipe.parents||[]));
+      if(row){recipe.rankCondition=row.condition;recipe.rankConditionSource=row.sourceUrl;}
+    }
+    for(const use of monster.uses||[]){
+      const row=index.get(recipeConditionKey(use.result,[use.source,...(use.otherParents||[])]));
+      if(row){use.rankCondition=row.condition;use.rankConditionSource=row.sourceUrl;}
+    }
+  }
+}
+function recipeRankCondition(recipe){
+  const raw=recipe.rankCondition||((recipe.note||'').match(/(?:どちらか|いずれか)[^）)\n/]+/)||[])[0];
+  if(raw)return String(raw).replace(/(どちらか|いずれか)(?:が)?([XSABCDEFG])(?:ランク)?/g,'$1が$2ランク');
+  const parents=recipe.parents||[recipe.source,...(recipe.otherParents||[])];
+  return parents.length===2&&parents.every(p=>String(p||'').endsWith('系'))?'ランク条件：未確認':'';
+}
+function recipeRankConditionHtml(recipe){
+  const condition=recipeRankCondition(recipe);
+  return condition?`<div class="recipe-rank-condition">親の条件：${esc(condition)}</div>`:'';
+}

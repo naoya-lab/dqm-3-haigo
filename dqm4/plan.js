@@ -198,7 +198,7 @@ function planNodeHtml(node,depth=0){
                   >
                     ${esc(
                       (recipe.parents||[])
-                        .join(' \uff0b ')
+                        .join(' \uff0b ')+(recipeRankCondition(recipe)?' / '+recipeRankCondition(recipe):'')
                     )}
                   </option>
                 `
@@ -286,6 +286,7 @@ function planNodeHtml(node,depth=0){
       }
 
       ${routeSelect}
+      ${node.recipe?recipeRankConditionHtml(node.recipe):''}
       ${node.recipe?.note?`<div class="plan-location">条件：${esc(node.recipe.note)}</div>`:''}
 
       ${
