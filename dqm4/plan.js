@@ -461,8 +461,11 @@ function collectMaterialRanks(node,summary){
     if(pending.length){
       const condition=recipeRankCondition(node.recipe);
       const match=condition.match(/(?:どちらか|いずれか)が([XSABCDEFG])ランク(以上|以下)?$/);
-      const item={parents:[...parents].sort(),pending,condition,rank:match?.[1]||'',qualifier:match?.[2]||'',count:0};
-      const key=JSON.stringify([item.parents,pending,condition]);
+      const selected=node.children.map(child=>planState.materialRanks?.[child.key]||'');
+      const meets=rank=>match&&rank&&(match[2]==='以上'?PLAN_RANK_ORDER[rank]>=PLAN_RANK_ORDER[match[1]]:match[2]==='以下'?PLAN_RANK_ORDER[rank]<=PLAN_RANK_ORDER[match[1]]:rank===match[1]);
+      const satisfied=selected.some(meets);
+      const item={satisfied,parents:[...parents].sort(),pending,condition,rank:match?.[1]||'',qualifier:match?.[2]||'',count:0};
+      const key=JSON.stringify([item.parents,pending,condition,item.satisfied]);
       if(!summary.groups[key])summary.groups[key]=item;
       summary.groups[key].count++;
     }
@@ -475,7 +478,7 @@ function materialRanksHtml(summary){
   if(!fixed.length&&!groups.length&&!summary.unknown&&!summary.generic)return '';
   const conditional={};
   for(const group of groups){
-    if(!group.rank)continue;
+    if(!group.rank||group.satisfied)continue;
     const key=group.rank+group.qualifier;
     const value=conditional[key]||(conditional[key]={rank:group.rank,qualifier:group.qualifier,min:0,max:0});
     if(group.pending.length===2)value.min+=group.count;
@@ -489,8 +492,8 @@ function materialRanksHtml(summary){
         const names=group.parents.map(esc).join(' ＋ ');
         const remaining=group.pending.map(esc).join(' ＋ ');
         const known=group.rank?`${esc(group.rank)}ランク${esc(group.qualifier)}`:'';
-        return `<div class="material-rank-group"><strong>${names}</strong><div>${esc(group.condition)} / ${group.count}組</div>
-          ${group.pending.length===2?`<div>必要素材：合計${group.count*2}体${known?'。その中に'+known+'の親を最低'+group.count+'体（各組に1体）含めます。':'。親ランク条件は未確認です。'}</div>`:`<div>残り：${remaining} ×${group.count}体。${known?'準備済みの親が条件を満たせば、残りの親に'+known+'は不要です。満たさなければ残りの親に必要です。':'親ランク条件は未確認です。'}</div>`}
+        return `<div class="material-rank-group"><strong>${names}</strong><div>${esc(group.condition)} / ${group.count}組${group.satisfied?' ✓ 選択ランクで条件を満たしています':''}</div>
+          ${group.satisfied?'<div>残りの親に指定ランクを追加する必要はありません。</div>':group.pending.length===2?`<div>必要素材：合計${group.count*2}体${known?'。その中に'+known+'の親を最低'+group.count+'体（各組に1体）含めます。':'。親ランク条件は未確認です。'}</div>`:`<div>残り：${remaining} ×${group.count}体。${known?'準備済みの親が条件を満たせば、残りの親に'+known+'は不要です。満たさなければ残りの親に必要です。':'親ランク条件は未確認です。'}</div>`}
         </div>`;
       }).join('')}</div>`:''}
     ${summary.unknown?`<p class="small">ランク未確認の固有素材：${summary.unknown}体</p>`:''}
@@ -513,6 +516,7 @@ function collectSavedPlanMaterials(rankSummary=null){
       planState={
         target:saved.target||'',
         checked:clonePlanState(saved.checked||{}),
+        materialRanks:clonePlanState(saved.materialRanks||{}),
         routes:clonePlanState(saved.routes||{}),
         minRankEnabled:aggregateMinRankEnabled,
         minRank:aggregateMinRank
@@ -692,6 +696,7 @@ function renderSavedMaterialTotals(){
     </section>
 
     ${materialRanksHtml(rankSummary)}
+    ${savedMaterialChecklistHtml()}
     <section class="card">
       <h2 class="plan-title">
         📍 捕まえるモンスター
@@ -928,6 +933,7 @@ window.togglePlanCheck=
       setMonsterAcquired(name,true);
     }
 
+    syncSavedMaterialProgress();
     savePlanState();
     renderPlanKeepingPosition();
   };
@@ -944,6 +950,7 @@ window.changePlanRoute=
 window.clearPlanChecks=
   function(){
     planState.checked={};
+    syncSavedMaterialProgress();
     savePlanState();
     renderPlan();
   };
@@ -1009,7 +1016,7 @@ function visiblePlanDepth(node,depth=0){
 }
 
 
-function renderPlanKeepingPosition(){
+function renderPlanKeepingPosition(renderer=renderPlan){
   const tree=
     document.querySelector('.plan-tree');
 
@@ -1021,7 +1028,7 @@ function renderPlanKeepingPosition(){
     window.scrollY
     ||0;
 
-  renderPlan();
+  renderer();
 
   requestAnimationFrame(()=>{
     const nextTree=
@@ -1038,3 +1045,59 @@ function renderPlanKeepingPosition(){
     });
   });
 }
+
+
+// Each occurrence belongs to one saved route: a single acquired parent cannot
+// silently satisfy every occurrence of the same monster.
+function syncSavedMaterialProgress(){
+  const saved=savedPlans.find(item=>item.target===planState.target);
+  if(!saved)return;
+  // Only synchronize checks when the selected route is the saved route.
+  if(JSON.stringify(saved.routes||{})!==JSON.stringify(planState.routes||{}))return;
+  saved.checked=clonePlanState(planState.checked||{});
+  saved.materialRanks=clonePlanState(planState.materialRanks||{});
+  saveSavedPlans();
+}
+function savedMaterialChecklistHtml(){
+  const original=planState;
+  let html='';
+  try{savedPlans.forEach((saved,index)=>{
+    planState={...saved,minRankEnabled:original.minRankEnabled,minRank:original.minRank};
+    const root=buildPlanNode(saved.target);
+    function row(node,blocked=false,depth=0){
+      const checked=Boolean(saved.checked?.[node.key]);
+      const auto=Boolean(node.monster&&shouldStopAtMinRank(node.monster));
+      const rank=saved.materialRanks?.[node.key]||'';
+      const select=node.generic&&node.name.endsWith('系')?`<select aria-label="${esc(node.name)}のランク" onchange='setSavedMaterialRank(${index},${JSON.stringify(node.key)},this.value)'><option value="">ランク未選択</option>${Object.keys(PLAN_RANK_ORDER).map(value=>`<option value="${value}" ${rank===value?'selected':''}>${value}ランク</option>`).join('')}</select>`:'';
+      const condition=node.recipe?recipeRankCondition(node.recipe):'';
+      const required=condition.match(/(?:どちらか|いずれか)が([XSABCDEFG])ランク(以上|以下)?$/);
+      const ranks=node.children.map(child=>saved.materialRanks?.[child.key]||child.monster?.rank||'');
+      const satisfied=required&&ranks.some(value=>value&&(required[2]==='以上'?PLAN_RANK_ORDER[value]>=PLAN_RANK_ORDER[required[1]]:required[2]==='以下'?PLAN_RANK_ORDER[value]<=PLAN_RANK_ORDER[required[1]]:value===required[1]));
+      const assessment=required?(satisfied?' ✓ 選択ランクで条件達成':ranks.every(Boolean)?' ⚠ 選択ランクでは条件を満たしません':' ／ 親のランクを選んでください'):'';
+      return `<div class="material-progress-row" style="margin-left:${Math.min(depth,5)*12}px"><label><input type="checkbox" ${checked||auto?'checked':''} ${blocked||auto?'disabled':''} onchange='toggleSavedMaterial(${index},${JSON.stringify(node.key)},${JSON.stringify(node.name)},this.checked)'> ${esc(node.name)}${node.monster?.rank?'（'+esc(node.monster.rank)+'）':''} ${checked?'✓ 入手・作成済み':''}${blocked?'（親を確保済み）':''}</label> ${select}${condition?`<div class="small">親の条件：${esc(condition)}${esc(assessment)}</div>`:''}</div>`+node.children.map(child=>row(child,blocked||checked||auto,depth+1)).join('');
+    }
+    html+=`<details class="material-progress-route" open><summary>${esc(saved.target)}</summary>${row(root)}</details>`;
+  });}finally{planState=original;}
+  return `<section class="card"><h2>入手・作成チェック／系統ランク</h2><p class="small">保存ルートごとに1体ずつチェックします。チェックすると、その枝の素材を残り合計から除外します。解除すると戻ります。系統のランクはチェック前にも選べます。ランクの選択だけでは入手済みになりません。</p>${html}</section>`;
+}
+function updateSavedMaterial(index,key,change){
+  const saved=savedPlans[index];
+  if(!saved||!key.startsWith(saved.target+'::'))return;
+  const previous=clonePlanState(saved);
+  change(saved);
+  if(!saveSavedPlans()){savedPlans[index]=previous;return;}
+  if(planState.target===saved.target&&JSON.stringify(planState.routes||{})===JSON.stringify(saved.routes||{})){
+    planState.checked=clonePlanState(saved.checked||{});
+    planState.materialRanks=clonePlanState(saved.materialRanks||{});
+    savePlanState();
+  }
+  renderPlanKeepingPosition(renderSavedMaterialTotals);
+}
+window.toggleSavedMaterial=function(index,key,name,checked){
+  updateSavedMaterial(index,key,saved=>{saved.checked||={};saved.checked[key]=Boolean(checked);});
+  if(checked&&findMonster(name))setMonsterAcquired(name,true);
+};
+window.setSavedMaterialRank=function(index,key,rank){
+  if(rank!==''&&!Object.hasOwn(PLAN_RANK_ORDER,rank))return;
+  updateSavedMaterial(index,key,saved=>{saved.materialRanks||={};saved.materialRanks[key]=rank;});
+};

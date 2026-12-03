@@ -272,6 +272,7 @@ function saveCurrentPlanToSlot(){
   const entry={
     target,
     checked:clonePlanState(planState.checked||{}),
+    materialRanks:clonePlanState(planState.materialRanks||{}),
     routes:clonePlanState(planState.routes||{}),
     minRankEnabled:Boolean(planState.minRankEnabled),
     minRank:planState.minRank||'D',
@@ -312,6 +313,7 @@ function openSavedPlan(index){
   planState={
     target:saved.target||'',
     checked:clonePlanState(saved.checked||{}),
+    materialRanks:clonePlanState(saved.materialRanks||{}),
     routes:clonePlanState(saved.routes||{}),
     minRankEnabled:restoredMinRankEnabled,
     minRank:restoredMinRank
@@ -347,14 +349,14 @@ function backupObject(value){
 
 function validateBackupPlan(value){
   if(!backupObject(value) || typeof value.target!=='string') throw new Error('配合計画の形式が不正です');
-  const fields=['target','checked','routes','minRankEnabled','minRank','savedAt'];
+  const fields=['target','checked','routes','minRankEnabled','minRank','savedAt','materialRanks'];
   if(Object.keys(value).some(key=>!fields.includes(key))) throw new Error('対応していない配合計画の項目があります');
-  for(const field of ['checked','routes']){
+  for(const field of ['checked','routes','materialRanks']){
     if(value[field]===undefined) continue; // Older plans may omit optional fields.
     if(!backupObject(value[field])) throw new Error('配合計画の形式が不正です');
     for(const [key,item] of Object.entries(value[field])){
       if(['__proto__','constructor','prototype'].includes(key)
-        || (field==='checked' ? typeof item!=='boolean' : !Number.isSafeInteger(item)||item<0)){
+        || (field==='checked' ? typeof item!=='boolean' : field==='materialRanks' ? !['','G','F','E','D','C','B','A','S','X'].includes(item) : !Number.isSafeInteger(item)||item<0)){
         throw new Error('チェック状態・ルートの形式が不正です');
       }
     }

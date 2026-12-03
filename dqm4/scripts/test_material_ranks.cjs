@@ -27,3 +27,20 @@ context.planState.checked={};const node={name:'test',key:'test',monster:{rank:'B
 // Changing a saved recipe must remove its former family-pair constraint.
 data.monsters.push({name:'ルート切替テスト',rank:'B',recipes:[{parents:['物質系','悪魔系'],rankCondition:'どちらかE'},{parents:['スライム','スライム']}]});context.planState.target='ルート切替テスト';context.planState.routes={'ルート切替テスト::0':1};result=summary();assert.equal(Object.keys(result.groups).length,0);assert.equal(result.fixed.G,2);
 console.log('PASS rank counts, shared either-parent conditions, partial/all checks, minimum-rank stops, saved route aggregation, route changes, unknowns and state preservation');
+// Total-view controls alter exactly one occurrence, synchronize, undo, and survive saves.
+context.saveSavedPlans=()=>true;context.savePlanState=()=>{};context.setMonsterAcquired=()=>{};
+context.document.querySelector=()=>null;context.requestAnimationFrame=fn=>fn();context.window.scrollTo=()=>{};context.scrollTo=()=>{};context.renderPlan=()=>{};
+context.savedPlans=[{target:'デビルアーマー',checked:{},routes:{}},{target:'デビルアーマー',checked:{},routes:{}}];
+context.planState={target:'デビルアーマー',checked:{},routes:{},minRankEnabled:false,minRank:'D'};
+let checklist=context.savedMaterialChecklistHtml();assert(checklist.includes('ランク未選択'));assert(checklist.includes('toggleSavedMaterial'));assert(checklist.includes('setSavedMaterialRank'));
+context.window.setSavedMaterialRank(0,'デビルアーマー::0.0','E');
+assert.equal(context.savedPlans[0].materialRanks['デビルアーマー::0.0'],'E');assert.equal(context.planState.materialRanks['デビルアーマー::0.0'],'E');
+assert(context.savedMaterialChecklistHtml().includes('選択ランクで条件達成'));
+context.window.setSavedMaterialRank(0,'デビルアーマー::0.0','F');context.window.setSavedMaterialRank(0,'デビルアーマー::0.1','F');assert(context.savedMaterialChecklistHtml().includes('条件を満たしません'));
+context.window.toggleSavedMaterial(0,'デビルアーマー::0.0','物質系',true);assert.equal(context.collectSavedPlanMaterials()['物質系'],1);assert.equal(context.planState.checked['デビルアーマー::0.0'],true);assert.equal(context.savedPlans[1].checked['デビルアーマー::0.0'],undefined);
+context.window.toggleSavedMaterial(0,'デビルアーマー::0.0','物質系',false);assert.equal(context.collectSavedPlanMaterials()['物質系'],2);
+context.window.toggleSavedMaterial(0,'デビルアーマー::0','デビルアーマー',true);assert.equal(context.collectSavedPlanMaterials()['悪魔系'],1);
+context.window.toggleSavedMaterial(0,'デビルアーマー::0','デビルアーマー',false);assert.equal(context.collectSavedPlanMaterials()['悪魔系'],2);
+context.window.togglePlanCheck('デビルアーマー::0.1','悪魔系',true);assert.equal(context.savedPlans[0].checked['デビルアーマー::0.1'],true);
+context.saveSavedPlans=()=>false;const snapshot=JSON.stringify(context.savedPlans);context.window.toggleSavedMaterial(0,'デビルアーマー::0','デビルアーマー',true);assert.equal(JSON.stringify(context.savedPlans),snapshot);
+console.log('PASS total-view occurrence checks, undo, current/saved sync, rank selection, condition validation, write-failure rollback');
