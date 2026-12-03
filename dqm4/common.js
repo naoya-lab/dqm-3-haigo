@@ -57,7 +57,9 @@ function esc(s){
 
 function norm(s){
   return String(s??'')
+    .normalize('NFKC')
     .toLowerCase()
+    .replace(/[ァ-ヶ]/g,c=>String.fromCharCode(c.charCodeAt(0)-0x60))
     .replace(/[\s\u30fb\uff65\u30fc]/g,'');
 }
 

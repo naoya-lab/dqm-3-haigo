@@ -32,8 +32,8 @@ let rendered=0;const canvas={style:{}};const panel={dataset:{},querySelector:()=
 for(let i=0;i<10;i++)context.window.zoomHabitat(button,1);assert.equal(canvas.style.width,'200%');
 for(let i=0;i<10;i++)context.window.zoomHabitat(button,-1);assert.equal(canvas.style.width,'100%');
 context.window.zoomHabitat(button,1);context.window.zoomHabitat(button,0);assert.equal(canvas.style.width,'100%');
-assert(fs.readFileSync(path.join(root,'sw.js'),'utf8').includes("'./maps.js?v=22'"));
-assert(fs.readFileSync(path.join(root,'index.html'),'utf8').indexOf('maps.js?v=22')<fs.readFileSync(path.join(root,'index.html'),'utf8').indexOf('monsters.js?v=22'));
+assert(fs.readFileSync(path.join(root,'sw.js'),'utf8').includes("'./maps.js?v=23'"));
+assert(fs.readFileSync(path.join(root,'index.html'),'utf8').indexOf('maps.js?v=23')<fs.readFileSync(path.join(root,'index.html'),'utf8').indexOf('monsters.js?v=23'));
 console.log('PASS area parsing, condition preservation, day/night residents, unknown map links, escaping, zoom bounds, script order and offline manifest');
 
 assert(!display.includes('<select'));

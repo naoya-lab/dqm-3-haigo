@@ -83,3 +83,12 @@ context.savedPlans[0].materialRanks={'G自動テスト::0.0':'F'};assert(context
 context.savedPlans[0].materialRanks['G自動テスト::0.1']='E';assert(context.savedMaterialChecklistHtml().includes('条件を満たしません'));
 context.savedPlans=[{target:'デビルアーマー',routes:{},checked:{}}];assert(context.savedMaterialChecklistHtml().includes('親のランクを選んでください'));
 console.log('PASS automatic G defaults, explicit override, exact-G validation, no false acquisition or saved-data mutation, higher-rank conditions unchanged');
+// Partial planning search, kana normalization, and half-width input.
+vm.runInContext(fs.readFileSync(path.join(root,"monsters.js"),"utf8"),context);
+assert.equal(context.norm('ｽﾗｲﾑ'),context.norm('すらいむ'));assert.equal(context.norm('メタル'),context.norm('めたる'));
+assert(context.planSearchCandidates('らいむ').some(m=>m.name==='スライム'));
+assert(context.planSearchCandidates('ｽﾗｲﾑ').some(m=>m.name==='スライム'));
+assert.equal(context.planSearchCandidates('').length,0);assert.equal(context.planSearchCandidates('存在しないモンスター名XYZ').length,0);
+context.planTarget=elements.planTarget;elements.planTarget.value='らいむ';context.renderPlanSuggestions();assert(elements.planSuggestions.innerHTML.includes('data-plan-candidate="スライム"'));assert.equal(elements.planSuggestions.hidden,false);
+elements.planTarget.value='';context.renderPlanSuggestions();assert.equal(elements.planSuggestions.hidden,true);
+console.log('PASS partial name candidates, kana/half-width normalization, empty/no-match queries, candidate display and clearing');

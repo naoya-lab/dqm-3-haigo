@@ -1,5 +1,5 @@
-const CACHE='dqm4-v22';
-const CORE=['./','./index.html','./style.css?v=22','./common.js?v=22','./maps.js?v=22','./monsters.js?v=22','./skills.js?v=22','./recommend.js?v=22','./storage.js?v=22','./plan.js?v=22','./app.js?v=22','./data.json?v=22','./skills.json?v=22','./recommendations.json?v=22','./details.json?v=22','./recipe_conditions.json?v=22','./manifest.webmanifest','./icon-192.png','./icon-512.png'];
+const CACHE='dqm4-v23';
+const CORE=['./','./index.html','./style.css?v=23','./common.js?v=23','./maps.js?v=23','./monsters.js?v=23','./skills.js?v=23','./recommend.js?v=23','./storage.js?v=23','./plan.js?v=23','./app.js?v=23','./data.json?v=23','./skills.json?v=23','./recommendations.json?v=23','./details.json?v=23','./recipe_conditions.json?v=23','./manifest.webmanifest','./icon-192.png','./icon-512.png'];
 self.addEventListener('install',event=>{
   event.waitUntil(caches.open(CACHE).then(cache=>cache.addAll(CORE)).then(()=>self.skipWaiting()));
 });

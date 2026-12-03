@@ -384,7 +384,7 @@ loadPlanPanelState();
 loadRecommendPanelState();
 
 Promise.all(['data.json','skills.json','recommendations.json','details.json','recipe_conditions.json'].map(async file=>{
-  const response=await fetch('./'+file+'?v=22',{cache:'no-store'});
+  const response=await fetch('./'+file+'?v=23',{cache:'no-store'});
   if(!response.ok)throw new Error(file);
   return response.json();
 })).then(([monsterData,skillData,recommendationData,detailData,conditionData])=>{
@@ -425,7 +425,7 @@ Promise.all(['data.json','skills.json','recommendations.json','details.json','re
 if('serviceWorker' in navigator){
   navigator.serviceWorker
     .register(
-      './sw.js?v=22'
+      './sw.js?v=23'
     )
     .catch(error=>
       console.warn(
@@ -444,4 +444,12 @@ document.querySelectorAll('[data-clear-input]').forEach(button=>{
     input.dispatchEvent(new Event('input',{bubbles:true}));
     input.focus({preventScroll:true});
   });
+});
+
+planTarget.addEventListener('input',renderPlanSuggestions);
+document.getElementById('planSuggestions').addEventListener('click',event=>{
+  const button=event.target.closest('[data-plan-candidate]');
+  if(!button)return;
+  planTarget.value=button.dataset.planCandidate;
+  createPlan();
 });

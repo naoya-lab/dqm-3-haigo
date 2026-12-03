@@ -37,7 +37,7 @@
 
 <link
   rel="stylesheet"
-  href="./style.css?v=22"
+  href="./style.css?v=23"
 >
 
 <title>
@@ -317,6 +317,8 @@ DQM4 配合検索
       <button type="button" class="search-clear" data-clear-input="planTarget" aria-label="作りたいモンスター名を消す">×</button>
     </div>
 
+    <div id="planSuggestions" class="plan-suggestions" aria-label="モンスターの候補" hidden></div>
+
     <datalist
       id="monsterOptions"
     ></datalist>
@@ -417,7 +419,7 @@ DQM4 配合検索
 
 
 <footer>
-  <div id="appVersion">DQM4 v22 · データ確認：2026年12月3日</div>
+  <div id="appVersion">DQM4 v23 · データ確認：2026年12月3日</div>
 
   モンスター名をタップすると画像検索を開きます。<br>
 
@@ -427,14 +429,14 @@ DQM4 配合検索
 </footer>
 
 
-<script src="./common.js?v=22"></script>
-<script src="./maps.js?v=22"></script>
-<script src="./monsters.js?v=22"></script>
-<script src="./skills.js?v=22"></script>
-<script src="./recommend.js?v=22"></script>
-<script src="./storage.js?v=22"></script>
-<script src="./plan.js?v=22"></script>
-<script src="./app.js?v=22"></script>
+<script src="./common.js?v=23"></script>
+<script src="./maps.js?v=23"></script>
+<script src="./monsters.js?v=23"></script>
+<script src="./skills.js?v=23"></script>
+<script src="./recommend.js?v=23"></script>
+<script src="./storage.js?v=23"></script>
+<script src="./plan.js?v=23"></script>
+<script src="./app.js?v=23"></script>
 
 
 <style id="safe-update-style">#safe-app-update{position:relative;display:block;width:fit-content;margin:10px auto 24px;z-index:1;background:#176e78;color:#fff;border:2px solid #fff;border-radius:999px;padding:10px 14px;font:600 13px -apple-system,BlinkMacSystemFont,"Noto Sans JP",sans-serif;box-shadow:0 3px 15px #0005;cursor:pointer}#safe-update[disabled]{opacity:.7}</style>

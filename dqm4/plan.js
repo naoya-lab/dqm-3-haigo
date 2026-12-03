@@ -972,15 +972,18 @@ window.clearPlanChecks=
   };
 
 function createPlan(){
-  const name=
-    planTarget.value.trim();
-
-  if(!findMonster(name)){
-    statusEl.textContent=
-      '\u30e2\u30f3\u30b9\u30bf\u30fc\u304c\u898b\u3064\u304b\u308a\u307e\u305b\u3093';
-
+  const query=planTarget.value.trim();
+  const matches=planSearchCandidates(query);
+  const exact=findMonster(query)||matches.find(m=>norm(m.name)===norm(query));
+  const monster=exact||(matches.length===1?matches[0]:null);
+  if(!monster){
+    renderPlanSuggestions();
+    statusEl.textContent=matches.length?'候補から作りたいモンスターを選んでください':'モンスター名の一部を入力してください';
     return;
   }
+  const name=monster.name;
+  planTarget.value=name;
+  document.getElementById('planSuggestions').hidden=true;
 
   planState.target=name;
   planView='current';
@@ -1135,3 +1138,17 @@ window.setPlanMaterialRank=function(key,rank){
   savePlanState();
   renderPlanKeepingPosition();
 };
+
+function planSearchCandidates(query){
+  const term=norm(query);
+  if(!term)return [];
+  return DB.monsters.filter(m=>norm(m.name).includes(term)||norm(m.reading).includes(term))
+    .sort((a,b)=>searchScore(a.name,term)-searchScore(b.name,term)||a.name.localeCompare(b.name,'ja'));
+}
+function renderPlanSuggestions(){
+  const panel=document.getElementById('planSuggestions');
+  const query=planTarget.value.trim();
+  const matches=planSearchCandidates(query);
+  panel.hidden=!query;
+  panel.innerHTML=matches.length?`<div class="small">候補 ${matches.length}体${matches.length>30?'（先頭30体を表示。続けて入力すると絞れます）':''}</div>`+matches.slice(0,30).map(m=>`<button type="button" data-plan-candidate="${esc(m.name)}">${esc(m.name)} <span>${esc(m.rank||'')} ${esc(m.family||'')}</span></button>`).join(''):'<div class="small">該当するモンスターがいません</div>';
+}
