@@ -1755,3 +1755,5 @@ footer{
 .habitat-time-buttons{display:flex;gap:4px;flex-wrap:wrap}.habitat-time-button[aria-pressed="true"]{background:#176d9d;color:#fff;border:2px solid #105378;font-weight:700}.habitat-time-button[aria-pressed="false"]{background:#fff;color:#244251;border:1px solid #7798ad}
 
 .recipe-rank-condition{display:block;margin:8px 0;padding:9px 12px;border-left:4px solid #ae6500;background:#fff1ce;color:#603700;border-radius:5px;font-weight:700;line-height:1.5;overflow-wrap:anywhere}
+
+.material-rank-badges{display:flex;gap:8px;flex-wrap:wrap;margin:10px 0}.material-rank-summary h3{font-size:1rem;margin-top:16px}.material-rank-groups{display:grid;gap:10px}.material-rank-group{padding:12px;border-left:4px solid #ae6500;border-radius:7px;background:#fff4d8;color:#603700;line-height:1.65;overflow-wrap:anywhere}.material-rank-group>div{margin-top:4px}

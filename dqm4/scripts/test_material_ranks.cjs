@@ -1,0 +1,29 @@
+const fs=require('node:fs'),vm=require('node:vm'),path=require('node:path'),assert=require('node:assert/strict');
+const root=path.resolve(__dirname,'..'),elements={};
+const context={window:{},document:{getElementById:id=>elements[id]||(elements[id]={})},planState:{target:'デビルアーマー',routes:{},checked:{},minRankEnabled:false,minRank:'D'},savedPlans:[],clonePlanState:x=>JSON.parse(JSON.stringify(x)),updatePlanSavedTabLabel:()=>{},MAX_SAVED_PLANS:16};
+vm.createContext(context);
+vm.runInContext(fs.readFileSync(path.join(root,'common.js'),'utf8'),context);
+vm.runInContext(fs.readFileSync(path.join(root,'plan.js'),'utf8'),context);
+const data=JSON.parse(fs.readFileSync(path.join(root,'data.json'))),conditions=JSON.parse(fs.readFileSync(path.join(root,'recipe_conditions.json')));
+context.database=data;vm.runInContext('DB=database',context);context.applyRecipeRankConditions(data,conditions);
+function summary(){const out=context.createMaterialRankSummary();context.collectMaterialRanks(context.buildPlanNode(context.planState.target),out);return out;}
+let result=summary(),groups=Object.values(result.groups);
+assert.equal(result.generic,2);assert.equal(groups.length,1);assert.equal(groups[0].rank,'E');assert.equal(groups[0].count,1);assert.equal(groups[0].pending.length,2);
+let display=context.materialRanksHtml(result);assert(display.includes('Eランク：最低1体'));assert(display.includes('合計2体'));assert(display.includes('悪魔系 ＋ 物質系'));
+context.planState.checked['デビルアーマー::0.0']=true;
+result=summary();assert.equal(result.generic,1);display=context.materialRanksHtml(result);assert(display.includes('0〜1体'));assert(display.includes('準備済みの親が条件を満たせば'));
+context.planState.checked['デビルアーマー::0.1']=true;result=summary();assert.equal(result.generic,0);assert.equal(Object.keys(result.groups).length,0);
+context.planState.checked={'デビルアーマー::0':true};result=summary();assert.equal(Object.keys(result.groups).length,0);
+context.planState.checked={};context.planState.minRankEnabled=true;context.planState.minRank='E';result=summary();assert.equal(Object.keys(result.groups).length,0);
+context.planState.minRankEnabled=false;
+context.savedPlans=[{target:'デビルアーマー',checked:{},routes:{}},{target:'デビルアーマー',checked:{},routes:{}}];
+const before=JSON.stringify(context.planState),savedBefore=JSON.stringify(context.savedPlans);result=context.createMaterialRankSummary();const totals=context.collectSavedPlanMaterials(result);
+assert.equal(totals['物質系'],2);assert.equal(totals['悪魔系'],2);assert.equal(Object.values(result.groups)[0].count,2);assert(context.materialRanksHtml(result).includes('Eランク：最低2体'));assert.equal(JSON.stringify(context.planState),before);assert.equal(JSON.stringify(context.savedPlans),savedBefore);
+context.renderSavedMaterialTotals();assert(elements.results.innerHTML.includes('ランク別の必要素材'));assert(elements.status.textContent.includes('合計4体'));
+// Fixed leaf ranks, unknown ranks and at-least conditions stay distinct.
+result=context.createMaterialRankSummary();context.collectMaterialRanks({name:'固定',key:'fixed',monster:{rank:'F'},children:[]},result);assert.equal(result.fixed.F,1);
+context.collectMaterialRanks({name:'未確認',key:'unknown',monster:null,children:[]},result);assert.equal(result.unknown,1);
+context.planState.checked={};const node={name:'test',key:'test',monster:{rank:'B'},recipe:{parents:['物質系','悪魔系'],rankCondition:'どちらかE以上'},children:[{name:'物質系',key:'a',generic:true,children:[]},{name:'悪魔系',key:'b',generic:true,children:[]}]};result=context.createMaterialRankSummary();context.collectMaterialRanks(node,result);assert(context.materialRanksHtml(result).includes('Eランク以上：最低1体'));
+// Changing a saved recipe must remove its former family-pair constraint.
+data.monsters.push({name:'ルート切替テスト',rank:'B',recipes:[{parents:['物質系','悪魔系'],rankCondition:'どちらかE'},{parents:['スライム','スライム']}]});context.planState.target='ルート切替テスト';context.planState.routes={'ルート切替テスト::0':1};result=summary();assert.equal(Object.keys(result.groups).length,0);assert.equal(result.fixed.G,2);
+console.log('PASS rank counts, shared either-parent conditions, partial/all checks, minimum-rank stops, saved route aggregation, route changes, unknowns and state preservation');

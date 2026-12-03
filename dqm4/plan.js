@@ -355,7 +355,7 @@ function collectPlanStats(node,stats){
   );
 }
 
-function remainingHtml(stats){
+function remainingHtml(stats,rankSummary=null){
   const items=
     Object.entries(stats.leaves)
       .sort(
@@ -376,7 +376,7 @@ function remainingHtml(stats){
     `;
   }
 
-  return items.map(
+  return (rankSummary?materialRanksHtml(rankSummary):'')+items.map(
     ([name,count])=>{
       const monster=
         findMonster(name);
@@ -442,7 +442,63 @@ function remainingHtml(stats){
   ).join('');
 }
 
-function collectSavedPlanMaterials(){
+function createMaterialRankSummary(){return {fixed:{},groups:{},unknown:0,generic:0};}
+function materialNodePrepared(node){
+  return Boolean(planState.checked[node.key]||(node.monster&&shouldStopAtMinRank(node.monster)));
+}
+function collectMaterialRanks(node,summary){
+  if(materialNodePrepared(node))return;
+  if(!node.children.length){
+    const rank=String(node.monster?.rank||'');
+    if(Object.hasOwn(PLAN_RANK_ORDER,rank))summary.fixed[rank]=(summary.fixed[rank]||0)+1;
+    else if(node.generic&&node.name.endsWith('系'))summary.generic++;
+    else summary.unknown++;
+    return;
+  }
+  const parents=node.recipe?.parents||[];
+  if(parents.length===2&&parents.every(name=>name.endsWith('系'))){
+    const pending=node.children.filter(child=>!materialNodePrepared(child)).map(child=>child.name).sort();
+    if(pending.length){
+      const condition=recipeRankCondition(node.recipe);
+      const match=condition.match(/(?:どちらか|いずれか)が([XSABCDEFG])ランク(以上|以下)?$/);
+      const item={parents:[...parents].sort(),pending,condition,rank:match?.[1]||'',qualifier:match?.[2]||'',count:0};
+      const key=JSON.stringify([item.parents,pending,condition]);
+      if(!summary.groups[key])summary.groups[key]=item;
+      summary.groups[key].count++;
+    }
+  }
+  node.children.forEach(child=>collectMaterialRanks(child,summary));
+}
+function materialRanksHtml(summary){
+  const fixed=Object.entries(summary.fixed).sort((a,b)=>PLAN_RANK_ORDER[b[0]]-PLAN_RANK_ORDER[a[0]]);
+  const groups=Object.values(summary.groups).sort((a,b)=>(PLAN_RANK_ORDER[b.rank]??-1)-(PLAN_RANK_ORDER[a.rank]??-1)||a.condition.localeCompare(b.condition,'ja'));
+  if(!fixed.length&&!groups.length&&!summary.unknown&&!summary.generic)return '';
+  const conditional={};
+  for(const group of groups){
+    if(!group.rank)continue;
+    const key=group.rank+group.qualifier;
+    const value=conditional[key]||(conditional[key]={rank:group.rank,qualifier:group.qualifier,min:0,max:0});
+    if(group.pending.length===2)value.min+=group.count;
+    value.max+=group.count;
+  }
+  return `<section class="card material-rank-summary"><h2>ランク別の必要素材</h2>
+    ${fixed.length?`<h3>モンスターが決まっている素材</h3><div class="material-rank-badges">${fixed.map(([rank,count])=>`<span class="badge">${esc(rank)}ランク ×${count}体</span>`).join('')}</div>`:''}
+    ${groups.length?`<h3>系統から選ぶ素材のランク条件</h3><div class="material-rank-badges">${Object.values(conditional).map(item=>`<span class="badge">${esc(item.rank)}ランク${esc(item.qualifier)}：${item.min===item.max?'最低'+item.min+'体':item.min+'〜'+item.max+'体（準備済み側による）'}</span>`).join('')}</div>
+      <p class="small">以下は系統素材${summary.generic}体の内訳です。素材総数に追加する数ではありません。どちらの系統を指定ランクにするかは選べます。</p>
+      <div class="material-rank-groups">${groups.map(group=>{
+        const names=group.parents.map(esc).join(' ＋ ');
+        const remaining=group.pending.map(esc).join(' ＋ ');
+        const known=group.rank?`${esc(group.rank)}ランク${esc(group.qualifier)}`:'';
+        return `<div class="material-rank-group"><strong>${names}</strong><div>${esc(group.condition)} / ${group.count}組</div>
+          ${group.pending.length===2?`<div>必要素材：合計${group.count*2}体${known?'。その中に'+known+'の親を最低'+group.count+'体（各組に1体）含めます。':'。親ランク条件は未確認です。'}</div>`:`<div>残り：${remaining} ×${group.count}体。${known?'準備済みの親が条件を満たせば、残りの親に'+known+'は不要です。満たさなければ残りの親に必要です。':'親ランク条件は未確認です。'}</div>`}
+        </div>`;
+      }).join('')}</div>`:''}
+    ${summary.unknown?`<p class="small">ランク未確認の固有素材：${summary.unknown}体</p>`:''}
+    ${summary.generic&&!groups.length?`<p class="small">系統素材${summary.generic}体のランク条件は未確認です。</p>`:''}
+  </section>`;
+}
+
+function collectSavedPlanMaterials(rankSummary=null){
   const totals={};
   const originalState=planState;
 
@@ -470,6 +526,7 @@ function collectSavedPlanMaterials(){
       };
 
       collectPlanStats(root,stats);
+      if(rankSummary)collectMaterialRanks(root,rankSummary);
 
       for(const [name,count] of Object.entries(stats.leaves)){
         totals[name]=(totals[name]||0)+count;
@@ -565,7 +622,8 @@ function renderSavedMaterialTotals(){
     return;
   }
 
-  const totals=collectSavedPlanMaterials();
+  const rankSummary=createMaterialRankSummary();
+  const totals=collectSavedPlanMaterials(rankSummary);
   const entries=Object.entries(totals)
     .sort(
       (a,b)=>
@@ -633,6 +691,7 @@ function renderSavedMaterialTotals(){
       </div>
     </section>
 
+    ${materialRanksHtml(rankSummary)}
     <section class="card">
       <h2 class="plan-title">
         📍 捕まえるモンスター
@@ -770,6 +829,8 @@ function renderPlan(){
   };
 
   collectPlanStats(root,stats);
+  const currentRankSummary=createMaterialRankSummary();
+  collectMaterialRanks(root,currentRankSummary);
 
   statusEl.textContent=
     `\u76ee\u6a19\uff1a${target}`;
@@ -854,7 +915,7 @@ function renderPlan(){
         \u6b8b\u308a\u5fc5\u8981\u7d20\u6750
       </h2>
 
-      ${remainingHtml(stats)}
+      ${remainingHtml(stats,currentRankSummary)}
     </section>
   `;
 }
