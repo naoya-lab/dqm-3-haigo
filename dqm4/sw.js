@@ -1,5 +1,5 @@
-const CACHE='dqm4-v16';
-const CORE=['./','./index.html','./style.css?v=16','./common.js?v=16','./maps.js?v=16','./monsters.js?v=16','./skills.js?v=16','./recommend.js?v=16','./storage.js?v=16','./plan.js?v=16','./app.js?v=16','./data.json?v=16','./skills.json?v=16','./recommendations.json?v=16','./details.json?v=16','./recipe_conditions.json?v=16','./manifest.webmanifest','./icon-192.png','./icon-512.png'];
+const CACHE='dqm4-v17';
+const CORE=['./','./index.html','./style.css?v=17','./common.js?v=17','./maps.js?v=17','./monsters.js?v=17','./skills.js?v=17','./recommend.js?v=17','./storage.js?v=17','./plan.js?v=17','./app.js?v=17','./data.json?v=17','./skills.json?v=17','./recommendations.json?v=17','./details.json?v=17','./recipe_conditions.json?v=17','./manifest.webmanifest','./icon-192.png','./icon-512.png'];
 self.addEventListener('install',event=>{
   event.waitUntil(caches.open(CACHE).then(cache=>cache.addAll(CORE)).then(()=>self.skipWaiting()));
 });

@@ -72,3 +72,14 @@ context.scrollTo=options=>{assert.equal(options.behavior,'instant');context.wind
 context.renderPlanKeepingPosition(()=>{context.window.scrollY=0;rowOffset=1700;detail={open:true,querySelector:()=>({textContent:'saved route'})};},'anchor');
 assert.equal(context.window.scrollY,1400);assert.equal(rowOffset-context.window.scrollY,300);assert.equal(detail.open,false);assert(focusedAgain);assert.equal(calls.length,3);
 console.log('PASS viewport row anchoring after layout changes, instant scroll, focus without scrolling, collapsed-route preservation');
+// G-only conditions need no rank entry; higher-rank conditions stay unconfirmed.
+data.monsters.push({name:'G自動テスト',rank:'G',recipes:[{parents:['スライム系','魔獣系'],rankCondition:'どちらかG'}]});
+context.savedPlans=[{target:'G自動テスト',routes:{},checked:{}}];
+context.planState={target:'G自動テスト',routes:{},checked:{},minRankEnabled:false,minRank:'D'};
+let gRoot=context.buildPlanNode('G自動テスト');assert.equal(gRoot.children[0].defaultMaterialRank,'G');assert(context.materialRankSelectHtml(gRoot.children[0]).includes('Gランク（自動）'));
+let gHtml=context.savedMaterialChecklistHtml();assert(gHtml.includes('選択ランクで条件達成'));assert(!gHtml.includes('親のランクを選んでください'));
+result=context.createMaterialRankSummary();assert.equal(context.collectSavedPlanMaterials(result)['スライム系'],1);assert(Object.values(result.groups)[0].satisfied);assert.equal(context.savedPlans[0].materialRanks,undefined);
+context.savedPlans[0].materialRanks={'G自動テスト::0.0':'F'};assert(context.savedMaterialChecklistHtml().includes('選択ランクで条件達成'));
+context.savedPlans[0].materialRanks['G自動テスト::0.1']='E';assert(context.savedMaterialChecklistHtml().includes('条件を満たしません'));
+context.savedPlans=[{target:'デビルアーマー',routes:{},checked:{}}];assert(context.savedMaterialChecklistHtml().includes('親のランクを選んでください'));
+console.log('PASS automatic G defaults, explicit override, exact-G validation, no false acquisition or saved-data mutation, higher-rank conditions unchanged');

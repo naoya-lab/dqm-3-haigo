@@ -109,6 +109,12 @@ function buildPlanNode(
         )
     );
 
+  // G is the lowest rank. For G conditions, unspecified family parents can
+  // be planned as G without requiring manual input; explicit choices still win.
+  if(/(?:どちらか|いずれか)がGランク(?:以上)?$/.test(recipeRankCondition(recipe))){
+    children.forEach(child=>{if(child.generic&&child.name.endsWith('系'))child.defaultMaterialRank='G';});
+  }
+
   return {
     name,
     key,
@@ -462,7 +468,7 @@ function collectMaterialRanks(node,summary){
     if(pending.length){
       const condition=recipeRankCondition(node.recipe);
       const match=condition.match(/(?:どちらか|いずれか)が([XSABCDEFG])ランク(以上|以下)?$/);
-      const selected=node.children.map(child=>planState.materialRanks?.[child.key]||'');
+      const selected=node.children.map(child=>planState.materialRanks?.[child.key]||child.defaultMaterialRank||'');
       const meets=rank=>match&&rank&&(match[2]==='以上'?PLAN_RANK_ORDER[rank]>=PLAN_RANK_ORDER[match[1]]:match[2]==='以下'?PLAN_RANK_ORDER[rank]<=PLAN_RANK_ORDER[match[1]]:rank===match[1]);
       const satisfied=selected.some(meets);
       const item={satisfied,parents:[...parents].sort(),pending,condition,rank:match?.[1]||'',qualifier:match?.[2]||'',count:0};
@@ -1083,17 +1089,17 @@ function savedMaterialChecklistHtml(){
       const checked=Boolean(saved.checked?.[node.key]);
       const auto=Boolean(node.monster&&shouldStopAtMinRank(node.monster));
       const rank=saved.materialRanks?.[node.key]||'';
-      const select=node.generic&&node.name.endsWith('系')?`<select aria-label="${esc(node.name)}のランク" onchange='setSavedMaterialRank(${index},${JSON.stringify(node.key)},this.value)'><option value="">ランク未選択</option>${Object.keys(PLAN_RANK_ORDER).map(value=>`<option value="${value}" ${rank===value?'selected':''}>${value}ランク</option>`).join('')}</select>`:'';
+      const select=node.generic&&node.name.endsWith('系')?`<select aria-label="${esc(node.name)}のランク" onchange='setSavedMaterialRank(${index},${JSON.stringify(node.key)},this.value)'><option value="">${node.defaultMaterialRank?'Gランク（自動）':'ランク未選択'}</option>${Object.keys(PLAN_RANK_ORDER).map(value=>`<option value="${value}" ${rank===value?'selected':''}>${value}ランク</option>`).join('')}</select>`:'';
       const condition=node.recipe?recipeRankCondition(node.recipe):'';
       const required=condition.match(/(?:どちらか|いずれか)が([XSABCDEFG])ランク(以上|以下)?$/);
-      const ranks=node.children.map(child=>saved.materialRanks?.[child.key]||child.monster?.rank||'');
+      const ranks=node.children.map(child=>saved.materialRanks?.[child.key]||child.defaultMaterialRank||child.monster?.rank||'');
       const satisfied=required&&ranks.some(value=>value&&(required[2]==='以上'?PLAN_RANK_ORDER[value]>=PLAN_RANK_ORDER[required[1]]:required[2]==='以下'?PLAN_RANK_ORDER[value]<=PLAN_RANK_ORDER[required[1]]:value===required[1]));
       const assessment=required?(satisfied?' ✓ 選択ランクで条件達成':ranks.every(Boolean)?' ⚠ 選択ランクでは条件を満たしません':' ／ 親のランクを選んでください'):'';
       return `<div id="${esc(materialProgressRowId(index,node.key))}" class="material-progress-row" style="margin-left:${Math.min(depth,5)*12}px"><label><input type="checkbox" ${checked||auto?'checked':''} ${auto?'disabled':''} onchange='toggleSavedMaterial(${index},${JSON.stringify(node.key)},${JSON.stringify(node.name)},this.checked)'> ${esc(node.name)}${node.monster?.rank?'（'+esc(node.monster.rank)+'）':''} ${checked?'✓ 入手・作成済み':''}</label> ${select}${condition&&!checked&&!auto?`<div class="small">親の条件：${esc(condition)}${esc(assessment)}</div>`:''}</div>`+(!checked&&!auto?node.children.map(child=>row(child,depth+1)).join(''):'');
     }
     html+=`<details class="material-progress-route" open><summary>${esc(saved.target)}</summary>${row(root)}</details>`;
   });}finally{planState=original;}
-  return `<section class="card"><h2>入手・作成チェック／系統ランク</h2><p class="small">保存ルートごとに1体ずつチェックします。チェックすると、その枝の素材を残り合計から除外します。その下の系統も非表示になります。解除すると戻ります。系統のランクはチェック前にも選べます。ランクの選択だけでは入手済みになりません。</p>${html}</section>`;
+  return `<section class="card"><h2>入手・作成チェック／系統ランク</h2><p class="small">保存ルートごとに1体ずつチェックします。チェックすると、その枝の素材を残り合計から除外します。その下の系統も非表示になります。解除すると戻ります。Gランク条件の系統は未選択でもGランクとして扱います。別ランクを使う場合は変更できます。系統のランクはチェック前にも選べます。ランクの選択だけでは入手済みになりません。</p>${html}</section>`;
 }
 function updateSavedMaterial(index,key,change){
   const saved=savedPlans[index];
@@ -1119,7 +1125,7 @@ window.setSavedMaterialRank=function(index,key,rank){
 
 function materialRankSelectHtml(node){
   const rank=planState.materialRanks?.[node.key]||'';
-  return `<select aria-label="${esc(node.name)}のランク" onchange='setPlanMaterialRank(${JSON.stringify(node.key)},this.value)'><option value="">ランク未選択</option>${Object.keys(PLAN_RANK_ORDER).map(value=>`<option value="${value}" ${rank===value?'selected':''}>${value}ランク</option>`).join('')}</select>`;
+  return `<select aria-label="${esc(node.name)}のランク" onchange='setPlanMaterialRank(${JSON.stringify(node.key)},this.value)'><option value="">${node.defaultMaterialRank?'Gランク（自動）':'ランク未選択'}</option>${Object.keys(PLAN_RANK_ORDER).map(value=>`<option value="${value}" ${rank===value?'selected':''}>${value}ランク</option>`).join('')}</select>`;
 }
 window.setPlanMaterialRank=function(key,rank){
   if(rank!==''&&!Object.hasOwn(PLAN_RANK_ORDER,rank))return;
