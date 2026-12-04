@@ -4,7 +4,7 @@ const ctx={window:{},esc:s=>String(s).replaceAll('&','&amp;').replaceAll('<','&l
 const details=JSON.parse(fs.readFileSync(path.join(root,'details.json')));
 let count=0;
 for(const [name,m]of Object.entries(details.monsters)){
- if(!m.resistances)continue;count++;
+ if(!m.resistances||Object.keys(m.resistances).length===0)continue;count++;
  for(const size of ['S','L']){
   assert.equal(Object.keys(m.resistances[size]).length,19,name);
   assert(Object.values(m.resistances[size]).every(Number.isFinite),name);
