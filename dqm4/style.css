@@ -1805,3 +1805,19 @@ h2,.plan-title{font-size:17px;line-height:1.5;margin:0 0 14px;color:#173c50}.car
 .recipe-plus-condition{background:#fff0f3;border-left-color:#bd4265;color:#783249}.recipe-plus-condition .small{color:#783249}
 
 .skillroute{background:#f0f7fa;border:1px solid #d4e5ec;border-radius:10px;padding:12px;margin:9px 0;line-height:2}.skillroute strong{color:#075c70;white-space:nowrap}.skillroute .rtype{background:#d9edef;color:#075c70}.skillroute .skillnote{line-height:1.7;margin-top:8px;color:#426273}
+
+/* Size-specific, source-verified resistance values. */
+.resistance-switch{display:flex;gap:8px;margin:12px 0}
+.resistance-switch button{flex:1;min-height:44px;font-size:1rem}
+.resistance-switch button[aria-pressed="true"]{background:#ffdc50;color:#202330;border-color:#cba927;font-weight:700}
+.resistance-table{width:100%;border-collapse:collapse;table-layout:fixed;font-size:.875rem}
+.resistance-table th,.resistance-table td{border:1px solid #bac5d2;padding:8px 3px;text-align:center;overflow-wrap:anywhere}
+.resistance-table th{background:#edf2f6;color:#263443}
+.resistance-value{display:inline-flex;flex-direction:column;min-width:48px;padding:3px;border-radius:4px;font-size:1.125rem;font-weight:700;line-height:1.4}
+.resistance-value small{font-size:.75rem;font-weight:400}
+.resistance-value.weak{background:#843b3b;color:#fff}
+.resistance-value.resistant{background:#21657f;color:#fff}
+.resistance-value.normal,.resistance-value.unknown{background:#e8e8e4;color:#494b38}
+.monster-resistances [hidden]{display:none!important}
+
+.resistance-table caption{font-weight:600;text-align:left;padding:8px 0}

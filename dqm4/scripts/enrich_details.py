@@ -36,6 +36,27 @@ def parse_levels(doc):
             if match: observed[(names[0].strip(),sizes[0].strip())]=int(match[1])
     return observed
 
+RESISTANCE_NAMES = '火 水 風 地 爆発 氷結 電撃 光 闇 弱体化 幻惑 封じ MP吸収 混乱 眠り マヒ 休み 毒 即死'.split()
+
+def parse_resistances(doc):
+    blocks=doc.xpath('//div[contains(concat(" ",normalize-space(@class)," ")," dqm4-week-and-resist ")]')
+    if not blocks: return {}
+    if len(blocks)!=2: raise ValueError('Expected separate S/L resistance tables')
+    result={}
+    for size,block in zip(('S','L'),blocks):
+        values={}
+        for group in block:
+            numbers=group.xpath('./span/div/text()')
+            if not numbers: continue
+            value=int(numbers[0].strip())
+            for cell in group.xpath('./div[@class="_att"]'):
+                name=cell.text_content().strip()
+                if name not in RESISTANCE_NAMES or name in values: raise ValueError('Unknown/duplicate resistance '+name)
+                values[name]=value
+        if set(values)!=set(RESISTANCE_NAMES): raise ValueError('Incomplete resistance table: '+size)
+        result[size]=values
+    return result
+
 def enrich_passives(result):
     skills=json.loads((ROOT/'skills.json').read_text())['skills']
     missing={a['name'] for s in skills for a in s['abilities'] if a['name'] not in result['traits'] and a['name'] not in result['abilities'] and not re.match(r'^(最大HP|最大MP|攻撃力|守備力|すばやさ|かしこさ)\+\d+$',a['name'])}
@@ -80,7 +101,7 @@ def main():
         url='https://gamewith.jp/monsters4/'+m['aid']
         cached=result['monsters'].get(m['n'])
         today=datetime.now(ZoneInfo('Asia/Tokyo')).date().isoformat()
-        if cached and cached.get('checkedAt')==today and cached.get('parserVersion')==2 and cached.get('sourceUrl')==url:
+        if cached and cached.get('checkedAt')==today and cached.get('parserVersion')==3 and cached.get('resistances') and cached.get('sourceUrl')==url:
             expected={size:[traits[k]['n'] for k in m.get(key,[])] for size,key in [('S','ab'),('L','abl')]}
             if all([t['name'] for t in cached['traits'][size]]==expected[size] and all(t['level'] is not None for t in cached['traits'][size]) for size in ['S','L']):
                 return m['n'],cached
@@ -91,7 +112,7 @@ def main():
             for tid in m.get(key,[]):
                 name=traits[tid]['n']
                 rows[size].append({'name':name,'level':observed.get((name,label))})
-        return m['n'],{'traits':rows,'sourceUrl':url,'checkedAt':datetime.now(ZoneInfo('Asia/Tokyo')).date().isoformat(),'parserVersion':2}
+        return m['n'],{'traits':rows,'resistances':parse_resistances(doc),'sourceUrl':url,'checkedAt':datetime.now(ZoneInfo('Asia/Tokyo')).date().isoformat(),'parserVersion':3}
     with ThreadPoolExecutor(max_workers=16) as pool:
         jobs={pool.submit(collect,m):m for m in tasks}
         for i,job in enumerate(as_completed(jobs),1):
