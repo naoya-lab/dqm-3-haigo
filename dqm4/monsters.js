@@ -294,6 +294,31 @@ function monsterStatsHtml(monster){
 
 function monsterRecommendationHtml(){return '<div class="small">DQM4のおすすめスキルは確認待ちです。</div>'; }
 
+const RESISTANCE_COLUMNS=[
+  ['🔥 火','💧 水','🌪️ 風','⛰️ 地','💥 爆発','❄️ 氷結','⚡ 電撃','☀️ 光','🌑 闇'],
+  ['弱体化','幻惑','封じ','MP吸収','混乱','眠り','マヒ','休み','毒','即死']
+];
+function resistanceTableHtml(monster,size){
+  const values=monster.resistances?.[size];
+  if(!values)return '<p class="small">このサイズの耐性は確認待ちです。</p>';
+  return `<table class="resistance-table"><caption>${esc(monster.name)} ${size}サイズの弱点・耐性</caption><thead><tr><th scope="col">属性</th><th scope="col">耐性値</th><th scope="col">状態異常など</th><th scope="col">耐性値</th></tr></thead><tbody>${Array.from({length:10},(_,i)=>'<tr>'+RESISTANCE_COLUMNS.map(column=>{
+    const label=column[i];if(!label)return '<td>—</td><td>—</td>';
+    const name=label.includes(' ')?label.split(' ').slice(1).join(' '):label;
+    const value=values[name];const known=Number.isFinite(value);
+    const kind=!known?'unknown':value<0?'weak':value>0?'resistant':'normal';
+    const meaning=!known?'未確認':value<0?'弱点':value===0?'普通':value>100&&i<9&&column===RESISTANCE_COLUMNS[0]?'吸収':value>=100?'無効':value>=50?'激減':'軽減';
+    return `<th scope="row">${esc(label)}</th><td><span class="resistance-value ${kind}" title="${meaning}">${known?value:'未確認'}<small>${meaning}</small></span></td>`;
+  }).join('')+'</tr>').join('')}</tbody></table>`;
+}
+function monsterResistancesHtml(monster){
+  return `<div class="monster-resistances"><div class="resistance-switch" role="group" aria-label="耐性のサイズ切り替え"><button type="button" aria-pressed="true" onclick="switchResistanceSize(this,'S')">Sサイズ</button><button type="button" aria-pressed="false" onclick="switchResistanceSize(this,'L')">Lサイズ</button></div><div data-resistance-size="S">${resistanceTableHtml(monster,'S')}</div><div data-resistance-size="L" hidden>${resistanceTableHtml(monster,'L')}</div><p class="small">マイナス＝弱点、0＝普通、プラス＝耐性あり。数値が高いほど効きにくくなります。スキル・装備・戦闘中の補正は含みません。</p>${monster.resistances?`<p class="small"><a href="${esc(monster.resistanceSourceUrl)}" target="_blank" rel="noopener">出典：GameWith（DQM4）</a>／確認日：${esc(monster.resistanceCheckedAt||'')}</p>`:''}</div>`;
+}
+window.switchResistanceSize=function(button,size){
+  const section=button.closest('.monster-resistances');
+  section.querySelectorAll('[data-resistance-size]').forEach(panel=>panel.hidden=panel.dataset.resistanceSize!==size);
+  section.querySelectorAll('.resistance-switch button').forEach(item=>item.setAttribute('aria-pressed',String(item===button)));
+};
+
 function monsterCard(m){
   const recipes=(m.recipes||[])
     .map(recipeText)
@@ -400,6 +425,9 @@ function monsterCard(m){
 
         <h2>\ud83d\udcca \u6700\u5927\u30b9\u30c6\u30fc\u30bf\u30b9</h2>
         ${monsterStatsHtml(m)}
+
+        <h2>🛡️ 弱点・耐性</h2>
+        ${monsterResistancesHtml(m)}
 
         <h2>\ud83d\udcd8 \u6240\u6301\u30b9\u30ad\u30eb</h2>
         ${monsterTalentsHtml(m)}

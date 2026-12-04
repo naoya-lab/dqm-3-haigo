@@ -95,3 +95,7 @@ common.js、monsters.js、skills.js、recommend.js、storage.js、plan.js、app.
 ## v13：素材合計のランク別内訳
 
 作成中の残り素材と保存ルートの素材合計に、固定モンスターのランク別体数、系統同士の配合で必要な親ランクと対象系統を表示します。各組の「どちらか」を両方の親へ強制せず、2体のうち最低1体という共有条件として集計。片方の系統素材だけをチェック済みにした場合、チェック済み親のランクは未登録のため、残りの必要数を0〜1体と表示します。チェック済みの枝・現在の最低ランク指定・選択中の保存ルートを反映し、既存の素材総数と保存形式は維持します。
+
+## 弱点・耐性
+
+個別のDQM4出典ページのS/Lサイズ表から19項目を取得し、details.jsonに出典・確認日と共に保存。DQM3の値やサイズ補正の推定は利用しません。欠落・重複のある表は保存せず、未取得は確認待ち表示とします。更新は `python dqm4/scripts/enrich_details.py`、検証は `python dqm4/scripts/test_resistances.py` と `node dqm4/scripts/test_resistances.cjs`。
