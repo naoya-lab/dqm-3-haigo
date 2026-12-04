@@ -1,5 +1,419 @@
 {
   "game": "DQM4",
-  "status": "確認待ち",
-  "teams": []
+  "status": "出典付き編成例",
+  "checkedAt": "2026-12-04",
+  "notice": "攻略サイトの編成例です。唯一の最強編成を保証するものではありません。スキルは推奨候補で、配合による継承が必要な場合があります。",
+  "teams": [
+    {
+      "id": "gw-start",
+      "title": "配合前：闇呪文と回復",
+      "stage": "early",
+      "tags": [
+        "dark"
+      ],
+      "strategy": "stable",
+      "sourceUrl": "https://gamewith.jp/monsters4/563309",
+      "sourceName": "GameWith",
+      "checkedAt": "2026-12-04",
+      "members": [
+        {
+          "name": "ドラキー",
+          "size": "S",
+          "role": "攻撃",
+          "skills": [
+            "闇の心"
+          ],
+          "reason": ""
+        },
+        {
+          "name": "ドラキー",
+          "size": "S",
+          "role": "攻撃",
+          "skills": [
+            "闇の心"
+          ],
+          "reason": ""
+        },
+        {
+          "name": "スライム",
+          "size": "S",
+          "role": "回復",
+          "skills": [
+            "スラフォース"
+          ],
+          "reason": ""
+        },
+        {
+          "name": "ベビーサタン",
+          "size": "S",
+          "role": "自由枠の例",
+          "skills": [
+            "悪魔のささやき"
+          ],
+          "reason": ""
+        }
+      ],
+      "reason": "カラット荒野で仲間を揃える構成。",
+      "notes": "自由枠は最初に選んだ仲間へ変更できます。",
+      "dlc": "指定なし",
+      "sizeBasis": "サイズ指定のない枠はSとして構成"
+    },
+    {
+      "id": "gw-early",
+      "title": "配合後：Lサイズの全体攻撃",
+      "stage": "early",
+      "tags": [
+        "dark"
+      ],
+      "strategy": "stable",
+      "sourceUrl": "https://gamewith.jp/monsters4/563309",
+      "sourceName": "GameWith",
+      "checkedAt": "2026-12-04",
+      "members": [
+        {
+          "name": "スマイルリザード",
+          "size": "L",
+          "role": "全体攻撃",
+          "skills": [
+            "息吹"
+          ],
+          "reason": ""
+        },
+        {
+          "name": "ドラキー",
+          "size": "S",
+          "role": "呪文",
+          "skills": [
+            "闇の極意"
+          ],
+          "reason": ""
+        },
+        {
+          "name": "ホイミスライム",
+          "size": "S",
+          "role": "回復",
+          "skills": [
+            "HP回復"
+          ],
+          "reason": ""
+        }
+      ],
+      "reason": "全体攻撃と回復を分担。",
+      "notes": "闇の極意は配合で用意します。",
+      "dlc": "指定なし",
+      "sizeBasis": "出典のサイズ指定に基づく"
+    },
+    {
+      "id": "gw-mid",
+      "title": "中盤：DLCなしの候補",
+      "stage": "mid",
+      "tags": [
+        "explosion",
+        "dark"
+      ],
+      "strategy": "stable",
+      "sourceUrl": "https://gamewith.jp/monsters4/563309",
+      "sourceName": "GameWith",
+      "checkedAt": "2026-12-04",
+      "members": [
+        {
+          "name": "コアトル",
+          "size": "S",
+          "role": "攻撃",
+          "skills": [
+            "クラッシャー"
+          ],
+          "reason": ""
+        },
+        {
+          "name": "ハデスナイト",
+          "size": "S",
+          "role": "攻撃",
+          "skills": [
+            "暗闇"
+          ],
+          "reason": ""
+        },
+        {
+          "name": "スライムベホマズン",
+          "size": "S",
+          "role": "回復",
+          "skills": [
+            "超回復SP"
+          ],
+          "reason": ""
+        }
+      ],
+      "reason": "攻撃2体と全体回復の組み合わせ。",
+      "notes": "S3体の例として表示。残り1枠は自由枠。",
+      "dlc": "不要",
+      "sizeBasis": "原典にサイズ指定なし。S3体は本アプリの設定"
+    },
+    {
+      "id": "gw-dlc",
+      "title": "中盤：DLC活用で作りやすい編成",
+      "stage": "mid",
+      "tags": [
+        "electric",
+        "wind",
+        "explosion"
+      ],
+      "strategy": "stable",
+      "sourceUrl": "https://gamewith.jp/monsters4/563309",
+      "sourceName": "GameWith",
+      "checkedAt": "2026-12-04",
+      "members": [
+        {
+          "name": "キラーマシン2",
+          "size": "S",
+          "role": "攻撃",
+          "skills": [
+            "剣闘士"
+          ],
+          "reason": ""
+        },
+        {
+          "name": "バズズ",
+          "size": "S",
+          "role": "呪文",
+          "skills": [
+            "風の極意"
+          ],
+          "reason": ""
+        },
+        {
+          "name": "ベリアル",
+          "size": "S",
+          "role": "攻撃",
+          "skills": [
+            "禁術"
+          ],
+          "reason": ""
+        },
+        {
+          "name": "ゴールデンスライム",
+          "size": "S",
+          "role": "みがわり",
+          "skills": [
+            "王道"
+          ],
+          "reason": ""
+        }
+      ],
+      "reason": "複数属性で攻撃し、みがわりで支える。",
+      "notes": "DLCによる素材集めを想定した候補です。",
+      "dlc": "活用想定",
+      "sizeBasis": "サイズ指定のない枠はSとして構成"
+    },
+    {
+      "id": "g8-early",
+      "title": "序盤：物理2体と呪文・回復",
+      "stage": "early",
+      "tags": [
+        "explosion"
+      ],
+      "strategy": "stable",
+      "sourceUrl": "https://game8.jp/dqm4/841344",
+      "sourceName": "Game8",
+      "checkedAt": "2026-12-04",
+      "members": [
+        {
+          "name": "メタルハンター",
+          "size": "S",
+          "role": "物理",
+          "skills": [
+            "剣術"
+          ],
+          "reason": ""
+        },
+        {
+          "name": "メタルハンター",
+          "size": "S",
+          "role": "物理",
+          "skills": [
+            "剣術"
+          ],
+          "reason": ""
+        },
+        {
+          "name": "ランドセーラー",
+          "size": "S",
+          "role": "呪文",
+          "skills": [
+            "爆発の極意"
+          ],
+          "reason": ""
+        },
+        {
+          "name": "ユニコーン",
+          "size": "S",
+          "role": "回復",
+          "skills": [
+            "神聖"
+          ],
+          "reason": ""
+        }
+      ],
+      "reason": "物理と全体呪文、回復を分担。",
+      "notes": "",
+      "dlc": "指定なし",
+      "sizeBasis": "サイズ指定のない枠はSとして構成"
+    },
+    {
+      "id": "g8-after",
+      "title": "クリア後：Lサイズ2体",
+      "stage": "postgame",
+      "tags": [],
+      "strategy": "stable",
+      "sourceUrl": "https://game8.jp/dqm4/841344",
+      "sourceName": "Game8",
+      "checkedAt": "2026-12-04",
+      "members": [
+        {
+          "name": "ダークドレアム",
+          "size": "L",
+          "role": "攻撃",
+          "skills": [
+            "戦鬼"
+          ],
+          "reason": ""
+        },
+        {
+          "name": "ラーミア",
+          "size": "L",
+          "role": "回復",
+          "skills": [
+            "超回復SP"
+          ],
+          "reason": ""
+        }
+      ],
+      "reason": "攻撃役と回復役を1体ずつ配置。",
+      "notes": "2体編成のため、行動不能時の立て直しに注意。",
+      "dlc": "指定なし",
+      "sizeBasis": "出典のサイズ指定に基づく"
+    },
+    {
+      "id": "g8-pvp",
+      "title": "対人：Lダークドレアムを支援",
+      "stage": "pvp",
+      "tags": [],
+      "strategy": "power",
+      "sourceUrl": "https://game8.jp/dqm4/841344",
+      "sourceName": "Game8",
+      "checkedAt": "2026-12-04",
+      "members": [
+        {
+          "name": "ダークドレアム",
+          "size": "L",
+          "role": "攻撃",
+          "skills": [
+            "剣闘士"
+          ],
+          "reason": ""
+        },
+        {
+          "name": "ワルぼう",
+          "size": "S",
+          "role": "みがわり",
+          "skills": [
+            "ジャスティス"
+          ],
+          "reason": ""
+        },
+        {
+          "name": "ぴぴぼう",
+          "size": "S",
+          "role": "補助",
+          "skills": [
+            "ソーサラー"
+          ],
+          "reason": ""
+        }
+      ],
+      "reason": "主力をみがわりと補助で支える。",
+      "notes": "対戦環境や相手の耐性で調整が必要です。",
+      "dlc": "指定なし",
+      "sizeBasis": "出典のサイズ指定に基づく"
+    },
+    {
+      "id": "gc-late",
+      "title": "終盤：Lゾーマと物理攻撃",
+      "stage": "late",
+      "tags": [
+        "ice",
+        "dark"
+      ],
+      "strategy": "power",
+      "sourceUrl": "https://gamerch.com/monsters4/1038575",
+      "sourceName": "Gamerch",
+      "checkedAt": "2026-12-04",
+      "members": [
+        {
+          "name": "ゾーマ",
+          "size": "L",
+          "role": "氷結攻撃",
+          "skills": [],
+          "reason": ""
+        },
+        {
+          "name": "ダークドレアム",
+          "size": "S",
+          "role": "物理攻撃",
+          "skills": [],
+          "reason": ""
+        },
+        {
+          "name": "ベホマスライム",
+          "size": "S",
+          "role": "回復",
+          "skills": [],
+          "reason": ""
+        }
+      ],
+      "reason": "氷結と物理の二つの攻撃手段を用意。",
+      "notes": "出典に個別の推奨スキル指定がないため、スキル欄は確認待ち。",
+      "dlc": "指定なし",
+      "sizeBasis": "出典のサイズ指定に基づく"
+    },
+    {
+      "id": "gc-healer",
+      "title": "終盤：L回復役を軸にする",
+      "stage": "late",
+      "tags": [
+        "fire"
+      ],
+      "strategy": "stable",
+      "sourceUrl": "https://gamerch.com/monsters4/1038575",
+      "sourceName": "Gamerch",
+      "checkedAt": "2026-12-04",
+      "members": [
+        {
+          "name": "ゴッドライダー",
+          "size": "L",
+          "role": "回復・攻撃",
+          "skills": [],
+          "reason": ""
+        },
+        {
+          "name": "ゲマ",
+          "size": "S",
+          "role": "火属性攻撃",
+          "skills": [],
+          "reason": ""
+        },
+        {
+          "name": "ダークドレアム",
+          "size": "S",
+          "role": "物理攻撃",
+          "skills": [],
+          "reason": ""
+        }
+      ],
+      "reason": "回復役をLサイズで運用する候補。",
+      "notes": "出典に個別の推奨スキル指定がないため、スキル欄は確認待ち。",
+      "dlc": "指定なし",
+      "sizeBasis": "出典のサイズ指定に基づく"
+    }
+  ]
 }
