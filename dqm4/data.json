@@ -1,7 +1,7 @@
 {
   "game": "DQM4",
   "status": "公開一覧の全モンスター・未公開項目は確認待ち",
-  "checkedAt": "2026-12-03",
+  "checkedAt": "2026-12-04",
   "sourceUrl": "https://gamewith.jp/monsters4/563338",
   "listedCount": 587,
   "currentSourceCount": 580,
@@ -274,7 +274,7 @@
       ],
       "locations": [
         {
-          "name": "カレキ地方-カレキ平原(昼夜/草むら限定)",
+          "name": "カレキ地方-コズエ平原(昼夜/草むら限定)",
           "sourceUrl": "https://gamewith.jp/monsters4/575978"
         },
         {
@@ -516,7 +516,11 @@
           "primary": true
         },
         {
-          "name": "守備力アップ1",
+          "name": "かしこさアップ1",
+          "primary": false
+        },
+        {
+          "name": "地ガード",
           "primary": false
         }
       ],
@@ -2830,6 +2834,14 @@
         {
           "name": "和心",
           "primary": true
+        },
+        {
+          "name": "HPアップ1",
+          "primary": false
+        },
+        {
+          "name": "どくガード",
+          "primary": false
         }
       ],
       "acquisitionNotes": [],
@@ -3771,6 +3783,14 @@
         {
           "name": "火の心",
           "primary": true
+        },
+        {
+          "name": "HPアップ1",
+          "primary": false
+        },
+        {
+          "name": "電撃ガード",
+          "primary": false
         }
       ],
       "acquisitionNotes": [
@@ -8041,10 +8061,6 @@
         {
           "name": "ドラゴンソウル",
           "primary": true
-        },
-        {
-          "name": "HPアップ1",
-          "primary": false
         }
       ],
       "acquisitionNotes": [],
@@ -8992,7 +9008,12 @@
           "result": "ギャオース"
         }
       ],
-      "locations": [],
+      "locations": [
+        {
+          "name": "マルタ地方-うずしお海底(昼夜/タル限定)",
+          "sourceUrl": "https://gamewith.jp/monsters4/576139"
+        }
+      ],
       "talents": [
         {
           "name": "水の心",
@@ -9320,6 +9341,10 @@
       "locations": [
         {
           "name": "マルタ地方-トコナッツ海岸(昼夜/タル限定)",
+          "sourceUrl": "https://gamewith.jp/monsters4/575976"
+        },
+        {
+          "name": "マルタ地方-うずしお海底(昼夜/タル限定)",
           "sourceUrl": "https://gamewith.jp/monsters4/575976"
         }
       ],
@@ -16458,10 +16483,6 @@
         {
           "name": "ダンサー",
           "primary": true
-        },
-        {
-          "name": "すばやさアップ1",
-          "primary": false
         }
       ],
       "acquisitionNotes": [],
@@ -16676,7 +16697,7 @@
       ],
       "locations": [
         {
-          "name": "カレキ地方-カレキ平原(昼夜/草むら限定)",
+          "name": "カレキ地方-コズエ平原(昼夜/草むら限定)",
           "sourceUrl": "https://gamewith.jp/monsters4/575891"
         },
         {
@@ -18818,7 +18839,7 @@
       ],
       "locations": [
         {
-          "name": "タイボク地方-シデン棚田(昼夜)",
+          "name": "タイボク地方-シデン棚田(昼)",
           "sourceUrl": "https://gamewith.jp/monsters4/591443"
         }
       ],
@@ -24791,10 +24812,6 @@
         {
           "name": "息吹",
           "primary": true
-        },
-        {
-          "name": "かしこさアップ1",
-          "primary": false
         }
       ],
       "acquisitionNotes": [],
@@ -25110,7 +25127,7 @@
       ],
       "locations": [
         {
-          "name": "カレキ地方-カレキ平原(昼夜/草むら限定)",
+          "name": "カレキ地方-コズエ平原(昼夜/草むら限定)",
           "sourceUrl": "https://gamewith.jp/monsters4/575957"
         },
         {
@@ -26353,7 +26370,7 @@
       ],
       "locations": [
         {
-          "name": "タイボク地方-ヒガンノ竹林(昼夜)",
+          "name": "タイボク地方-ヒガンノ竹林(昼)",
           "sourceUrl": "https://gamewith.jp/monsters4/575941"
         }
       ],
@@ -33307,10 +33324,6 @@
         {
           "name": "イエローソード",
           "primary": true
-        },
-        {
-          "name": "攻撃力アップ1",
-          "primary": false
         }
       ],
       "acquisitionNotes": [],
@@ -35986,10 +35999,6 @@
       "locations": [
         {
           "name": "ジュヒョウ地方-ガチゴチ氷河(昼夜/氷塊限定)",
-          "sourceUrl": "https://gamewith.jp/monsters4/590934"
-        },
-        {
-          "name": "ジュヒョウ地方-シバレル雪原(昼夜/雪だるま限定)",
           "sourceUrl": "https://gamewith.jp/monsters4/590934"
         },
         {
@@ -41660,10 +41669,6 @@
         {
           "name": "悪魔のささやき",
           "primary": true
-        },
-        {
-          "name": "MPアップ1",
-          "primary": false
         }
       ],
       "acquisitionNotes": [],
@@ -45726,10 +45731,6 @@
       "locations": [
         {
           "name": "ジュヒョウ地方-ガチゴチ氷河(昼夜/氷塊限定)",
-          "sourceUrl": "https://gamewith.jp/monsters4/590899"
-        },
-        {
-          "name": "ジュヒョウ地方-シバレル雪原(昼夜/雪だるま限定)",
           "sourceUrl": "https://gamewith.jp/monsters4/590899"
         },
         {
@@ -49855,10 +49856,6 @@
         {
           "name": "レッドソード",
           "primary": true
-        },
-        {
-          "name": "かしこさアップ1",
-          "primary": false
         }
       ],
       "acquisitionNotes": [],
@@ -50708,14 +50705,6 @@
         {
           "name": "キューピッド",
           "primary": true
-        },
-        {
-          "name": "光の心",
-          "primary": false
-        },
-        {
-          "name": "守備力アップ1",
-          "primary": false
         }
       ],
       "acquisitionNotes": [],
@@ -51323,6 +51312,10 @@
       "locations": [
         {
           "name": "マルタ地方-トコナッツ海岸(昼夜/タル限定)",
+          "sourceUrl": "https://gamewith.jp/monsters4/575907"
+        },
+        {
+          "name": "マルタ地方-うずしお海底(昼夜/タル限定)",
           "sourceUrl": "https://gamewith.jp/monsters4/575907"
         }
       ],
@@ -54832,10 +54825,6 @@
       "locations": [
         {
           "name": "ジュヒョウ地方-ガチゴチ氷河(昼夜/氷塊限定)",
-          "sourceUrl": "https://gamewith.jp/monsters4/591428"
-        },
-        {
-          "name": "ジュヒョウ地方-シバレル雪原(昼夜/雪だるま限定)",
           "sourceUrl": "https://gamewith.jp/monsters4/591428"
         },
         {
