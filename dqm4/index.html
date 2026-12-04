@@ -37,7 +37,7 @@
 
 <link
   rel="stylesheet"
-  href="./style.css?v=28"
+  href="./style.css?v=29"
 >
 
 <title>
@@ -243,6 +243,14 @@ DQM4 配合検索
     <label>
       テーマ
       <select id="recommendTarget">
+        <option value="all">すべて</option>
+        <optgroup label="進行度・用途">
+          <option value="early">序盤</option>
+          <option value="mid">中盤</option>
+          <option value="late">終盤</option>
+          <option value="postgame">クリア後</option>
+          <option value="pvp">対人戦</option>
+        </optgroup>
         <optgroup label="属性">
           <option value="fire">🔥 火</option>
           <option value="water">💧 水</option>
@@ -274,6 +282,7 @@ DQM4 配合検索
     <label>
       方針
       <select id="recommendStrategy">
+        <option value="all">すべて</option>
         <option value="stable">安定攻略</option>
         <option value="power">火力重視</option>
         <option value="control">妨害重視</option>
@@ -282,8 +291,9 @@ DQM4 配合検索
 
     <label>
       編成サイズ
-      <select id="recommendFormation" disabled title="DQM4の編成データは確認待ちです">
-        <option value="SSSS">S × 4</option>
+      <select id="recommendFormation">
+        <option value="all">すべて</option>
+        <option value="SSSS">Sサイズ中心（最大4体）</option>
         <option value="LSS">L × 1 ＋ S × 2</option>
         <option value="LL">L × 2</option>
       </select>
@@ -419,7 +429,7 @@ DQM4 配合検索
 
 
 <footer>
-  <div id="appVersion">DQM4 v28 · データ確認：2026年12月3日</div>
+  <div id="appVersion">DQM4 v29 · データ確認：2026年12月3日</div>
 
   モンスター名をタップすると画像検索を開きます。<br>
 
@@ -429,14 +439,14 @@ DQM4 配合検索
 </footer>
 
 
-<script src="./common.js?v=28"></script>
-<script src="./maps.js?v=28"></script>
-<script src="./monsters.js?v=28"></script>
-<script src="./skills.js?v=28"></script>
-<script src="./recommend.js?v=28"></script>
-<script src="./storage.js?v=28"></script>
-<script src="./plan.js?v=28"></script>
-<script src="./app.js?v=28"></script>
+<script src="./common.js?v=29"></script>
+<script src="./maps.js?v=29"></script>
+<script src="./monsters.js?v=29"></script>
+<script src="./skills.js?v=29"></script>
+<script src="./recommend.js?v=29"></script>
+<script src="./storage.js?v=29"></script>
+<script src="./plan.js?v=29"></script>
+<script src="./app.js?v=29"></script>
 
 
 <style id="safe-update-style">#safe-app-update{position:relative;display:block;width:fit-content;margin:10px auto 24px;z-index:1;background:#176e78;color:#fff;border:2px solid #fff;border-radius:999px;padding:10px 14px;font:600 13px -apple-system,BlinkMacSystemFont,"Noto Sans JP",sans-serif;box-shadow:0 3px 15px #0005;cursor:pointer}#safe-update[disabled]{opacity:.7}</style>

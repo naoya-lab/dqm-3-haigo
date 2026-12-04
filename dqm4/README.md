@@ -99,3 +99,7 @@ common.js、monsters.js、skills.js、recommend.js、storage.js、plan.js、app.
 ## 弱点・耐性
 
 個別のDQM4出典ページのS/Lサイズ表から19項目を取得し、details.jsonに出典・確認日と共に保存。DQM3の値やサイズ補正の推定は利用しません。欠落・重複のある表は保存せず、未取得は確認待ち表示とします。更新は `python dqm4/scripts/enrich_details.py`、検証は `python dqm4/scripts/test_resistances.py` と `node dqm4/scripts/test_resistances.cjs`。
+
+## v29：出典付きおすすめ編成
+
+2026年12月4日にGameWith・Game8・GamerchのDQM4編成記事を確認し、進行度・用途別に9例を追加。おすすめは比較用の例であり、勝利や最強を保証しません。出典で未指定のサイズはSとしてアプリの設定と明記し、未指定スキルは確認待ち表示。4枠上限、名称・スキル整合、絞り込みは `node dqm4/scripts/test_recommendations.cjs` で検証します。

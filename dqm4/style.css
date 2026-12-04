@@ -1821,3 +1821,5 @@ h2,.plan-title{font-size:17px;line-height:1.5;margin:0 0 14px;color:#173c50}.car
 .monster-resistances [hidden]{display:none!important}
 
 .resistance-table caption{font-weight:600;text-align:left;padding:8px 0}
+
+.recommend-notice{padding:14px;border-radius:12px;background:#eef6fa;color:#23485b;margin-bottom:16px}.recommend-member-skills{margin-top:8px;line-height:2}.recommendation-card .route{line-height:1.8}
