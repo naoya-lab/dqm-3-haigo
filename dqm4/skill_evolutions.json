@@ -1,0 +1,975 @@
+{
+  "game": "DQM4",
+  "checkedAt": "2026-12-04",
+  "status": "攻略サイトで確認した進化条件。資料間で名称や条件が異なるものは現行名称を優先し未確認の追加経路は登録しません。",
+  "routes": [
+    {
+      "result": "火の極意",
+      "required": [
+        {
+          "skill": "火の心",
+          "points": 100
+        }
+      ],
+      "type": "進化",
+      "sourceUrl": "https://gamewith.jp/monsters4/563438",
+      "note": "配合時に各スキルの割り振り済みSPを判定。同じスキルは両親分を合算できます。進化先を引き継ぎ候補から選択してください。"
+    },
+    {
+      "result": "水の極意",
+      "required": [
+        {
+          "skill": "水の心",
+          "points": 100
+        }
+      ],
+      "type": "進化",
+      "sourceUrl": "https://gamewith.jp/monsters4/563438",
+      "note": "配合時に各スキルの割り振り済みSPを判定。同じスキルは両親分を合算できます。進化先を引き継ぎ候補から選択してください。"
+    },
+    {
+      "result": "風の極意",
+      "required": [
+        {
+          "skill": "風の心",
+          "points": 100
+        }
+      ],
+      "type": "進化",
+      "sourceUrl": "https://gamewith.jp/monsters4/563438",
+      "note": "配合時に各スキルの割り振り済みSPを判定。同じスキルは両親分を合算できます。進化先を引き継ぎ候補から選択してください。"
+    },
+    {
+      "result": "地の極意",
+      "required": [
+        {
+          "skill": "地の心",
+          "points": 100
+        }
+      ],
+      "type": "進化",
+      "sourceUrl": "https://gamewith.jp/monsters4/563438",
+      "note": "配合時に各スキルの割り振り済みSPを判定。同じスキルは両親分を合算できます。進化先を引き継ぎ候補から選択してください。"
+    },
+    {
+      "result": "爆発の極意",
+      "required": [
+        {
+          "skill": "爆発の心",
+          "points": 100
+        }
+      ],
+      "type": "進化",
+      "sourceUrl": "https://gamewith.jp/monsters4/563438",
+      "note": "配合時に各スキルの割り振り済みSPを判定。同じスキルは両親分を合算できます。進化先を引き継ぎ候補から選択してください。"
+    },
+    {
+      "result": "氷結の極意",
+      "required": [
+        {
+          "skill": "氷結の心",
+          "points": 100
+        }
+      ],
+      "type": "進化",
+      "sourceUrl": "https://gamewith.jp/monsters4/563438",
+      "note": "配合時に各スキルの割り振り済みSPを判定。同じスキルは両親分を合算できます。進化先を引き継ぎ候補から選択してください。"
+    },
+    {
+      "result": "電撃の極意",
+      "required": [
+        {
+          "skill": "電撃の心",
+          "points": 100
+        }
+      ],
+      "type": "進化",
+      "sourceUrl": "https://gamewith.jp/monsters4/563438",
+      "note": "配合時に各スキルの割り振り済みSPを判定。同じスキルは両親分を合算できます。進化先を引き継ぎ候補から選択してください。"
+    },
+    {
+      "result": "光の極意",
+      "required": [
+        {
+          "skill": "光の心",
+          "points": 100
+        }
+      ],
+      "type": "進化",
+      "sourceUrl": "https://gamewith.jp/monsters4/563438",
+      "note": "配合時に各スキルの割り振り済みSPを判定。同じスキルは両親分を合算できます。進化先を引き継ぎ候補から選択してください。"
+    },
+    {
+      "result": "闇の極意",
+      "required": [
+        {
+          "skill": "闇の心",
+          "points": 100
+        }
+      ],
+      "type": "進化",
+      "sourceUrl": "https://gamewith.jp/monsters4/563438",
+      "note": "配合時に各スキルの割り振り済みSPを判定。同じスキルは両親分を合算できます。進化先を引き継ぎ候補から選択してください。"
+    },
+    {
+      "result": "獄炎",
+      "required": [
+        {
+          "skill": "火炎",
+          "points": 100
+        }
+      ],
+      "type": "進化",
+      "sourceUrl": "https://gamewith.jp/monsters4/563438",
+      "note": "配合時に各スキルの割り振り済みSPを判定。同じスキルは両親分を合算できます。進化先を引き継ぎ候補から選択してください。"
+    },
+    {
+      "result": "氷獄",
+      "required": [
+        {
+          "skill": "吹雪",
+          "points": 100
+        }
+      ],
+      "type": "進化",
+      "sourceUrl": "https://gamewith.jp/monsters4/563438",
+      "note": "配合時に各スキルの割り振り済みSPを判定。同じスキルは両親分を合算できます。進化先を引き継ぎ候補から選択してください。"
+    },
+    {
+      "result": "ブレスマスター",
+      "required": [
+        {
+          "skill": "息吹",
+          "points": 100
+        }
+      ],
+      "type": "進化",
+      "sourceUrl": "https://gamewith.jp/monsters4/563438",
+      "note": "配合時に各スキルの割り振り済みSPを判定。同じスキルは両親分を合算できます。進化先を引き継ぎ候補から選択してください。"
+    },
+    {
+      "result": "HPアップ2",
+      "required": [
+        {
+          "skill": "HPアップ1",
+          "points": 100
+        }
+      ],
+      "type": "進化",
+      "sourceUrl": "https://gamerch.com/monsters4/1038645",
+      "note": "配合時に各スキルの割り振り済みSPを判定。同じスキルは両親分を合算できます。進化先を引き継ぎ候補から選択してください。"
+    },
+    {
+      "result": "HPアップ3",
+      "required": [
+        {
+          "skill": "HPアップ2",
+          "points": 200
+        }
+      ],
+      "type": "進化",
+      "sourceUrl": "https://gamerch.com/monsters4/1038645",
+      "note": "配合時に各スキルの割り振り済みSPを判定。同じスキルは両親分を合算できます。進化先を引き継ぎ候補から選択してください。"
+    },
+    {
+      "result": "HPアップ4",
+      "required": [
+        {
+          "skill": "HPアップ3",
+          "points": 200
+        }
+      ],
+      "type": "進化",
+      "sourceUrl": "https://gamerch.com/monsters4/1038645",
+      "note": "配合時に各スキルの割り振り済みSPを判定。同じスキルは両親分を合算できます。進化先を引き継ぎ候補から選択してください。"
+    },
+    {
+      "result": "MPアップ2",
+      "required": [
+        {
+          "skill": "MPアップ1",
+          "points": 100
+        }
+      ],
+      "type": "進化",
+      "sourceUrl": "https://gamerch.com/monsters4/1038645",
+      "note": "配合時に各スキルの割り振り済みSPを判定。同じスキルは両親分を合算できます。進化先を引き継ぎ候補から選択してください。"
+    },
+    {
+      "result": "MPアップ3",
+      "required": [
+        {
+          "skill": "MPアップ2",
+          "points": 200
+        }
+      ],
+      "type": "進化",
+      "sourceUrl": "https://gamerch.com/monsters4/1038645",
+      "note": "配合時に各スキルの割り振り済みSPを判定。同じスキルは両親分を合算できます。進化先を引き継ぎ候補から選択してください。"
+    },
+    {
+      "result": "MPアップ4",
+      "required": [
+        {
+          "skill": "MPアップ3",
+          "points": 200
+        }
+      ],
+      "type": "進化",
+      "sourceUrl": "https://gamerch.com/monsters4/1038645",
+      "note": "配合時に各スキルの割り振り済みSPを判定。同じスキルは両親分を合算できます。進化先を引き継ぎ候補から選択してください。"
+    },
+    {
+      "result": "攻撃力アップ2",
+      "required": [
+        {
+          "skill": "攻撃力アップ1",
+          "points": 85
+        }
+      ],
+      "type": "進化",
+      "sourceUrl": "https://gamerch.com/monsters4/1038645",
+      "note": "配合時に各スキルの割り振り済みSPを判定。同じスキルは両親分を合算できます。進化先を引き継ぎ候補から選択してください。"
+    },
+    {
+      "result": "攻撃力アップ3",
+      "required": [
+        {
+          "skill": "攻撃力アップ2",
+          "points": 200
+        }
+      ],
+      "type": "進化",
+      "sourceUrl": "https://gamerch.com/monsters4/1038645",
+      "note": "配合時に各スキルの割り振り済みSPを判定。同じスキルは両親分を合算できます。進化先を引き継ぎ候補から選択してください。"
+    },
+    {
+      "result": "攻撃力アップ4",
+      "required": [
+        {
+          "skill": "攻撃力アップ3",
+          "points": 200
+        }
+      ],
+      "type": "進化",
+      "sourceUrl": "https://gamerch.com/monsters4/1038645",
+      "note": "配合時に各スキルの割り振り済みSPを判定。同じスキルは両親分を合算できます。進化先を引き継ぎ候補から選択してください。"
+    },
+    {
+      "result": "守備力アップ2",
+      "required": [
+        {
+          "skill": "守備力アップ1",
+          "points": 85
+        }
+      ],
+      "type": "進化",
+      "sourceUrl": "https://gamerch.com/monsters4/1038645",
+      "note": "配合時に各スキルの割り振り済みSPを判定。同じスキルは両親分を合算できます。進化先を引き継ぎ候補から選択してください。"
+    },
+    {
+      "result": "守備力アップ3",
+      "required": [
+        {
+          "skill": "守備力アップ2",
+          "points": 200
+        }
+      ],
+      "type": "進化",
+      "sourceUrl": "https://gamerch.com/monsters4/1038645",
+      "note": "配合時に各スキルの割り振り済みSPを判定。同じスキルは両親分を合算できます。進化先を引き継ぎ候補から選択してください。"
+    },
+    {
+      "result": "守備力アップ4",
+      "required": [
+        {
+          "skill": "守備力アップ3",
+          "points": 200
+        }
+      ],
+      "type": "進化",
+      "sourceUrl": "https://gamerch.com/monsters4/1038645",
+      "note": "配合時に各スキルの割り振り済みSPを判定。同じスキルは両親分を合算できます。進化先を引き継ぎ候補から選択してください。"
+    },
+    {
+      "result": "すばやさアップ2",
+      "required": [
+        {
+          "skill": "すばやさアップ1",
+          "points": 85
+        }
+      ],
+      "type": "進化",
+      "sourceUrl": "https://gamerch.com/monsters4/1038645",
+      "note": "配合時に各スキルの割り振り済みSPを判定。同じスキルは両親分を合算できます。進化先を引き継ぎ候補から選択してください。"
+    },
+    {
+      "result": "すばやさアップ3",
+      "required": [
+        {
+          "skill": "すばやさアップ2",
+          "points": 200
+        }
+      ],
+      "type": "進化",
+      "sourceUrl": "https://gamerch.com/monsters4/1038645",
+      "note": "配合時に各スキルの割り振り済みSPを判定。同じスキルは両親分を合算できます。進化先を引き継ぎ候補から選択してください。"
+    },
+    {
+      "result": "すばやさアップ4",
+      "required": [
+        {
+          "skill": "すばやさアップ3",
+          "points": 200
+        }
+      ],
+      "type": "進化",
+      "sourceUrl": "https://gamerch.com/monsters4/1038645",
+      "note": "配合時に各スキルの割り振り済みSPを判定。同じスキルは両親分を合算できます。進化先を引き継ぎ候補から選択してください。"
+    },
+    {
+      "result": "かしこさアップ2",
+      "required": [
+        {
+          "skill": "かしこさアップ1",
+          "points": 85
+        }
+      ],
+      "type": "進化",
+      "sourceUrl": "https://gamerch.com/monsters4/1038645",
+      "note": "配合時に各スキルの割り振り済みSPを判定。同じスキルは両親分を合算できます。進化先を引き継ぎ候補から選択してください。"
+    },
+    {
+      "result": "かしこさアップ3",
+      "required": [
+        {
+          "skill": "かしこさアップ2",
+          "points": 200
+        }
+      ],
+      "type": "進化",
+      "sourceUrl": "https://gamerch.com/monsters4/1038645",
+      "note": "配合時に各スキルの割り振り済みSPを判定。同じスキルは両親分を合算できます。進化先を引き継ぎ候補から選択してください。"
+    },
+    {
+      "result": "かしこさアップ4",
+      "required": [
+        {
+          "skill": "かしこさアップ3",
+          "points": 200
+        }
+      ],
+      "type": "進化",
+      "sourceUrl": "https://gamerch.com/monsters4/1038645",
+      "note": "配合時に各スキルの割り振り済みSPを判定。同じスキルは両親分を合算できます。進化先を引き継ぎ候補から選択してください。"
+    },
+    {
+      "result": "氷炎の剣技",
+      "required": [
+        {
+          "skill": "レッドソード",
+          "points": 120
+        },
+        {
+          "skill": "ブルーソード",
+          "points": 120
+        }
+      ],
+      "type": "組み合わせ進化",
+      "sourceUrl": "https://gamewith.jp/monsters4/563440",
+      "note": "配合時に各スキルの割り振り済みSPを判定。同じスキルは両親分を合算できます。進化先を引き継ぎ候補から選択してください。"
+    },
+    {
+      "result": "風炎の剣技",
+      "required": [
+        {
+          "skill": "レッドソード",
+          "points": 120
+        },
+        {
+          "skill": "グリーンソード",
+          "points": 120
+        }
+      ],
+      "type": "組み合わせ進化",
+      "sourceUrl": "https://gamewith.jp/monsters4/576407",
+      "note": "配合時に各スキルの割り振り済みSPを判定。同じスキルは両親分を合算できます。進化先を引き継ぎ候補から選択してください。"
+    },
+    {
+      "result": "風雷の剣技",
+      "required": [
+        {
+          "skill": "イエローソード",
+          "points": 120
+        },
+        {
+          "skill": "グリーンソード",
+          "points": 120
+        }
+      ],
+      "type": "組み合わせ進化",
+      "sourceUrl": "https://gamewith.jp/monsters4/576405",
+      "note": "配合時に各スキルの割り振り済みSPを判定。同じスキルは両親分を合算できます。進化先を引き継ぎ候補から選択してください。"
+    },
+    {
+      "result": "爆氷の剣技",
+      "required": [
+        {
+          "skill": "イエローソード",
+          "points": 120
+        },
+        {
+          "skill": "ブルーソード",
+          "points": 120
+        }
+      ],
+      "type": "組み合わせ進化",
+      "sourceUrl": "https://gamewith.jp/monsters4/563438",
+      "note": "配合時に各スキルの割り振り済みSPを判定。同じスキルは両親分を合算できます。進化先を引き継ぎ候補から選択してください。"
+    },
+    {
+      "result": "闇の爆炎SP",
+      "required": [
+        {
+          "skill": "火の極意",
+          "points": 150
+        },
+        {
+          "skill": "地の極意",
+          "points": 150
+        }
+      ],
+      "type": "組み合わせ進化",
+      "sourceUrl": "https://gamewith.jp/monsters4/576413",
+      "note": "配合時に各スキルの割り振り済みSPを判定。同じスキルは両親分を合算できます。進化先を引き継ぎ候補から選択してください。"
+    },
+    {
+      "result": "闇の爆炎SP",
+      "required": [
+        {
+          "skill": "火の極意",
+          "points": 150
+        },
+        {
+          "skill": "爆発の極意",
+          "points": 150
+        }
+      ],
+      "type": "組み合わせ進化",
+      "sourceUrl": "https://gamewith.jp/monsters4/576413",
+      "note": "配合時に各スキルの割り振り済みSPを判定。同じスキルは両親分を合算できます。進化先を引き継ぎ候補から選択してください。"
+    },
+    {
+      "result": "闇の爆炎SP",
+      "required": [
+        {
+          "skill": "火の極意",
+          "points": 150
+        },
+        {
+          "skill": "闇の極意",
+          "points": 150
+        }
+      ],
+      "type": "組み合わせ進化",
+      "sourceUrl": "https://gamewith.jp/monsters4/576413",
+      "note": "配合時に各スキルの割り振り済みSPを判定。同じスキルは両親分を合算できます。進化先を引き継ぎ候補から選択してください。"
+    },
+    {
+      "result": "闇の爆炎SP",
+      "required": [
+        {
+          "skill": "地の極意",
+          "points": 150
+        },
+        {
+          "skill": "爆発の極意",
+          "points": 150
+        }
+      ],
+      "type": "組み合わせ進化",
+      "sourceUrl": "https://gamewith.jp/monsters4/576413",
+      "note": "配合時に各スキルの割り振り済みSPを判定。同じスキルは両親分を合算できます。進化先を引き継ぎ候補から選択してください。"
+    },
+    {
+      "result": "闇の爆炎SP",
+      "required": [
+        {
+          "skill": "地の極意",
+          "points": 150
+        },
+        {
+          "skill": "闇の極意",
+          "points": 150
+        }
+      ],
+      "type": "組み合わせ進化",
+      "sourceUrl": "https://gamewith.jp/monsters4/576413",
+      "note": "配合時に各スキルの割り振り済みSPを判定。同じスキルは両親分を合算できます。進化先を引き継ぎ候補から選択してください。"
+    },
+    {
+      "result": "闇の爆炎SP",
+      "required": [
+        {
+          "skill": "爆発の極意",
+          "points": 150
+        },
+        {
+          "skill": "闇の極意",
+          "points": 150
+        }
+      ],
+      "type": "組み合わせ進化",
+      "sourceUrl": "https://gamewith.jp/monsters4/576413",
+      "note": "配合時に各スキルの割り振り済みSPを判定。同じスキルは両親分を合算できます。進化先を引き継ぎ候補から選択してください。"
+    },
+    {
+      "result": "聖なる吹雪SP",
+      "required": [
+        {
+          "skill": "水の極意",
+          "points": 150
+        },
+        {
+          "skill": "氷結の極意",
+          "points": 150
+        }
+      ],
+      "type": "組み合わせ進化",
+      "sourceUrl": "https://gamewith.jp/monsters4/576413",
+      "note": "配合時に各スキルの割り振り済みSPを判定。同じスキルは両親分を合算できます。進化先を引き継ぎ候補から選択してください。"
+    },
+    {
+      "result": "聖なる吹雪SP",
+      "required": [
+        {
+          "skill": "水の極意",
+          "points": 150
+        },
+        {
+          "skill": "風の極意",
+          "points": 150
+        }
+      ],
+      "type": "組み合わせ進化",
+      "sourceUrl": "https://gamewith.jp/monsters4/576413",
+      "note": "配合時に各スキルの割り振り済みSPを判定。同じスキルは両親分を合算できます。進化先を引き継ぎ候補から選択してください。"
+    },
+    {
+      "result": "聖なる吹雪SP",
+      "required": [
+        {
+          "skill": "水の極意",
+          "points": 150
+        },
+        {
+          "skill": "電撃の極意",
+          "points": 150
+        }
+      ],
+      "type": "組み合わせ進化",
+      "sourceUrl": "https://gamewith.jp/monsters4/576413",
+      "note": "配合時に各スキルの割り振り済みSPを判定。同じスキルは両親分を合算できます。進化先を引き継ぎ候補から選択してください。"
+    },
+    {
+      "result": "聖なる吹雪SP",
+      "required": [
+        {
+          "skill": "水の極意",
+          "points": 150
+        },
+        {
+          "skill": "光の極意",
+          "points": 150
+        }
+      ],
+      "type": "組み合わせ進化",
+      "sourceUrl": "https://gamewith.jp/monsters4/576413",
+      "note": "配合時に各スキルの割り振り済みSPを判定。同じスキルは両親分を合算できます。進化先を引き継ぎ候補から選択してください。"
+    },
+    {
+      "result": "聖なる吹雪SP",
+      "required": [
+        {
+          "skill": "氷結の極意",
+          "points": 150
+        },
+        {
+          "skill": "風の極意",
+          "points": 150
+        }
+      ],
+      "type": "組み合わせ進化",
+      "sourceUrl": "https://gamewith.jp/monsters4/576413",
+      "note": "配合時に各スキルの割り振り済みSPを判定。同じスキルは両親分を合算できます。進化先を引き継ぎ候補から選択してください。"
+    },
+    {
+      "result": "聖なる吹雪SP",
+      "required": [
+        {
+          "skill": "氷結の極意",
+          "points": 150
+        },
+        {
+          "skill": "電撃の極意",
+          "points": 150
+        }
+      ],
+      "type": "組み合わせ進化",
+      "sourceUrl": "https://gamewith.jp/monsters4/576413",
+      "note": "配合時に各スキルの割り振り済みSPを判定。同じスキルは両親分を合算できます。進化先を引き継ぎ候補から選択してください。"
+    },
+    {
+      "result": "聖なる吹雪SP",
+      "required": [
+        {
+          "skill": "氷結の極意",
+          "points": 150
+        },
+        {
+          "skill": "光の極意",
+          "points": 150
+        }
+      ],
+      "type": "組み合わせ進化",
+      "sourceUrl": "https://gamewith.jp/monsters4/576413",
+      "note": "配合時に各スキルの割り振り済みSPを判定。同じスキルは両親分を合算できます。進化先を引き継ぎ候補から選択してください。"
+    },
+    {
+      "result": "聖なる吹雪SP",
+      "required": [
+        {
+          "skill": "風の極意",
+          "points": 150
+        },
+        {
+          "skill": "電撃の極意",
+          "points": 150
+        }
+      ],
+      "type": "組み合わせ進化",
+      "sourceUrl": "https://gamewith.jp/monsters4/576413",
+      "note": "配合時に各スキルの割り振り済みSPを判定。同じスキルは両親分を合算できます。進化先を引き継ぎ候補から選択してください。"
+    },
+    {
+      "result": "聖なる吹雪SP",
+      "required": [
+        {
+          "skill": "風の極意",
+          "points": 150
+        },
+        {
+          "skill": "光の極意",
+          "points": 150
+        }
+      ],
+      "type": "組み合わせ進化",
+      "sourceUrl": "https://gamewith.jp/monsters4/576413",
+      "note": "配合時に各スキルの割り振り済みSPを判定。同じスキルは両親分を合算できます。進化先を引き継ぎ候補から選択してください。"
+    },
+    {
+      "result": "聖なる吹雪SP",
+      "required": [
+        {
+          "skill": "電撃の極意",
+          "points": 150
+        },
+        {
+          "skill": "光の極意",
+          "points": 150
+        }
+      ],
+      "type": "組み合わせ進化",
+      "sourceUrl": "https://gamewith.jp/monsters4/576413",
+      "note": "配合時に各スキルの割り振り済みSPを判定。同じスキルは両親分を合算できます。進化先を引き継ぎ候補から選択してください。"
+    },
+    {
+      "result": "けんごうSP",
+      "required": [
+        {
+          "skill": "風炎の剣技",
+          "points": 200
+        },
+        {
+          "skill": "風雷の剣技",
+          "points": 200
+        }
+      ],
+      "type": "組み合わせ進化",
+      "sourceUrl": "https://game8.jp/dqm4/839540",
+      "note": "配合時に各スキルの割り振り済みSPを判定。同じスキルは両親分を合算できます。進化先を引き継ぎ候補から選択してください。"
+    },
+    {
+      "result": "けんごうSP",
+      "required": [
+        {
+          "skill": "風炎の剣技",
+          "points": 200
+        },
+        {
+          "skill": "爆氷の剣技",
+          "points": 200
+        }
+      ],
+      "type": "組み合わせ進化",
+      "sourceUrl": "https://game8.jp/dqm4/839540",
+      "note": "配合時に各スキルの割り振り済みSPを判定。同じスキルは両親分を合算できます。進化先を引き継ぎ候補から選択してください。"
+    },
+    {
+      "result": "けんごうSP",
+      "required": [
+        {
+          "skill": "風炎の剣技",
+          "points": 200
+        },
+        {
+          "skill": "氷炎の剣技",
+          "points": 200
+        }
+      ],
+      "type": "組み合わせ進化",
+      "sourceUrl": "https://game8.jp/dqm4/839540",
+      "note": "配合時に各スキルの割り振り済みSPを判定。同じスキルは両親分を合算できます。進化先を引き継ぎ候補から選択してください。"
+    },
+    {
+      "result": "けんごうSP",
+      "required": [
+        {
+          "skill": "風雷の剣技",
+          "points": 200
+        },
+        {
+          "skill": "爆氷の剣技",
+          "points": 200
+        }
+      ],
+      "type": "組み合わせ進化",
+      "sourceUrl": "https://game8.jp/dqm4/839540",
+      "note": "配合時に各スキルの割り振り済みSPを判定。同じスキルは両親分を合算できます。進化先を引き継ぎ候補から選択してください。"
+    },
+    {
+      "result": "けんごうSP",
+      "required": [
+        {
+          "skill": "風雷の剣技",
+          "points": 200
+        },
+        {
+          "skill": "氷炎の剣技",
+          "points": 200
+        }
+      ],
+      "type": "組み合わせ進化",
+      "sourceUrl": "https://game8.jp/dqm4/839540",
+      "note": "配合時に各スキルの割り振り済みSPを判定。同じスキルは両親分を合算できます。進化先を引き継ぎ候補から選択してください。"
+    },
+    {
+      "result": "けんごうSP",
+      "required": [
+        {
+          "skill": "爆氷の剣技",
+          "points": 200
+        },
+        {
+          "skill": "氷炎の剣技",
+          "points": 200
+        }
+      ],
+      "type": "組み合わせ進化",
+      "sourceUrl": "https://game8.jp/dqm4/839540",
+      "note": "配合時に各スキルの割り振り済みSPを判定。同じスキルは両親分を合算できます。進化先を引き継ぎ候補から選択してください。"
+    },
+    {
+      "result": "グランドブレスSP",
+      "required": [
+        {
+          "skill": "獄炎",
+          "points": 200
+        },
+        {
+          "skill": "氷獄",
+          "points": 200
+        }
+      ],
+      "type": "組み合わせ進化",
+      "sourceUrl": "https://game8.jp/dqm4/839540",
+      "note": "配合時に各スキルの割り振り済みSPを判定。同じスキルは両親分を合算できます。進化先を引き継ぎ候補から選択してください。"
+    },
+    {
+      "result": "グランドブレスSP",
+      "required": [
+        {
+          "skill": "獄炎",
+          "points": 200
+        },
+        {
+          "skill": "ブレスマスター",
+          "points": 200
+        }
+      ],
+      "type": "組み合わせ進化",
+      "sourceUrl": "https://game8.jp/dqm4/839540",
+      "note": "配合時に各スキルの割り振り済みSPを判定。同じスキルは両親分を合算できます。進化先を引き継ぎ候補から選択してください。"
+    },
+    {
+      "result": "グランドブレスSP",
+      "required": [
+        {
+          "skill": "氷獄",
+          "points": 200
+        },
+        {
+          "skill": "ブレスマスター",
+          "points": 200
+        }
+      ],
+      "type": "組み合わせ進化",
+      "sourceUrl": "https://game8.jp/dqm4/839540",
+      "note": "配合時に各スキルの割り振り済みSPを判定。同じスキルは両親分を合算できます。進化先を引き継ぎ候補から選択してください。"
+    },
+    {
+      "result": "グランスペルSP",
+      "required": [
+        {
+          "skill": "闇の爆炎SP",
+          "points": 200
+        },
+        {
+          "skill": "聖なる吹雪SP",
+          "points": 200
+        }
+      ],
+      "type": "組み合わせ進化",
+      "sourceUrl": "https://gamewith.jp/monsters4/576413",
+      "note": "配合時に各スキルの割り振り済みSPを判定。同じスキルは両親分を合算できます。進化先を引き継ぎ候補から選択してください。"
+    },
+    {
+      "result": "溶岩ガードSP",
+      "required": [
+        {
+          "skill": "火ガード",
+          "points": 150
+        },
+        {
+          "skill": "地ガード",
+          "points": 150
+        }
+      ],
+      "type": "組み合わせ進化",
+      "sourceUrl": "https://game8.jp/dqm4/839540",
+      "note": "配合時に各スキルの割り振り済みSPを判定。同じスキルは両親分を合算できます。進化先を引き継ぎ候補から選択してください。"
+    },
+    {
+      "result": "流氷ガードSP",
+      "required": [
+        {
+          "skill": "氷結ガード",
+          "points": 150
+        },
+        {
+          "skill": "水ガード",
+          "points": 150
+        }
+      ],
+      "type": "組み合わせ進化",
+      "sourceUrl": "https://game8.jp/dqm4/839540",
+      "note": "配合時に各スキルの割り振り済みSPを判定。同じスキルは両親分を合算できます。進化先を引き継ぎ候補から選択してください。"
+    },
+    {
+      "result": "爆風ガードSP",
+      "required": [
+        {
+          "skill": "爆発ガード",
+          "points": 150
+        },
+        {
+          "skill": "風ガード",
+          "points": 150
+        }
+      ],
+      "type": "組み合わせ進化",
+      "sourceUrl": "https://game8.jp/dqm4/839540",
+      "note": "配合時に各スキルの割り振り済みSPを判定。同じスキルは両親分を合算できます。進化先を引き継ぎ候補から選択してください。"
+    },
+    {
+      "result": "白黒ガードSP",
+      "required": [
+        {
+          "skill": "光ガード",
+          "points": 150
+        },
+        {
+          "skill": "闇ガード",
+          "points": 150
+        }
+      ],
+      "type": "組み合わせ進化",
+      "sourceUrl": "https://game8.jp/dqm4/839540",
+      "note": "配合時に各スキルの割り振り済みSPを判定。同じスキルは両親分を合算できます。進化先を引き継ぎ候補から選択してください。"
+    },
+    {
+      "result": "衝撃ガードSP",
+      "required": [
+        {
+          "skill": "地ガード",
+          "points": 150
+        },
+        {
+          "skill": "爆発ガード",
+          "points": 150
+        }
+      ],
+      "type": "組み合わせ進化",
+      "sourceUrl": "https://game8.jp/dqm4/839540",
+      "note": "配合時に各スキルの割り振り済みSPを判定。同じスキルは両親分を合算できます。進化先を引き継ぎ候補から選択してください。"
+    },
+    {
+      "result": "稲妻ガードSP",
+      "required": [
+        {
+          "skill": "電撃ガード",
+          "points": 150
+        },
+        {
+          "skill": "光ガード",
+          "points": 150
+        }
+      ],
+      "type": "組み合わせ進化",
+      "sourceUrl": "https://game8.jp/dqm4/839540",
+      "note": "配合時に各スキルの割り振り済みSPを判定。同じスキルは両親分を合算できます。進化先を引き継ぎ候補から選択してください。"
+    },
+    {
+      "result": "超回復SP",
+      "required": [
+        {
+          "skill": "HP回復",
+          "points": 120
+        },
+        {
+          "skill": "全体回復",
+          "points": 120
+        }
+      ],
+      "type": "組み合わせ進化",
+      "sourceUrl": "https://game8.jp/dqm4/839540",
+      "note": "配合時に各スキルの割り振り済みSPを判定。同じスキルは両親分を合算できます。進化先を引き継ぎ候補から選択してください。"
+    },
+    {
+      "result": "超回復SP",
+      "required": [
+        {
+          "skill": "異常回復",
+          "points": 120
+        },
+        {
+          "skill": "全体回復",
+          "points": 120
+        }
+      ],
+      "type": "組み合わせ進化",
+      "sourceUrl": "https://game8.jp/dqm4/839540",
+      "note": "配合時に各スキルの割り振り済みSPを判定。同じスキルは両親分を合算できます。進化先を引き継ぎ候補から選択してください。"
+    }
+  ]
+}

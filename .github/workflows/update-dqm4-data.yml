@@ -36,6 +36,7 @@ jobs:
           node dqm4/scripts/test_recipe_conditions.cjs
           node dqm4/scripts/test_material_ranks.cjs
           node dqm4/scripts/test_plus_recipes.cjs
+          node dqm4/scripts/test_skill_evolutions.cjs
           python dqm4/scripts/test_details.py
       - name: Commit updated DQM4 databases
         run: |

@@ -1803,3 +1803,5 @@ h2,.plan-title{font-size:17px;line-height:1.5;margin:0 0 14px;color:#173c50}.car
 .plan-family-badge{display:inline-block;flex-shrink:0;background:#e8f2f8;color:#28536b;border:1px solid #c8deea;font-size:12px;font-weight:600;line-height:1.5;padding:3px 7px}.material-progress-row label:has(.plan-family-badge){flex-wrap:wrap}
 
 .recipe-plus-condition{background:#fff0f3;border-left-color:#bd4265;color:#783249}.recipe-plus-condition .small{color:#783249}
+
+.skillroute{background:#f0f7fa;border:1px solid #d4e5ec;border-radius:10px;padding:12px;margin:9px 0;line-height:2}.skillroute strong{color:#075c70;white-space:nowrap}.skillroute .rtype{background:#d9edef;color:#075c70}.skillroute .skillnote{line-height:1.7;margin-top:8px;color:#426273}

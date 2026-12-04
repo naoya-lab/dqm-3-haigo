@@ -75,7 +75,8 @@ function skillRecipesFor(name){
         }
 
         recipes.push({
-          type:'\u9032\u5316',
+          type:evo.type||'上位進化',
+          sourceUrl:evo.sourceUrl||'',
           parents:(evo.required||[])
             .map(
               req=>
@@ -116,7 +117,8 @@ function skillUsesFor(name){
           )
         ){
           uses.push({
-            type:'\u9032\u5316',
+            type:evo.type||'上位進化',
+          sourceUrl:evo.sourceUrl||'',
             parents:required.map(
               req=>
                 `${req.skill} ${req.points}P`
@@ -178,6 +180,7 @@ function skillRoute(route){
           `
           : ''
       }
+      ${route.sourceUrl?sourceLink(route.sourceUrl):''}
     </div>
   `;
 }
@@ -380,27 +383,28 @@ function skillCard(name){
         </div>
       </div>
 
+      ${skill?.dataStatus==='evolutionConditionsOnly'?'<p class="small">進化条件を先行登録しています。習得特技・効果の詳細は確認待ちです。</p>':''}
       <h2>覚える特技・効果</h2><div class="small">技・効果は必要SPで習得します。特性の習得Lvはモンスター詳細に表示します。</div>
       ${abilityTable(skill)}
 
-      <h2>\u3053\u306e\u30b9\u30ad\u30eb\u306e\u4f5c\u308a\u65b9</h2>
+      <h2>このスキルの作り方・進化条件</h2>
       ${
         recipes.length
           ? recipes.map(skillRoute).join('')
           : `
             <div class="small">
-              \u4f5c\u6210\u6761\u4ef6\u306a\u3057\uff0f\u672a\u767b\u9332
+              配合での進化条件は未登録です。
             </div>
           `
       }
 
-      <h2>\u3053\u306e\u30b9\u30ad\u30eb\u304b\u3089\u4f5c\u308c\u308b\u3082\u306e</h2>
+      <h2>このスキルから作れる上位スキル</h2>
       ${
         uses.length
           ? uses.map(skillRoute).join('')
           : `
             <div class="small">
-              \u4e0a\u4f4d\u30b9\u30ad\u30eb\u306a\u3057\uff0f\u672a\u767b\u9332
+              上位進化の登録はありません。
             </div>
           `
       }
@@ -441,7 +445,7 @@ function renderSkills(){
         !term
         ||
         norm(
-          `${name} ${abilityText} ${holderText} ${description}`
+          `${name} ${abilityText} ${holderText} ${description} ${skillRecipesFor(name).concat(skillUsesFor(name)).map(route=>[...route.parents,route.result].join(" ")).join(" ")}`
         ).includes(term)
       );
     })
