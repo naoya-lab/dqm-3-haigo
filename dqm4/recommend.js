@@ -24,7 +24,7 @@ function renderCuratedRecommendations(){
 
 const OPT_ROLES={attack:'攻撃',heal:'回復',tank:'みがわり',control:'妨害・補助'};
 const OPT_COMPONENTS={stats:'基礎能力',traits:'特性',actions:'行動回数',resistance:'耐性',theme:'テーマ適性',skills:'スキル'};
-let optimizerLastKey='',optimizerLastResult=null;
+let optimizerLastKey='',optimizerLastResult=null,optimizerLastDB=null,optimizerLastSkills=null;
 function optimizerConfig(){
   const target=recommendTarget.value,stageCap={early:'D',mid:'B',late:'S',postgame:'X',pvp:'X'}[target]||'X';
   const chosen=document.getElementById('optimizerRank').value;
@@ -41,8 +41,9 @@ function optimizerMemberHtml(member){
     <details><summary>耐性と出典</summary><p class="small">${member.knownResistance?Object.entries(member.resistances).map(([name,value])=>`${esc(name)} ${value}`).join(' ／ '):'耐性データ未確認。耐性の評価点は加算していません。'}</p>${sourceLink(member.sourceUrl)}</details></div>`;
 }
 function renderOptimizer(){
+  if(!DB.monsters.length||!SKILL_DB.skills.length){statusEl.textContent='自動編成データを読み込み中';results.innerHTML='<div class="empty">データの読み込み後に自動で計算します。</div>';return;}
   const config=optimizerConfig(),key=JSON.stringify(config);
-  if(key!==optimizerLastKey||!optimizerLastResult){optimizerLastResult=DQM4Optimizer.solve({monsters:DB.monsters,skills:SKILL_DB.skills,abilities:ABILITY_DETAILS,traits:TRAIT_DETAILS,config});optimizerLastKey=key;}
+  if(key!==optimizerLastKey||!optimizerLastResult||optimizerLastDB!==DB||optimizerLastSkills!==SKILL_DB){optimizerLastResult=DQM4Optimizer.solve({monsters:DB.monsters,skills:SKILL_DB.skills,abilities:ABILITY_DETAILS,traits:TRAIT_DETAILS,config});optimizerLastKey=key;optimizerLastDB=DB;optimizerLastSkills=SKILL_DB;}
   const result=optimizerLastResult;
   statusEl.textContent=`自動編成：候補${result.eligibleCount}体から${result.teams.length}案 · ${result.examined.toLocaleString()}組を評価`;
   const title='<div class="recommend-notice"><strong>条件に合う編成を数値と特性から計算</strong><p>登録データとアプリ独自の評価点で比較した上位候補です。探索した範囲での最良案であり、全組み合わせでの最適性や勝率は保証しません。</p><p class="small">基礎上限値・指定Lvまでの特性・サイズ別耐性・確認済みスキル表を使用。同じモンスターは1編成に1体、合計4枠。入手済み印はサイズやレベルの所持確認を意味しません。</p></div>';
