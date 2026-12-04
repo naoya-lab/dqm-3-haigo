@@ -12,8 +12,8 @@ for(const t of db.teams){
  const large=t.members.filter(m=>m.size==='L').length;assert(ctx.recommendationMatches(t,'all','all',['SSSS','LSS','LL'][large]));
  for(const stage of ['early','mid','late','postgame','pvp'])assert.equal(ctx.recommendationMatches(t,stage,'all','all'),t.stage===stage);
 }
-ctx.renderRecommendations();assert(ctx.statusEl.textContent.includes('9件'));assert.equal((ctx.results.innerHTML.match(/recommendation-card/g)||[]).length,9);
-ctx.recommendTarget.value='pvp';ctx.renderRecommendations();assert(ctx.results.innerHTML.includes('Lダークドレアム'));assert(!ctx.results.innerHTML.includes('Lゾーマ'));
-ctx.recommendFormation.value='LL';ctx.renderRecommendations();assert(ctx.results.innerHTML.includes('この条件の編成は未登録'));
+ctx.renderCuratedRecommendations();assert(ctx.statusEl.textContent.includes('9件'));assert.equal((ctx.results.innerHTML.match(/recommendation-card/g)||[]).length,9);
+ctx.recommendTarget.value='pvp';ctx.renderCuratedRecommendations();assert(ctx.results.innerHTML.includes('Lダークドレアム'));assert(!ctx.results.innerHTML.includes('Lゾーマ'));
+ctx.recommendFormation.value='LL';ctx.renderCuratedRecommendations();assert(ctx.results.innerHTML.includes('この条件の編成は未登録'));
 const unsafe={...db.teams[0],title:'<script>bad</script>'};assert(ctx.recommendationCard(unsafe).includes('&lt;script>'));
 console.log('PASS 9 sourced teams, names/skills, 4-slot limits, stage/strategy/size filters, no-result state and escaping');
