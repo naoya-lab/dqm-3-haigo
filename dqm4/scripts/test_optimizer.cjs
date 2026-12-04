@@ -21,3 +21,11 @@ assert(improved.candidates.find(m=>m.name===chosen.name&&m.role==='attack'&&m.si
 for(const target of Object.keys(engine.themes)){const out=engine.solve({...base,config:{...config,target,strategy:['sleep','confusion','paralysis','death','debuff','poison','stun','blind','seal'].includes(target)?'control':'power',formation:'LSS'}});assert(out.teams.length,'supported theme '+target);assert(out.teams.every(t=>t.members.some(m=>m.affinity>0)),target);}
 const counter=engine.skillFeatures([{name:'追撃',abilities:[{name:'眠り追撃',points:10}]}],{'眠り追撃':{description:'ねむり状態の敵に大ダメージを与える。'}},{});assert(!counter[0].targets.sleep);
 console.log('PASS optimizer: all 19 themes, sizes, owned/rank/Lv limits, four slots, distinct species, role coverage, verified skills, missing data and numeric scoring');
+// A quick tab switch before fetch completion must not cache an empty solution.
+const fields={optimizerRank:{value:'X'},optimizerLevel:{value:'100'},optimizerDanger:{value:''},optimizerOwned:{checked:false}};
+Object.assign(context,{DB:{monsters:[]},SKILL_DB:{skills:[]},ABILITY_DETAILS:base.abilities,TRAIT_DETAILS:base.traits,acquiredMonsters:new Set(),document:{getElementById:id=>fields[id]},recommendTarget:{value:'all'},recommendStrategy:{value:'all'},recommendFormation:{value:'all'},statusEl:{},results:{},esc:x=>String(x),monsterButton:x=>x,skillButton:x=>x,sourceLink:()=>'',traitDetail:()=>null});
+vm.runInContext(fs.readFileSync(path.join(root,'recommend.js'),'utf8'),context);
+context.renderOptimizer();assert(context.statusEl.textContent.includes('読み込み中'));
+context.DB={monsters:base.monsters};context.SKILL_DB={skills:base.skills};context.renderOptimizer();assert(context.statusEl.textContent.includes('3案'));
+context.DB={monsters:base.monsters.filter(m=>m.rank==='G')};context.renderOptimizer();assert(context.statusEl.textContent.includes('候補'+context.DB.monsters.length+'体'));
+console.log('PASS initial empty load, fetch completion and changed database invalidate optimizer cache');
