@@ -37,7 +37,7 @@
 
 <link
   rel="stylesheet"
-  href="./style.css?v=29"
+  href="./style.css?v=30"
 >
 
 <title>
@@ -240,6 +240,7 @@ DQM4 配合検索
     class="recommend-controls"
     hidden
   >
+    <label>編成の選び方<select id="recommendMode"><option value="auto">数値・特性から自動編成</option><option value="curated">攻略サイトの編成例</option></select></label>
     <label>
       テーマ
       <select id="recommendTarget">
@@ -298,6 +299,13 @@ DQM4 配合検索
         <option value="LL">L × 2</option>
       </select>
     </label>
+  <div id="optimizerOptions" class="optimizer-options" hidden>
+    <label>ランク上限<select id="optimizerRank"><option value="X">制限なし（Xまで）</option><option>S</option><option>A</option><option>B</option><option>C</option><option>D</option><option>E</option><option>F</option><option>G</option></select></label>
+    <label>特性の対象Lv<select id="optimizerLevel"><option value="100">Lv100まで</option><option value="60">Lv60まで</option><option value="40">Lv40まで</option><option value="20">Lv20まで</option><option value="1">Lv1のみ</option></select></label>
+    <label>警戒する相手の攻撃<select id="optimizerDanger"><option value="">耐性全体で評価</option><option>火</option><option>水</option><option>風</option><option>地</option><option>爆発</option><option>氷結</option><option>電撃</option><option>光</option><option>闇</option><option>眠り</option><option>混乱</option><option>マヒ</option><option>休み</option><option>毒</option><option>即死</option></select></label>
+    <label class="optimizer-owned"><input id="optimizerOwned" type="checkbox">入手済みのモンスターだけで組む</label>
+  </div>
+
   </div>
 
   <button
@@ -429,7 +437,7 @@ DQM4 配合検索
 
 
 <footer>
-  <div id="appVersion">DQM4 v29 · データ確認：2026年12月3日</div>
+  <div id="appVersion">DQM4 v30 · データ確認：2026年12月3日</div>
 
   モンスター名をタップすると画像検索を開きます。<br>
 
@@ -439,14 +447,15 @@ DQM4 配合検索
 </footer>
 
 
-<script src="./common.js?v=29"></script>
-<script src="./maps.js?v=29"></script>
-<script src="./monsters.js?v=29"></script>
-<script src="./skills.js?v=29"></script>
-<script src="./recommend.js?v=29"></script>
-<script src="./storage.js?v=29"></script>
-<script src="./plan.js?v=29"></script>
-<script src="./app.js?v=29"></script>
+<script src="./common.js?v=30"></script>
+<script src="./maps.js?v=30"></script>
+<script src="./monsters.js?v=30"></script>
+<script src="./skills.js?v=30"></script>
+<script src="./optimizer.js?v=30"></script>
+<script src="./recommend.js?v=30"></script>
+<script src="./storage.js?v=30"></script>
+<script src="./plan.js?v=30"></script>
+<script src="./app.js?v=30"></script>
 
 
 <style id="safe-update-style">#safe-app-update{position:relative;display:block;width:fit-content;margin:10px auto 24px;z-index:1;background:#176e78;color:#fff;border:2px solid #fff;border-radius:999px;padding:10px 14px;font:600 13px -apple-system,BlinkMacSystemFont,"Noto Sans JP",sans-serif;box-shadow:0 3px 15px #0005;cursor:pointer}#safe-update[disabled]{opacity:.7}</style>
