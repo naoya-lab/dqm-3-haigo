@@ -44,6 +44,16 @@
 DQM4 配合検索
 </title>
 
+<style id="skill-readability">
+#skillSearchControls{background:#fff;color:#172b3a;border:1px solid #c3d2dc;padding:12px;gap:10px}
+#skillSearchControls label{color:#172b3a;font-weight:600}
+#skillSearchControls select,#skillSearchControls button{background:#f5f8fa;color:#173c50;border:1px solid #9eb5c4;border-radius:8px;min-height:44px;font-size:16px}
+#skillSearchControls .skill-updated{font-size:14px}
+#results .skill-search-result>.card{background:#fff;color:#172b3a}
+#results .skill-search-result .skill-description,#results .skill-search-result .skillability{background:#f5f8fa;color:#172b3a}
+#results .skill-search-result .small,#results .skill-search-result .ability-description{color:#344b5b}
+#results .skill-search-result .skillname{color:#173c50}
+</style>
 </head>
 
 
@@ -230,7 +240,6 @@ DQM4 配合検索
     <label>分類<select id="skillSearchTag"><option value="all">すべて</option><option>火</option><option>水</option><option>風</option><option>地</option><option>爆発</option><option>氷結</option><option>電撃</option><option>光</option><option>闇</option><option>回復</option><option>蘇生</option><option>補助</option><option>状態異常</option><option>耐性</option><option>能力アップ</option><option>SP</option></select></label>
     <label class="skill-updated"><input id="skillUpdatedOnly" type="checkbox">習得表を追加・更新したもの</label>
     <button type="button" onclick="resetSkillSearch()">条件をリセット</button>
-    <div class="skill-quick-search" role="group" aria-label="よく使う検索"><button type="button" onclick="setSkillQuickSearch('ベホマズン')">ベホマズン</button><button type="button" onclick="setSkillQuickSearch('ザオリク')">ザオリク</button><button type="button" onclick="setSkillQuickSearch('みがわり')">みがわり</button><button type="button" onclick="setSkillQuickSearch('全体 回復')">全体 回復</button><button type="button" onclick="setSkillQuickSearch('攻撃力')">攻撃力</button><button type="button" onclick="setSkillQuickSearch('ガード')">ガード</button></div>
   </div>
 
   <button
