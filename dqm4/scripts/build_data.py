@@ -3,13 +3,14 @@ import json
 from pathlib import Path
 from apply_plus_recipes import apply_plus_recipes
 from apply_skill_evolutions import apply_skill_evolutions
+from enrich_skill_contents import apply_contents
 
 ROOT = Path(__file__).resolve().parents[1]
 
 
 def build():
     skill_file = ROOT / 'skills.json'
-    skill_file.write_text(json.dumps(apply_skill_evolutions(json.loads(skill_file.read_text(encoding='utf-8'))), ensure_ascii=False, indent=2) + '\n', encoding='utf-8')
+    skill_file.write_text(json.dumps(apply_skill_evolutions(apply_contents(json.loads(skill_file.read_text(encoding='utf-8')))), ensure_ascii=False, indent=2) + '\n', encoding='utf-8')
     source = json.loads((ROOT / 'monsters.source.json').read_text(encoding='utf-8'))
     assert source['game'] == 'DQM4'
     apply_plus_recipes(source)

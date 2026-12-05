@@ -20,6 +20,7 @@ function updatePlanSubtabs(){
 }
 
 function updateTabs(){
+  document.getElementById('skillSearchControls').hidden=mode!=='skill';
   document.getElementById('optimizerOptions').hidden=mode!=='recommend'||document.getElementById('recommendMode').value!=='auto';
   monsterTab.classList.toggle(
     'active',
@@ -65,8 +66,7 @@ function updateTabs(){
   }
 
   if(mode==='skill'){
-    q.placeholder=
-      '\u30b9\u30ad\u30eb\u540d\u30fb\u7279\u6280\u540d\u3092\u5165\u529b';
+    q.placeholder='例：ベホマズン、全体 回復、かいふく、モンスター名';
 
     sortRow.style.display=
       'none';
@@ -299,6 +299,8 @@ function render(){
   renderPlan();
 }
 
+for(const id of ['skillSearchScope','skillSearchTag','skillUpdatedOnly'])document.getElementById(id).addEventListener('change',render);
+
 q.addEventListener(
   'input',
   ()=>{
@@ -387,7 +389,7 @@ loadPlanPanelState();
 loadRecommendPanelState();
 
 Promise.all(['data.json','skills.json','recommendations.json','details.json','recipe_conditions.json'].map(async file=>{
-  const response=await fetch('./'+file+'?v=31',{cache:'no-store'});
+  const response=await fetch('./'+file+'?v=32',{cache:'no-store'});
   if(!response.ok)throw new Error(file);
   return response.json();
 })).then(([monsterData,skillData,recommendationData,detailData,conditionData])=>{
@@ -395,6 +397,7 @@ Promise.all(['data.json','skills.json','recommendations.json','details.json','re
   DB=monsterData;SKILL_DB=skillData;RECOMMEND_DB=recommendationData;
   if(detailData.game!=='DQM4'||!detailData.monsters||!detailData.traits||!detailData.abilities)throw new Error('Invalid DQM4 details');
   ABILITY_DETAILS=detailData.abilities;TRAIT_DETAILS=detailData.traits;
+  for(const skill of SKILL_DB.skills)for(const ability of skill.abilities||[])if(ability.description){const target=ability.type==='trait'?TRAIT_DETAILS:ABILITY_DETAILS;target[ability.name]={...target[ability.name],...ability};}
   DB.monsters.forEach(monster=>{
     const verified=detailData.monsters[monster.name];
     monster.resistances=verified?.resistances;
@@ -431,7 +434,7 @@ Promise.all(['data.json','skills.json','recommendations.json','details.json','re
 if('serviceWorker' in navigator){
   navigator.serviceWorker
     .register(
-      './sw.js?v=31'
+      './sw.js?v=32'
     )
     .catch(error=>
       console.warn(

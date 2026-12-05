@@ -14,6 +14,6 @@ for(const rule of rules.routes){
 assert.equal(c.skillRecipesFor('けんごうSP').length,6);assert.equal(c.skillRecipesFor('聖なる吹雪SP').length,10);assert.equal(c.skillRecipesFor('グランドブレスSP').length,3);
 assert(c.skillRecipesFor('火の極意')[0].parents.includes('火の心 100P'));assert(c.skillRecipesFor('守備力アップ2')[0].parents.includes('守備力アップ1 85P'));
 assert(c.skillRecipesFor('獄炎')[0].parents.includes('火炎 100P'));assert.equal(c.skillRecipesFor('火炎の極意').length,0);
-assert(c.skillCard('グランスペルSP').includes('闇の爆炎SP'));assert(c.skillCard('火の心').includes('火の極意'));assert(c.skillCard('グランスペルSP').includes('詳細は確認待ち'));
+assert(c.skillCard('グランスペルSP').includes('闇の爆炎SP'));assert(c.skillCard('火の心').includes('火の極意'));if(!c.findSkill('グランスペルSP').abilities.length)assert(c.skillCard('グランスペルSP').includes('詳細は確認待ち'));else assert(c.skillCard('グランスペルSP').includes(c.findSkill('グランスペルSP').abilities[0].name));
 const escaped=c.skillRoute({parents:['<img> 100P'],result:'<script>',note:'<svg>',sourceUrl:'javascript:alert(1)'});assert(escaped.includes('&lt;script&gt;'));assert(escaped.includes('&lt;svg&gt;'));assert(!escaped.includes('href="javascript:'));
 console.log('PASS 68 routes, point requirements, all forward/reverse links, alternative combinations, current names, source links, unknown details, escaping');

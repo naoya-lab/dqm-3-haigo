@@ -210,7 +210,7 @@ function abilityTable(skill){
           .map(ability=>{
             const isTrait=ability.type==='trait'||!!traitDetail(ability.name);
             const bonus=ability.name.match(/^(最大HP|最大MP|攻撃力|守備力|すばやさ|かしこさ)\+(\d+)$/);
-            const detail=isTrait
+            const detail=ability.description?ability:isTrait
               ? traitDetail(ability.name)
               : (ABILITY_DETAILS[ability.name]||(bonus?{category:'能力上昇',description:bonus[1]+'が'+bonus[2]+'上がる。'}:null));
 
@@ -354,6 +354,9 @@ function skillCard(name){
         ${esc(skillDescription(skill))}
       </div>
 
+      <p class="small">${skill?.contentCheckedAt?'習得表確認：'+esc(skill.contentCheckedAt):'習得表の個別確認は未完了'} ${skill?.sourceUrl?sourceLink(skill.sourceUrl):''}</p>
+      ${skill?.contentChange?`<p class="skill-update-badge">${skill.contentChange==='added'?'習得内容を追加':'習得表を更新'} ${esc(skill.contentUpdatedAt||'')}</p>`:''}
+      <details class="skill-card-details" ${typeof q!=='undefined'&&norm(q.value)===norm(name)?'open':''}><summary>覚える特技・必要SP・入手方法を開く</summary>
       <div class="skill-holder-section">
         <button
           class="skill-holder-toggle"
@@ -408,72 +411,53 @@ function skillCard(name){
             </div>
           `
       }
+      </details>
     </section>
   `;
 }
 
-function renderSkills(){
-  const term=norm(q.value);
-
-  const found=allSkillNames()
-    .filter(name=>{
-      const skill=findSkill(name);
-
-      const abilityText=
-        (skill?.abilities||[])
-          .map(x=>{
-            const detail=
-              traitDetail(x.name)||ABILITY_DETAILS[x.name];
-
-            return [
-              x.name,
-              detail?.category||'',
-              detail?.description||''
-            ].join(' ');
-          })
-          .join(' ');
-
-      const holderText=
-        skillHolders(name)
-          .map(x=>x.name)
-          .join(' ');
-
-      const description=
-        skillDescription(skill);
-
-      return (
-        !term
-        ||
-        norm(
-          `${name} ${abilityText} ${holderText} ${description} ${skillRecipesFor(name).concat(skillUsesFor(name)).map(route=>[...route.parents,route.result].join(" ")).join(" ")}`
-        ).includes(term)
-      );
-    })
-    .sort((a,b)=>{
-      const as=searchScore(a,term);
-      const bs=searchScore(b,term);
-
-      if(as!==bs){
-        return as-bs;
-      }
-
-      return a.localeCompare(
-        b,
-        'ja'
-      );
-    });
-
-  statusEl.textContent=
-    term
-      ? `\u691c\u7d22\u7d50\u679c\uff1a${found.length}\u4ef6`
-      : `\u30b9\u30ad\u30eb\uff1a${found.length}\u4ef6`;
-
-  results.innerHTML=
-    found.length
-      ? found.map(skillCard).join('')
-      : `
-        <div class="empty">
-          \u8a72\u5f53\u3059\u308b\u30b9\u30ad\u30eb\u304c\u3042\u308a\u307e\u305b\u3093\u3002
-        </div>
-      `;
+function skillSearchNorm(value){
+  let text=norm(value);
+  for(const [from,to]of Object.entries({'回復':'かいふく','攻撃':'こうげき','守備':'しゅび','全体':'ぜんたい','蘇生':'そせい','復活':'ふっかつ','電撃':'でんげき','氷結':'ひょうけつ','爆発':'ばくはつ','火':'ひ','水':'みず','風':'かぜ','地':'ち','光':'ひかり','闇':'やみ','眠り':'ねむり','混乱':'こんらん','毒':'どく','封じ':'ふうじ','無効':'むこう','心':'こころ','極意':'ごくい'}))text=text.replaceAll(from,to);
+  return text;
 }
+let skillSearchIndex=null,skillSearchDB=null,skillSearchMonsters=null,skillSearchDetails=null;
+function buildSkillSearchIndex(){
+  if(skillSearchIndex&&skillSearchDB===SKILL_DB&&skillSearchMonsters===DB&&skillSearchDetails===ABILITY_DETAILS)return skillSearchIndex;
+  skillSearchDB=SKILL_DB;skillSearchMonsters=DB;skillSearchDetails=ABILITY_DETAILS;
+  skillSearchIndex=allSkillNames().map(name=>{
+    const skill=findSkill(name),abilities=skill?.abilities||[];
+    const effects=abilities.map(a=>[a.name,a.category||'',a.description||traitDetail(a.name)?.description||ABILITY_DETAILS[a.name]?.description||''].join(' ')).join(' ');
+    const scopes={name:skillSearchNorm(name+' '+(skill?.reading||'')),ability:skillSearchNorm(abilities.map(a=>a.name).join(' ')),effect:skillSearchNorm(effects),holder:skillSearchNorm(skillHolders(name).map(m=>m.name+' '+(m.reading||'')).join(' ')),route:skillSearchNorm(skillRecipesFor(name).concat(skillUsesFor(name)).map(r=>r.parents.join(' ')+' '+r.result).join(' '))};
+    const raw=abilities.map(a=>a.name+' '+(a.description||traitDetail(a.name)?.description||ABILITY_DETAILS[a.name]?.description||'')).join(' ');
+    const tags=[];
+    for(const attribute of ['火','水','風','地','爆発','氷結','電撃','光','闇'])if(raw.includes(attribute+'属性'))tags.push(attribute);
+    if(/ホイミ|ベホ|仲間.*HP.*回復|味方.*回復/.test(raw))tags.push('回復');
+    if(/ザオ|復活させ|生き返/.test(raw))tags.push('蘇生');
+    if(/バイキルト|スクルト|ピオリム|スカラ|インテラ|みがわり/.test(raw))tags.push('補助');
+    if(/眠り|ねむり|混乱|こんらん|マヒ|毒|どく|動けなく|封じ|幻惑/.test(raw))tags.push('状態異常');
+    if(/ガード|耐性/.test(raw+' '+name))tags.push('耐性');
+    if(/(?:攻撃力|守備力|最大HP|最大MP|すばやさ|かしこさ)\+/.test(raw))tags.push('能力アップ');
+    if((skill?.searchCategories||[]).includes('t6')||/SP$/.test(name))tags.push('SP');
+    return {name,skill,scopes,all:Object.values(scopes).join(' '),tags:[...new Set(tags)]};
+  });return skillSearchIndex;
+}
+function searchSkillRecords(query,scope='all',tag='all',updatedOnly=false){
+  const terms=String(query||'').trim().split(/[\s　]+/).map(skillSearchNorm).filter(Boolean);
+  return buildSkillSearchIndex().filter(row=>terms.every(term=>(scope==='all'?row.all:row.scopes[scope]||'').includes(term))&&(tag==='all'||row.tags.includes(tag))&&(!updatedOnly||!!row.skill?.contentChange)).map(row=>{
+    const queryNorm=skillSearchNorm(query);const nameNorm=skillSearchNorm(row.name);
+    const score=!queryNorm?5:nameNorm===queryNorm?0:row.scopes.name.startsWith(queryNorm)?1:row.scopes.ability.includes(queryNorm)?2:row.scopes.name.includes(queryNorm)?3:4;
+    return {...row,score};
+  }).sort((a,b)=>a.score-b.score||a.name.localeCompare(b.name,'ja'));
+}
+function renderSkills(){
+  const get=id=>document.getElementById(id);
+  const scope=get('skillSearchScope')?.value||'all',tag=get('skillSearchTag')?.value||'all',updated=get('skillUpdatedOnly')?.checked||false;
+  const found=searchSkillRecords(q.value,scope,tag,updated);
+  statusEl.textContent=`スキル検索：${found.length}件 / 全${allSkillNames().length}件`;
+  const summary=SKILL_DB.contentsSummary;
+  const info=`<p class="small">習得表の確認日：${esc(SKILL_DB.contentsCheckedAt||SKILL_DB.checkedAt||'未確認')}${summary?' · 個別確認 '+summary.verified+'件':''}。複数語は空白で区切って絞り込めます。</p>`;
+  results.innerHTML=info+(found.length?found.map(row=>`<div class="skill-search-result"><p class="skill-search-tags">${row.tags.map(t=>`<span class="badge">${esc(t)}</span>`).join(' ')}</p>${skillCard(row.name)}</div>`).join(''):'<div class="empty">該当するスキルがありません。キーワードを減らすか、検索対象・分類の条件を戻してください。</div>');
+}
+window.setSkillQuickSearch=function(value){q.value=value;skillSearchValue=value;renderSkills();};
+window.resetSkillSearch=function(){q.value='';skillSearchValue='';document.getElementById('skillSearchScope').value='all';document.getElementById('skillSearchTag').value='all';document.getElementById('skillUpdatedOnly').checked=false;renderSkills();};
