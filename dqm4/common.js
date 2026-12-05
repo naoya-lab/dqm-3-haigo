@@ -96,6 +96,8 @@ function jumpMonster(name){
 }
 
 function jumpSkill(name){
+  for(const id of ['skillSearchScope','skillSearchTag']){const field=document.getElementById(id);if(field)field.value='all';}
+  const updated=document.getElementById('skillUpdatedOnly');if(updated)updated.checked=false;
   skillSearchValue=name;
   mode='skill';
   updateTabs();
