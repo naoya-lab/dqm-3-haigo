@@ -1,3 +1,4 @@
+let breedPanelOpen=false;
 /* DQM4 upper-limit estimates. Rates are hundredths of a percent per child +1.
  * Checked 2026-12-06: gamewith.jp/monsters4/575829 and /575832.
  * Older generations' bonuses do not accumulate into the child's family bonus. */
@@ -91,7 +92,7 @@ function breedResultHtml(settings,slots){
 }
 function breedingPanelHtml(){
   const settings=breedSettings(),slots=breedRouteSlots(breedRouteRoot());
-  return `<section class="card breeding-panel" id="breedingPanel"><h2>配合後のステータス上限</h2><p>今回の家系で、能力上限が何％上がるか確認します。現在の能力値や、Lvアップ時の伸び率ではありません。</p>
+  return `<details class="card breeding-panel" id="breedingPanel" ${breedPanelOpen?'open':''} ontoggle="if(this.isConnected)breedPanelOpen=this.open"><summary class="breed-panel-toggle">配合後のステータス上限<span class="breed-panel-hint">タップして開閉</span></summary><div class="breed-panel-body"><p>今回の家系で、能力上限が何％上がるか確認します。現在の能力値や、Lvアップ時の伸び率ではありません。</p>
   <div class="breed-settings"><label>計算する配合<select data-breed-setting="mode"><option value="route" ${settings.mode==='route'?'selected':''}>作成ルート通り</option><option value="custom" ${settings.mode==='custom'?'selected':''}>目標モンスターを任意の相手と再配合</option></select></label><label>完成時のサイズ<select data-breed-setting="size"><option ${settings.size==='S'?'selected':''}>S</option><option ${settings.size==='L'?'selected':''}>L</option></select></label><label>完成時の性格<select data-breed-setting="personality"><option value="">性格補正なし</option>${Object.keys(BREED_PERSONALITIES).map(k=>`<option ${settings.personality===k?'selected':''}>${k}</option>`).join('')}</select></label></div>
   <p class="small">${settings.mode==='route'?'選択中の配合ルートから親・祖父母を表示します。最低ランクや作成済みのチェックで省略された家系も参照します。系統素材の枠は、その系統の具体的なモンスターを選べます。':'親Aは作りたいモンスターと同種です。親Bと、両側の祖父母4体を自由に選べます。祖父母の組み合わせで各親が生まれる条件は、この試算では自動保証しません。実際の家系に合わせてください。'}</p>
   ${settings.mode==='route'&&slots.child.children.length===4?'<p class="breed-warning">4体配合の素材4体を祖父母に表示しています。中間の親A・親Bは実際に作るモンスターを指定してください。</p>':''}
@@ -100,7 +101,7 @@ function breedingPanelHtml(){
   <datalist id="breedMonsterOptions">${DB.monsters.map(m=>`<option value="${esc(m.name)}">${esc(m.family)} / ${esc(m.rank)}</option>`).join('')}</datalist>
   <div id="breedResult" aria-live="polite">${breedResultHtml(settings,slots)}</div>
   <p class="small">上限の計算値は公開攻略情報に基づく試算です。性格未選択時は補正0。スキル・アクセサリーの加算、種で到達するまでの育成過程は含みません。</p>
-  <p class="small">根拠（2026-12-06確認）：<a href="https://gamewith.jp/monsters4/575829" target="_blank" rel="noopener">系統ボーナス</a> / <a href="https://gamewith.jp/monsters4/575832" target="_blank" rel="noopener">上限・サイズ・行動回数・性格</a></p><div id="breedSaveStatus" class="small" role="status"></div></section>`;
+  <p class="small">根拠（2026-12-06確認）：<a href="https://gamewith.jp/monsters4/575829" target="_blank" rel="noopener">系統ボーナス</a> / <a href="https://gamewith.jp/monsters4/575832" target="_blank" rel="noopener">上限・サイズ・行動回数・性格</a></p><div id="breedSaveStatus" class="small" role="status"></div></div></details>`;
 }
 function updateBreedInput(event){
   const el=event.target,slot=el.dataset?.breedSlot,field=el.dataset?.breedField,setting=el.dataset?.breedSetting;
