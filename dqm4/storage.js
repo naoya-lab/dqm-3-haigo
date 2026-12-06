@@ -353,8 +353,9 @@ function validateBreedingBackup(value){
   if(!backupObject(value)||Object.keys(value).length>1000)throw new Error('配合補正の保存形式が不正です');
   const unsafe=key=>['__proto__','constructor','prototype'].includes(key);
   for(const [target,settings] of Object.entries(value)){
-    if(unsafe(target)||!backupObject(settings)||Object.keys(settings).some(k=>!['mode','size','personality','route','custom'].includes(k)))throw new Error('配合補正の設定が不正です');
+    if(unsafe(target)||!backupObject(settings)||Object.keys(settings).some(k=>!['mode','size','personality','route','custom','plusMode'].includes(k)))throw new Error('配合補正の設定が不正です');
     if(!['route','custom'].includes(settings.mode)||!['S','L'].includes(settings.size)||!['','がんばりや','じょうねつか','ゆうかん','まけずぎらい','ちょとつもうしん','れいせい','らくてんか','きまぐれ','せっきょくてき','たかびしゃ','いのちしらず','にんじょうか','まじめ'].includes(settings.personality))throw new Error('配合補正の選択項目が不正です');
+    if(settings.plusMode!==undefined&&!['auto','manual'].includes(settings.plusMode))throw new Error('＋値の計算方法が不正です');
     for(const mode of ['route','custom']){
       const slots=settings[mode]||{};
       if(!backupObject(slots))throw new Error('家系の形式が不正です');

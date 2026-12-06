@@ -55,16 +55,39 @@ function breedSlotValue(settings,slots,key){
   return {...saved,name:saved.name===undefined?name:saved.name};
 }
 function breedNumber(value,min,max){if(value===''||value===undefined||value===null)return null;const n=Number(value);return Number.isInteger(n)&&n>=min&&n<=max?n:NaN;}
+// GameWith 571021 and game-cap breeding-guide agree on these boundaries.
+function breedLevelBonus(total){
+  if(!Number.isInteger(total)||total<20||total>200)return null;
+  return total===200?20:total>=180?18:Math.floor(total/10)-1;
+}
+function breedAutomaticPlus(settings,slots){
+  const parents=['p0','p1'].map(k=>breedSlotValue(settings,slots,k));
+  const levels=parents.map(p=>breedNumber(p.level,10,100));
+  const pluses=parents.map(p=>breedNumber(p.plus,0,BREED_CAPS[findMonster(p.name)?.rank]??100));
+  if([...levels,...pluses].some(n=>n===null||!Number.isFinite(n)))return null;
+  const total=levels[0]+levels[1],bonus=breedLevelBonus(total),highest=Math.max(...pluses);
+  const cap=BREED_CAPS[findMonster(planState.target)?.rank];
+  if(cap===undefined)return null;
+  return {total,bonus,highest,raw:highest+bonus,cap,plus:Math.min(highest+bonus,cap)};
+}
+function breedSyncAutomaticPlus(settings,slots){
+  if(settings.plusMode==='manual')return;
+  settings[settings.mode]||={};settings[settings.mode].child||={};
+  const calculated=breedAutomaticPlus(settings,slots);
+  settings[settings.mode].child.plus=calculated?String(calculated.plus):'';
+}
 function breedSlotHtml(key,label,settings,slots){
   const s=breedSlotValue(settings,slots,key),family=breedFamily(s.name),fixed=key==='child'||settings.mode==='custom'&&key==='p0';
+  if(key==='child'&&settings.plusMode!=='manual')s.plus=breedAutomaticPlus(settings,slots)?.plus??'';
   const condition=settings.mode==='route'?slots[key]?.name||'':'';
   return `<fieldset class="breed-slot"><legend>${esc(label)}</legend>${fixed?`<strong>${esc(s.name)}</strong>`:`<label>モンスター名<input type="search" list="breedMonsterOptions" autocomplete="off" data-breed-slot="${key}" data-breed-field="name" value="${esc(s.name)}" placeholder="名前で検索・選択"></label>`}
     <div class="small">${family?esc(family):'未入力・家系なし（系統未確認）'}${condition&&!fixed?` / ルート指定：${esc(condition)}`:''}</div>
-    ${key==='child'||key[0]==='p'?`<div class="breed-number-fields">${key!=='child'?`<label>配合に使うLv<input type="number" inputmode="numeric" min="10" max="100" step="1" data-breed-slot="${key}" data-breed-field="level" value="${esc(s.level??'')}" placeholder="10〜100"></label>`:''}<label>${key==='child'?'配合後の＋値（実際の値）':'この親の＋値（任意）'}<input type="number" inputmode="numeric" min="0" max="${BREED_CAPS[findMonster(s.name)?.rank]??100}" step="1" data-breed-slot="${key}" data-breed-field="plus" value="${esc(s.plus??'')}" placeholder="未入力"></label></div>`:''}</fieldset>`;
+    ${key==='child'||key[0]==='p'?`<div class="breed-number-fields">${key!=='child'?`<label>配合に使うLv<input type="number" inputmode="numeric" min="10" max="100" step="1" data-breed-slot="${key}" data-breed-field="level" value="${esc(s.level??'')}" placeholder="10〜100"></label>`:''}<label>${key==='child'?(settings.plusMode==='manual'?'配合後の＋値（手入力）':'配合後の＋値（自動計算）'):'この親の＋値（未配合なら0）'}<input type="number" inputmode="numeric" min="0" max="${BREED_CAPS[findMonster(s.name)?.rank]??100}" step="1" data-breed-slot="${key}" data-breed-field="plus" ${key==='child'&&settings.plusMode!=='manual'?'readonly aria-readonly="true"':''} value="${esc(s.plus??'')}" placeholder="未入力"></label></div>`:''}</fieldset>`;
 }
 function breedResultHtml(settings,slots){
   const m=findMonster(planState.target),data=Object.fromEntries(['child','p0','p1','g00','g01','g10','g11'].map(k=>[k,breedSlotValue(settings,slots,k)]));
-  const plus=breedNumber(data.child.plus,0,BREED_CAPS[m.rank]??100),issues=[];
+  const automatic=settings.plusMode!=='manual',calculated=breedAutomaticPlus(settings,slots);
+  const plus=automatic?(calculated?.plus??null):breedNumber(data.child.plus,0,BREED_CAPS[m.rank]??100),issues=[];
   if(Number.isNaN(plus))issues.push(`配合後の＋値は0〜${BREED_CAPS[m.rank]??100}の整数で入力してください。`);
   for(const k of ['p0','p1']){
     const level=breedNumber(data[k].level,10,100),parent=findMonster(data[k].name),parentPlus=breedNumber(data[k].plus,0,BREED_CAPS[parent?.rank]??100);
@@ -78,22 +101,22 @@ function breedResultHtml(settings,slots){
     if(expected&&data[k].name&&data[k].name!==expected&&(!BREED_FAMILIES[expected]||breedFamily(data[k].name)!==expected))issues.push(`${esc(data[k].name)}はルートの指定「${esc(expected)}」と異なります。`);
   }
   if(issues.length)return `<div class="breed-warning" role="status">${issues.map(x=>`<p>${x}</p>`).join('')}</div>`;
-  if(plus===null)return '<p class="breed-warning" role="status">配合後の＋値を入力すると、6能力の上限上昇率を計算します。</p>';
+  if(plus===null)return `<p class="breed-warning" role="status">${automatic?'親A・親Bの配合Lvと＋値の4項目を入力してください。未配合の親は＋0を入力します。入力がそろうと子の＋値と能力上限を自動計算します。':'配合後の＋値を入力すると、6能力の上限上昇率を計算します。'}</p>`;
   const bonus=breedPercent([data.p0.name,data.p1.name],['g00','g01','g10','g11'].map(k=>data[k].name),plus),rows=breedUpperLimits(m,bonus,settings.size,settings.personality);
   const levels=['p0','p1'].map(k=>breedNumber(data[k].level,10,100));
   const levelText=levels.every(n=>Number.isFinite(n))?`親の合計Lv${levels[0]+levels[1]}。`:'親のLvは未入力でも、子の実際の＋値があれば補正率を計算できます。';
-  return `<p>${levelText} 計算に使う子の＋値：<strong>＋${plus}</strong>（${m.rank}ランク上限＋${BREED_CAPS[m.rank]??'未確認'}）</p>
+  return `${automatic?`<p class="breed-distinct">親の高い方＋${calculated.highest} ＋ 合計Lv${calculated.total}の加算＋${calculated.bonus} ＝ ＋${calculated.raw}${calculated.raw>calculated.cap?` → ${m.rank}ランク上限で＋${calculated.cap}`:''}</p>`:'<p class="breed-warning">手入力した子の＋値を使用中です。親の入力から自動計算するには「子の＋値」を自動計算に戻してください。</p>'}<p>${levelText} 計算に使う子の＋値：<strong>＋${plus}</strong>（${m.rank}ランク上限＋${BREED_CAPS[m.rank]??'未確認'}）</p>
     ${!bonus.complete?'<p class="breed-warning">親・祖父母に未入力または家系なしの枠があります。以下は登録済みの系統分のみの値です。実際に祖先がいる場合は入力してください。</p>':''}
     <p class="breed-distinct">祖父母4系統ボーナス：${bonus.distinct?'あり（全能力に0.04% × 子の＋値）':'なし（4体すべて別系統のときに適用）'}</p>
     <div class="breed-table-wrap"><table class="breed-table"><caption>${bonus.complete?'家系入力済み':'入力済みの家系分'} · ${esc(settings.size)}サイズ · ${esc(settings.personality||'性格補正なし')}</caption><thead><tr><th>能力</th><th>系統・＋値の上昇率</th><th>上限の計算値</th><th>系統分の増加</th></tr></thead><tbody>${rows.map((r,i)=>`<tr><th>${BREED_LABELS[i]}</th><td><strong>＋${Number(r.percent.toFixed(4))}%</strong></td><td>${r.upper??'未確認'}${r.base?`<div class="small">基礎比 ${r.upper>=r.base?'＋':''}${Number(((r.upper/r.base-1)*100).toFixed(2))}%</div>`:''}</td><td>${r.delta===null?'未確認':'＋'+r.delta}</td></tr>`).join('')}</tbody></table></div>
-    <details><summary>計算の内訳を見る</summary><p>系統ボーナスは直近の親2体・祖父母4体で決まり、それ以前の世代の％は足し合わせません。Lvは子の＋値に影響します。ここでは手入力した配合後の＋値を優先し、Lvからの自動推定はしません。</p>
+    <details><summary>計算の内訳を見る</summary><p>系統ボーナスは直近の親2体・祖父母4体で決まり、それ以前の世代の％は足し合わせません。Lvは子の＋値に影響します。自動計算では両親の高い方の＋値に合計Lvによる加算値を足し、子のランク上限で制限します。手入力を選んだときだけ実際の値で上書きできます。</p>
     <p>基礎上限 ×（1＋系統上昇率÷100）× サイズ倍率 × 行動回数倍率を切り捨て、性格補正を加算。行動回数倍率：${breedActionMultiplier(m,settings.size)}倍。上限の基礎比は図鑑の基礎上限との比較です。表の増加は同じサイズ・行動回数・性格で系統補正がない場合との差です。</p>
     <ul>${bonus.rows.map((r,i)=>`<li>${BREED_LABELS[i]}：（親${r.parent}%＋祖父母${r.grandparent}%＋4系統${r.different}%）×${plus}＝${Number(r.percent.toFixed(4))}%</li>`).join('')}</ul></details>`;
 }
 function breedingPanelHtml(){
   const settings=breedSettings(),slots=breedRouteSlots(breedRouteRoot());
   return `<details class="card breeding-panel" id="breedingPanel" ${breedPanelOpen?'open':''} ontoggle="if(this.isConnected)breedPanelOpen=this.open"><summary class="breed-panel-toggle">配合後のステータス上限<span class="breed-panel-hint">タップして開閉</span></summary><div class="breed-panel-body"><p>今回の家系で、能力上限が何％上がるか確認します。現在の能力値や、Lvアップ時の伸び率ではありません。</p>
-  <div class="breed-settings"><label>計算する配合<select data-breed-setting="mode"><option value="route" ${settings.mode==='route'?'selected':''}>作成ルート通り</option><option value="custom" ${settings.mode==='custom'?'selected':''}>目標モンスターを任意の相手と再配合</option></select></label><label>完成時のサイズ<select data-breed-setting="size"><option ${settings.size==='S'?'selected':''}>S</option><option ${settings.size==='L'?'selected':''}>L</option></select></label><label>完成時の性格<select data-breed-setting="personality"><option value="">性格補正なし</option>${Object.keys(BREED_PERSONALITIES).map(k=>`<option ${settings.personality===k?'selected':''}>${k}</option>`).join('')}</select></label></div>
+  <div class="breed-settings"><label>子の＋値<select data-breed-setting="plusMode"><option value="auto" ${settings.plusMode!=='manual'?'selected':''}>親のLv・＋値から自動計算</option><option value="manual" ${settings.plusMode==='manual'?'selected':''}>ゲーム内の結果を手入力</option></select></label><label>計算する配合<select data-breed-setting="mode"><option value="route" ${settings.mode==='route'?'selected':''}>作成ルート通り</option><option value="custom" ${settings.mode==='custom'?'selected':''}>目標モンスターを任意の相手と再配合</option></select></label><label>完成時のサイズ<select data-breed-setting="size"><option ${settings.size==='S'?'selected':''}>S</option><option ${settings.size==='L'?'selected':''}>L</option></select></label><label>完成時の性格<select data-breed-setting="personality"><option value="">性格補正なし</option>${Object.keys(BREED_PERSONALITIES).map(k=>`<option ${settings.personality===k?'selected':''}>${k}</option>`).join('')}</select></label></div>
   <p class="small">${settings.mode==='route'?'選択中の配合ルートから親・祖父母を表示します。最低ランクや作成済みのチェックで省略された家系も参照します。系統素材の枠は、その系統の具体的なモンスターを選べます。':'親Aは作りたいモンスターと同種です。親Bと、両側の祖父母4体を自由に選べます。祖父母の組み合わせで各親が生まれる条件は、この試算では自動保証しません。実際の家系に合わせてください。'}</p>
   ${settings.mode==='route'&&slots.child.children.length===4?'<p class="breed-warning">4体配合の素材4体を祖父母に表示しています。中間の親A・親Bは実際に作るモンスターを指定してください。</p>':''}
   ${breedSlotHtml('child','完成するモンスター',settings,slots)}
@@ -101,16 +124,18 @@ function breedingPanelHtml(){
   <datalist id="breedMonsterOptions">${DB.monsters.map(m=>`<option value="${esc(m.name)}">${esc(m.family)} / ${esc(m.rank)}</option>`).join('')}</datalist>
   <div id="breedResult" aria-live="polite">${breedResultHtml(settings,slots)}</div>
   <p class="small">上限の計算値は公開攻略情報に基づく試算です。性格未選択時は補正0。スキル・アクセサリーの加算、種で到達するまでの育成過程は含みません。</p>
-  <p class="small">根拠（2026-12-06確認）：<a href="https://gamewith.jp/monsters4/575829" target="_blank" rel="noopener">系統ボーナス</a> / <a href="https://gamewith.jp/monsters4/575832" target="_blank" rel="noopener">上限・サイズ・行動回数・性格</a></p><div id="breedSaveStatus" class="small" role="status"></div></div></details>`;
+  <details><summary>合計Lvごとの＋値加算表</summary><p>親の＋値は2体分を足さず、高い方だけ使います。合計Lvは平均ではなく2体分の合計です。</p><div class="breed-table-wrap"><table class="breed-table"><thead><tr><th>両親の合計Lv</th><th>加算される＋値</th></tr></thead><tbody>${Array.from({length:16},(_,i)=>20+i*10).map(n=>`<tr><td>${n}〜${n+9}</td><td>＋${breedLevelBonus(n)}</td></tr>`).join('')}<tr><td>180〜199</td><td>＋18</td></tr><tr><td>200</td><td>＋20</td></tr></tbody></table></div></details><p class="small">根拠（2026-12-06確認）：<a href="https://gamewith.jp/monsters4/571021" target="_blank" rel="noopener">＋値加算表</a> / <a href="https://gamewith.jp/monsters4/575829" target="_blank" rel="noopener">系統ボーナス</a> / <a href="https://gamewith.jp/monsters4/575832" target="_blank" rel="noopener">上限・サイズ・行動回数・性格</a></p><div id="breedSaveStatus" class="small" role="status"></div></div></details>`;
 }
 function updateBreedInput(event){
   const el=event.target,slot=el.dataset?.breedSlot,field=el.dataset?.breedField,setting=el.dataset?.breedSetting;
   if(!slot&&!setting)return;
   const settings=breedSettings();
-  if(setting){settings[setting]=el.value;savePlanState();renderPlanKeepingPosition();return;}
+  if(setting){settings[setting]=el.value;breedSyncAutomaticPlus(settings,breedRouteSlots(breedRouteRoot()));savePlanState();renderPlanKeepingPosition();return;}
   settings[settings.mode]||={};settings[settings.mode][slot]||={};settings[settings.mode][slot][field]=el.value;
-  savePlanState();
   const slots=breedRouteSlots(breedRouteRoot());
+  breedSyncAutomaticPlus(settings,slots);
+  savePlanState();
+  if(settings.plusMode!=='manual'){const childInput=document.querySelector('[data-breed-slot="child"][data-breed-field="plus"]');if(childInput)childInput.value=settings[settings.mode].child.plus;}
   document.getElementById('breedResult').innerHTML=breedResultHtml(settings,slots);
   if(field==='name'&&event.type!=='input')renderPlanKeepingPosition();
 }
