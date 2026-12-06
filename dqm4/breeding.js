@@ -41,7 +41,7 @@ function breedSettings(){
 }
 function breedRouteRoot(){
   const old=planState.minRankEnabled;
-  try{planState.minRankEnabled=false;return buildPlanNode(planState.target);}finally{planState.minRankEnabled=old;}
+  try{planState.minRankEnabled=false;return buildPlanNode(planState.target,'0',[],2);}finally{planState.minRankEnabled=old;}
 }
 function breedRouteSlots(root){
   const slots={child:root,p0:root.children.length===2?root.children[0]:null,p1:root.children.length===2?root.children[1]:null};

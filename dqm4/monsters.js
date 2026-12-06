@@ -627,7 +627,8 @@ function compareMonsters(a,b,term){
     : result;
 }
 
-function renderMonsters(){
+function renderMonsters(resetPage=true){
+  if(resetPage)resultPage=0;
   const term=norm(q.value);
 
   const found=DB.monsters.filter(m=>{
@@ -715,7 +716,7 @@ function renderMonsters(){
 
   results.innerHTML=
     found.length
-      ? found.map(monsterCard).join('')
+      ? renderResultPage(found,monsterCard)
       : `
         <div class="empty">
           \u8a72\u5f53\u3059\u308b\u30e2\u30f3\u30b9\u30bf\u30fc\u304c\u3042\u308a\u307e\u305b\u3093\u3002
