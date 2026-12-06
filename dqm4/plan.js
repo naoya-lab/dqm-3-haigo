@@ -37,7 +37,8 @@ function shouldStopAtMinRank(monster){
 function buildPlanNode(
   name,
   path='0',
-  stack=[]
+  stack=[],
+  maxDepth=Infinity
 ){
   const monster=findMonster(name);
 
@@ -76,6 +77,8 @@ function buildPlanNode(
     };
   }
 
+  if(stack.length>=maxDepth)return {name,key,monster,children:[]};
+
   const recipes=monster.recipes||[];
 
   if(!recipes.length){
@@ -105,7 +108,8 @@ function buildPlanNode(
         buildPlanNode(
           parent,
           `${path}.${index}`,
-          [...stack,name]
+          [...stack,name],
+          maxDepth
         )
     );
 

@@ -73,9 +73,30 @@ function traitDetail(name){
   );
 }
 
+let monsterIndexSource=null,monsterNameIndex=new Map();
 function findMonster(name){
-  return DB.monsters.find(m=>m.name===name);
+  if(monsterIndexSource!==DB.monsters){
+    monsterIndexSource=DB.monsters;
+    monsterNameIndex=new Map(DB.monsters.map(m=>[m.name,m]));
+  }
+  return monsterNameIndex.get(name);
 }
+// Keep the initial DOM small; later pages retain the same ordering and filters.
+let resultPage=0;
+function renderResultPage(items,card,prefix=''){
+  const pageSize=30,pageCount=Math.ceil(items.length/pageSize);
+  resultPage=Math.max(0,Math.min(resultPage,Math.max(0,pageCount-1)));
+  const start=resultPage*pageSize;
+  const controls=pageCount>1?`<nav class="result-pages" aria-label="検索結果のページ"><button data-result-page="${resultPage-1}" ${resultPage===0?'disabled':''}>前の30件</button><span>${start+1}〜${Math.min(start+pageSize,items.length)} / ${items.length}件</span><button data-result-page="${resultPage+1}" ${resultPage===pageCount-1?'disabled':''}>次の30件</button></nav>`:'';
+  return prefix+controls+items.slice(start,start+pageSize).map(card).join('')+controls;
+}
+if(typeof document.addEventListener==='function')document.addEventListener('click',event=>{
+  const button=event.target.closest?.('[data-result-page]');
+  if(!button)return;
+  resultPage=Number(button.dataset.resultPage);
+  if(mode==='monster')renderMonsters(false);else if(mode==='skill')renderSkills(false);
+  results.scrollIntoView?.({block:'start'});
+});
 
 function imgUrl(name){
   return 'https://www.google.com/search?tbm=isch&q='
