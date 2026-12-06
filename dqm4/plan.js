@@ -912,6 +912,8 @@ function renderPlan(){
       </div>
     </section>
 
+    ${breedingPanelHtml()}
+
     <section class="card">
       <h2 class="plan-title">
         \u914d\u5408\u7cfb\u7d71\u56f3
@@ -965,6 +967,7 @@ window.changePlanRoute=
         if(path.startsWith(key+'.'))delete planState[field][path];
       }
     }
+    if(planState.breeding?.[planState.target])planState.breeding[planState.target].route={};
     planState.routes[key]=route;
     syncSavedMaterialProgress();
 

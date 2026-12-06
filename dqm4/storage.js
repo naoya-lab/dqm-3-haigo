@@ -274,6 +274,7 @@ function saveCurrentPlanToSlot(){
     checked:clonePlanState(planState.checked||{}),
     materialRanks:clonePlanState(planState.materialRanks||{}),
     routes:clonePlanState(planState.routes||{}),
+    breeding:clonePlanState(planState.breeding||{}),
     minRankEnabled:Boolean(planState.minRankEnabled),
     minRank:planState.minRank||'D',
     savedAt:Date.now()
@@ -315,6 +316,7 @@ function openSavedPlan(index){
     checked:clonePlanState(saved.checked||{}),
     materialRanks:clonePlanState(saved.materialRanks||{}),
     routes:clonePlanState(saved.routes||{}),
+    breeding:clonePlanState(saved.breeding||{}),
     minRankEnabled:restoredMinRankEnabled,
     minRank:restoredMinRank
   };
@@ -347,9 +349,29 @@ function backupObject(value){
   return value!==null && typeof value==='object' && !Array.isArray(value);
 }
 
+function validateBreedingBackup(value){
+  if(!backupObject(value)||Object.keys(value).length>1000)throw new Error('配合補正の保存形式が不正です');
+  const unsafe=key=>['__proto__','constructor','prototype'].includes(key);
+  for(const [target,settings] of Object.entries(value)){
+    if(unsafe(target)||!backupObject(settings)||Object.keys(settings).some(k=>!['mode','size','personality','route','custom'].includes(k)))throw new Error('配合補正の設定が不正です');
+    if(!['route','custom'].includes(settings.mode)||!['S','L'].includes(settings.size)||!['','がんばりや','じょうねつか','ゆうかん','まけずぎらい','ちょとつもうしん','れいせい','らくてんか','きまぐれ','せっきょくてき','たかびしゃ','いのちしらず','にんじょうか','まじめ'].includes(settings.personality))throw new Error('配合補正の選択項目が不正です');
+    for(const mode of ['route','custom']){
+      const slots=settings[mode]||{};
+      if(!backupObject(slots))throw new Error('家系の形式が不正です');
+      for(const [slot,fields] of Object.entries(slots)){
+        if(!['child','p0','p1','g00','g01','g10','g11'].includes(slot)||!backupObject(fields))throw new Error('家系の枠が不正です');
+        for(const [field,item] of Object.entries(fields)){
+          // Preserve incomplete/invalid numeric text so it can be corrected after restore.
+          if(!['name','level','plus'].includes(field)||typeof item!=='string'||item.length>(field==='name'?150:20))throw new Error('家系の入力値が不正です');
+        }
+      }
+    }
+  }
+}
+
 function validateBackupPlan(value){
   if(!backupObject(value) || typeof value.target!=='string') throw new Error('配合計画の形式が不正です');
-  const fields=['target','checked','routes','minRankEnabled','minRank','savedAt','materialRanks'];
+  const fields=['target','checked','routes','minRankEnabled','minRank','savedAt','materialRanks','breeding'];
   if(Object.keys(value).some(key=>!fields.includes(key))) throw new Error('対応していない配合計画の項目があります');
   for(const field of ['checked','routes','materialRanks']){
     if(value[field]===undefined) continue; // Older plans may omit optional fields.
@@ -361,6 +383,7 @@ function validateBackupPlan(value){
       }
     }
   }
+  if(value.breeding!==undefined)validateBreedingBackup(value.breeding);
   if(value.minRankEnabled!==undefined && typeof value.minRankEnabled!=='boolean') throw new Error('最低ランク設定が不正です');
   if(value.minRank!==undefined && !['G','F','E','D','C','B','A','S','X'].includes(value.minRank)) throw new Error('最低ランク設定が不正です');
   if(value.savedAt!==undefined && (!Number.isFinite(value.savedAt)||value.savedAt<0)) throw new Error('保存日時が不正です');
