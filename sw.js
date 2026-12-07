@@ -1,4 +1,4 @@
-const C='dqm3-v52';
+const C='dqm3-v53';
 
 const CORE=[
   './',
@@ -8,7 +8,7 @@ const CORE=[
   './common.js?v=52',
   './monsters.js?v=52',
   './skills.js?v=52',
-  './recommend.js?v=52',
+  './recommend.js?v=53',
   './storage.js?v=52',
   './plan.js?v=52',
 

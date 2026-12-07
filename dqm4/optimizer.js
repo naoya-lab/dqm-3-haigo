@@ -42,13 +42,13 @@ const DQM4Optimizer=(()=>{
       let n=0;
       if(role==='heal')n=f.healing*18+f.revive*10+f.support*3;
       if(role==='tank')n=f.tank*65+f.support*8+f.healing*2;
-      if(role==='attack')n=f.attack*12+(physical?f.physical:f.magic)*8+(f.targets[target]?45:0);
+      if(role==='attack')n=f.attack*12+(physical?f.physical:f.magic)*8+(f.targets[target]?45:0)+(String(target||'').startsWith('family-')&&f.familyDirect?25:0);
       if(role==='control')n=(f.targets[target]?55:0)+Object.keys(f.targets).filter(k=>statusKeys.has(k)).length*5+f.support*8;
       const keys=role==='heal'?['最大MP','かしこさ']:role==='tank'?['最大HP','守備力']:role==='control'?['すばやさ']:physical?['攻撃力']:['かしこさ','最大MP'];
       n+=keys.reduce((v,k)=>v+(f.stat[k]||0),0)*.025;return n;
     };
     const sorted=[...features].sort((a,b)=>score(b)-score(a)||a.name.localeCompare(b.name,'ja'));
-    const main=sorted.find(f=>role==='heal'?f.healing>0:role==='tank'?f.tank>0:role==='control'&&target&&statusKeys.has(target)?f.targets[target]:role==='attack'&&target&&themes[target]?f.targets[target]:role==='attack'?f.attack>0:f.support>0);
+    const main=sorted.find(f=>role==='heal'?f.healing>0:role==='tank'?f.tank>0:role==='control'&&target&&statusKeys.has(target)?f.targets[target]:role==='attack'&&target&&(themes[target]||target.startsWith('family-'))?f.targets[target]:role==='attack'?f.attack>0:f.support>0);
     if(!main)return null;
     const selected=[main];
     // Add complementary verified passive bonuses; empty/unverified skill tables are never used.
@@ -64,7 +64,21 @@ const DQM4Optimizer=(()=>{
     const distributions={};for(const key of ['hp','mp','attack','defence','agility','wisdom'])distributions[key]=monsters.filter(validStats).map(m=>m.stats[key]).sort((a,b)=>a-b);
     const percentile=(key,v)=>{const values=distributions[key];let l=0,r=values.length;while(l<r){const m=(l+r)>>1;if(values[m]<=v)l=m+1;else r=m;}return values.length?l/values.length:0;};
     const features=skillFeatures(skills,abilities,traits),candidates=[],buildCache=new Map();
-    const target=themes[config.target]?config.target:null;
+    const family=String(config.target||'').startsWith('family-')?COUNTER_FAMILIES[config.target.slice(7)]:null;
+    let familyProfile=null;
+    if(family){
+      const elements=Object.entries(themes).filter(([k])=>!statusKeys.has(k)&&k!=='critical');
+      const rows=monsters.filter(m=>counterFamilyKey(m.family)===counterFamilyKey(family[0])).flatMap(m=>['S','L'].map(s=>m.resistances?.[s])).filter(v=>v&&elements.every(([,l])=>Number.isFinite(v[l])));
+      const ordered=elements.map(([key,label])=>({key,label,mean:rows.length?rows.reduce((sum,v)=>sum+v[label],0)/rows.length:Infinity})).sort((a,b)=>a.mean-b.mean);
+      const best=rows.length?ordered.slice(0,2).filter(x=>x.mean<100):[];
+      familyProfile={count:rows.length,labels:best.map(x=>x.label)};
+      const skillByName=new Map(skills.map(s=>[s.name,s]));
+      for(const f of features){
+        const direct=counterMoves(skillByName.get(f.name)||{},family);
+        if(direct.length||best.some(x=>f.targets[x.key])){f.targets[config.target]=true;f.familyDirect=direct.length>0;}
+      }
+    }
+    const target=family?config.target:themes[config.target]?config.target:null;
     const targetLabel=themes[target];
     for(const monster of eligible)for(const size of ['S','L']){
       const active=activeTraits(monster,size,level),names=active.map(t=>aliases(t.name)),has=re=>names.some(n=>re.test(n));
@@ -77,7 +91,7 @@ const DQM4Optimizer=(()=>{
       const defenceTraits=has(/メタルボディ|くじけぬ心|ぼうえいほんのう|ラストスタンド/)?1:has(/まもりの霧|スカラ|マホカンタ|みかわし/)? .5:0;
       const healTraits=has(/回復のコツ|癒しの大力|癒やしの大力/)?1:has(/癒しの力|癒やしの力|セラピー/)? .5:0;
       let affinity=0,affinityNames=[];
-      if(target){
+      if(target&&!family){
         affinityNames=names.filter(n=>n.includes(targetLabel)&&/コツ|ブレイク|攻撃|会心/.test(n));
         affinity=(affinityNames.some(n=>n.includes('ブレイク'))? .6:0)+(affinityNames.some(n=>/コツ|攻撃|会心/.test(n))?.4:0);
         if(target==='critical')affinity=has(/超会心|会心率アップ超/)?1:has(/会心率アップ大/)? .7:has(/会心/)? .35:0;
@@ -97,12 +111,13 @@ const DQM4Optimizer=(()=>{
         if(role==='tank'){stat=25*p.hp+25*p.defence;trait=20*defenceTraits;}
         if(role==='control'){stat=30*p.agility+10*p.wisdom+10*p.hp;trait=12*controlTraits;}
         if(!target&&natural&&(role==='attack'||role==='control'))trait+=10;
-        const breakdown={stats:stat,traits:trait,actions:clamp((act-1)*12,0,20),resistance:10*((resistance+danger)/2),theme:roleTarget?20*affinity:0,skills:role==='heal'?Math.min(10,build[0].healing*2+build[0].revive*4):role==='tank'?10:5};
+        const familyAffinity=family&&role==='attack'?(build[0].familyDirect?1:build[0].targets[target]?.65:0):0;
+        const breakdown={stats:stat,traits:trait,actions:clamp((act-1)*12,0,20),resistance:10*((resistance+danger)/2),theme:family?20*familyAffinity:roleTarget?20*affinity:0,skills:role==='heal'?Math.min(10,build[0].healing*2+build[0].revive*4):role==='tank'?10:5};
         const score=clamp(Object.values(breakdown).reduce((s,v)=>s+v,0));
-        candidates.push({id:monster.name+':'+size+':'+role,name:monster.name,size,cost,role,score,breakdown,stats:monster.stats,traits:active,affinity:roleTarget?affinity:0,affinityNames,actions:act,knownResistance:!!known,resistances:values,physical,skills:build.map(f=>({name:f.name,sourceUrl:f.sourceUrl,points:f.points,moves:f.moves})),sourceUrl:monster.sourceUrl,guard:danger});
+        candidates.push({id:monster.name+':'+size+':'+role,name:monster.name,size,cost,role,score,breakdown,stats:monster.stats,traits:active,affinity:family?familyAffinity:roleTarget?affinity:0,affinityNames,actions:act,knownResistance:!!known,resistances:values,physical,skills:build.map(f=>({name:f.name,sourceUrl:f.sourceUrl,points:f.points,moves:f.moves})),sourceUrl:monster.sourceUrl,guard:danger});
       }
     }
-    return {candidates,eligibleCount:eligible.length,excludedCount:monsters.length-eligible.length,target,config};
+    return {candidates,eligibleCount:eligible.length,excludedCount:monsters.length-eligible.length,target,config,familyProfile};
   }
   function evaluate(members,config){
     const specialist=members.reduce((s,m)=>s+m.score*m.cost,0)/members.reduce((s,m)=>s+m.cost,0);

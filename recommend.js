@@ -1,3 +1,12 @@
+const COUNTER_FAMILIES={"slime":["スライム","スライムたたき"],"dragon":["ドラゴン","ドラゴン斬り"],"nature":["自然","しぜん斬り"],"beast":["魔獣","けもの斬り"],"material":["物質","だいせつだん"],"demon":["悪魔","あくま斬り"],"zombie":["ゾンビ","ゾンビ斬り"],"question":["???",""]};
+function counterFamilyKey(value){return String(value||'').normalize('NFKC').replace(/\s/g,'').replace(/系$/,'').toLowerCase();}
+function counterMoves(skill,family){
+ const [label,move]=family;
+ return (skill.abilities||[]).filter(a=>{
+ const n=a.name||'',d=a.description||ABILITY_DETAILS[n]?.description||'';
+ return (move&&n===move&&!!d&&/ダメージ|攻撃/.test(d))||(label!=='???'&&d.includes(label+'系')&&/ダメージ|攻撃/.test(d)&&/大き|特に有効|特効|倍|大ダメージ|威力.*上/.test(d)&&!/耐性|受ける/.test(d));
+ }).map(a=>a.name);
+}
 // Classic scripts share the existing global scope; see DEVELOPING.md for load order.
 const REC_CONFIG={
   fire:{
@@ -924,7 +933,23 @@ window.openPlanFor=function(name){
   scrollTo({top:0,behavior:'smooth'});
 };
 
+function renderFamilyCounter3(family){
+ const skills=SKILL_DB.skills.map(s=>({name:s.name,moves:counterMoves(s,family)})).filter(s=>s.moves.length);
+ const [label]=family,formation=recommendFormation.value||'SSSS',strategy=recommendStrategy.value||'stable';
+ const used=new Set(),members=[];
+ const pick=(size,role)=>{
+  const list=DB.monsters.filter(m=>!used.has(m.name)).map(m=>({m,score:role==='attack'?statBlend(m,{attack:.7,agility:.2,hp:.1})+recTraitNames(m,size).filter(n=>/会心率アップ|バイキルト|回行動/.test(n)).length*.12:role==='heal'?recHealerScore(m,size).score:recTankScore(m,size).score})).sort((a,b)=>b.score-a.score);
+  if(list.length){const m=list[0].m;used.add(m.name);members.push({m,size,role});}
+ };
+ statusEl.textContent='対'+label+'系';
+ if(!skills.length){results.innerHTML='<section class="card"><h2>対'+esc(label)+'系</h2><p>登録スキルに系統特効を確認できません。未確認の相性を推定して編成することはありません。</p></section>';return;}
+ const sizes={SSSS:['S','S','S','S'],LSS:['L','S','S'],LL:['L','L']}[formation]||['S','S','S','S'];
+ sizes.forEach((size,i)=>pick(size,i===0?'attack':i===sizes.length-1?'heal':strategy==='stable'&&i===sizes.length-2?'tank':'attack'));
+ results.innerHTML='<section class="card"><h2>対'+esc(label)+'系 おすすめ編成</h2><p>登録済みの系統特効技と攻撃力を中心に選出。回復・耐久を補完します。スキル継承が必要な場合があります。相手の個別耐性や勝率は未評価です。</p><p>有効な技・習得スキル：'+skills.map(s=>recSkillHtml(s.name)+'（'+esc(s.moves.join('、'))+'）').join(' ／ ')+'</p></section>'+members.map(({m,size,role})=>'<section class="card"><h3>'+monsterButton(m.name)+' · '+size+' · '+({attack:'系統対策攻撃',heal:'回復',tank:'耐久'}[role])+'</h3><p>推奨スキル：'+(role==='attack'?[skills[0].name,'攻撃力アップ4','HPアップ4']:role==='heal'?['超回復SP','MPアップ4','すばやさアップ4']:['騎士道','HPアップ4','守備力アップ4']).map(recSkillHtml).join(' ／ ')+'</p></section>').join('');
+}
 function renderRecommendations(){
+ const family=COUNTER_FAMILIES[recommendTarget.value.replace(/^family-/,'')];
+ if(recommendTarget.value.startsWith('family-')&&family)return renderFamilyCounter3(family);
   const cfg=REC_CONFIG[
     recommendTarget.value
   ]||REC_CONFIG.fire;
