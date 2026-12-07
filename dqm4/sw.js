@@ -1,5 +1,5 @@
-const CACHE='dqm4-v43';
-const CORE=['./','./index.html','./style.css?v=42','./common.js?v=37','./maps.js?v=37','./monsters.js?v=37','./skills.js?v=37','./optimizer.js?v=38','./recommend.js?v=38','./storage.js?v=37','./plan.js?v=43','./breeding.js?v=37','./app.js?v=37','./data.json?v=37','./skills.json?v=37','./recommendations.json?v=37','./details.json?v=37','./recipe_conditions.json?v=37','./manifest.webmanifest','./icon-192.png','./icon-512.png'];
+const CACHE='dqm4-v44';
+const CORE=['./','./index.html','./style.css?v=42','./common.js?v=37','./maps.js?v=37','./monsters.js?v=37','./skills.js?v=37','./optimizer.js?v=38','./recommend.js?v=38','./storage.js?v=37','./plan.js?v=43','./breeding.js?v=44','./app.js?v=37','./data.json?v=37','./skills.json?v=37','./recommendations.json?v=37','./details.json?v=37','./recipe_conditions.json?v=37','./manifest.webmanifest','./icon-192.png','./icon-512.png'];
 self.addEventListener('install',event=>{
   event.waitUntil(caches.open(CACHE).then(cache=>cache.addAll(CORE)).then(()=>self.skipWaiting()));
 });
