@@ -1725,3 +1725,8 @@ footer{
 .plan-tree .plan-fold-toggle{display:inline-grid;place-items:center;flex:0 0 30px;width:30px;height:30px;min-height:30px;max-width:30px;margin:0;padding:0;border:0;background:transparent;color:inherit;font-size:18px;line-height:1;cursor:pointer;touch-action:manipulation}
 .plan-tree .plan-children[hidden]{display:none!important}
 .plan-tree .plan-fold-toggle:focus-visible{outline:3px solid #eaad42;outline-offset:2px}
+
+/* Keep acquisition status directly below the monster name. */
+.plan-tree .plan-name-stack{display:flex;flex-direction:column;align-items:flex-start;gap:3px;min-width:0;max-width:100%}
+.plan-tree .plan-name-stack .plan-name{max-width:100%;text-align:left}
+.plan-tree .plan-name-stack .acquired-badge{align-self:flex-start;white-space:nowrap;margin:0}

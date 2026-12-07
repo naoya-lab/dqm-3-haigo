@@ -362,6 +362,7 @@ function planNodeHtml(node,depth=0){
           )'
         >
 
+        <div class="plan-name-stack">
         <button
           class="plan-name"
           onclick='jumpMonster(
@@ -371,6 +372,8 @@ function planNodeHtml(node,depth=0){
         >
           ${esc(node.name)}
         </button>
+        ${acquiredMonsters.has(node.name) ? '<span class="mini-badge acquired-badge">✓ 入手済み</span>' : ''}
+        </div>
 
         ${
           node.monster?.rank
@@ -382,7 +385,6 @@ function planNodeHtml(node,depth=0){
             : ''
         }
 
-        ${acquiredMonsters.has(node.name) ? '<span class="mini-badge acquired-badge">✓ 入手済み</span>' : ''}
         ${manualChecked && !autoChecked ? '<span class="mini-badge manual-check-badge">✓ 作成済み</span>' : ''}
         ${autoChecked ? `
           <span class="mini-badge auto-rank-badge">
