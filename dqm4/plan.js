@@ -526,15 +526,7 @@ function materialRanksHtml(summary){
   return `<section class="card material-rank-summary"><h2>ランク別の必要素材</h2>
     ${fixed.length?`<h3>モンスターが決まっている素材</h3><div class="material-rank-badges">${fixed.map(([rank,count])=>`<span class="badge">${esc(rank)}ランク ×${count}体</span>`).join('')}</div>`:''}
     ${groups.length?`<h3>系統から選ぶ素材のランク条件</h3><div class="material-rank-badges">${Object.values(conditional).map(item=>`<span class="badge">${esc(item.rank)}ランク${esc(item.qualifier)}：${item.min===item.max?'最低'+item.min+'体':item.min+'〜'+item.max+'体（準備済み側による）'}</span>`).join('')}</div>
-      <p class="small">以下は系統素材${summary.generic}体の内訳です。素材総数に追加する数ではありません。どちらの系統を指定ランクにするかは選べます。</p>
-      <div class="material-rank-groups">${groups.map(group=>{
-        const names=group.parents.map(esc).join(' ＋ ');
-        const remaining=group.pending.map(esc).join(' ＋ ');
-        const known=group.rank?`${esc(group.rank)}ランク${esc(group.qualifier)}`:'';
-        return `<div class="material-rank-group"><strong>${names}</strong><div>${esc(group.condition)} / ${group.count}組${group.satisfied?' ✓ 選択ランクで条件を満たしています':''}</div>
-          ${group.satisfied?'<div>残りの親に指定ランクを追加する必要はありません。</div>':group.pending.length===2?`<div>必要素材：合計${group.count*2}体${known?'。その中に'+known+'の親を最低'+group.count+'体（各組に1体）含めます。':'。親ランク条件は未確認です。'}</div>`:`<div>残り：${remaining} ×${group.count}体。${known?'準備済みの親が条件を満たせば、残りの親に'+known+'は不要です。満たさなければ残りの親に必要です。':'親ランク条件は未確認です。'}</div>`}
-        </div>`;
-      }).join('')}</div>`:''}
+      <p class="small">系統素材${summary.generic}体の内訳です。素材総数に追加する数ではありません。</p>`:''}
     ${plus.length?`<h3>＋値条件がある配合</h3><p class="small">各配合で生まれる子の＋値を確認してください。以下は素材総数に追加する数ではありません。</p>${plus.map(item=>`<div class="material-rank-group recipe-plus-condition"><strong>${esc(item.name)}：配合後＋${item.minimum}以上 ×${item.count}回</strong><div>${item.parents.map(esc).join(' ＋ ')}</div></div>`).join('')}`:''}
     ${summary.unknown?`<p class="small">ランク未確認の固有素材：${summary.unknown}体</p>`:''}
     ${summary.generic&&!groups.length&&!plus.length?`<p class="small">系統素材${summary.generic}体のランク条件は未確認です。</p>`:''}
