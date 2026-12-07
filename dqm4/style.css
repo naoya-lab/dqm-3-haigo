@@ -1834,3 +1834,8 @@ h2,.plan-title{font-size:17px;line-height:1.5;margin:0 0 14px;color:#173c50}.car
 .breeding-panel>summary.breed-panel-toggle{font-size:1.1rem;font-weight:700;padding:12px 0;color:#173c50;min-height:48px}.breed-panel-hint{display:inline-block;margin-left:12px;font-size:14px;font-weight:400;color:#405b6b}.breed-panel-body{padding-top:4px}.breeding-panel:not([open]){padding-top:8px;padding-bottom:8px}
 
 .result-pages{display:flex;gap:10px;align-items:center;justify-content:center;flex-wrap:wrap;margin:16px 0}.result-pages button{min-height:44px;padding:8px 14px}.result-pages button:disabled{opacity:.45}
+
+/* Independent branch folding control, separate from completion checkboxes. */
+.plan-tree .plan-fold-toggle{display:block;width:max-content;max-width:100%;margin:7px 0 4px;padding:9px 12px;min-height:44px;border:1px solid #527496;border-radius:8px;background:#eaf2fb;color:#173c60;font-size:14px;font-weight:700;text-align:left;white-space:normal;cursor:pointer}
+.plan-tree .plan-fold-toggle[aria-expanded=false]{background:#245a86;color:#fff;border-color:#245a86}
+.plan-tree .plan-fold-toggle:focus-visible{outline:3px solid #eaad42;outline-offset:2px}

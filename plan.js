@@ -259,7 +259,27 @@ function shortEgg(monster){
   );
 }
 
+// View-only folding: never changes checked, routes, saved plans or material counts.
+const planFoldedBranches=new Set();
+function planFoldKey(node){return JSON.stringify([node.key,node.name,node.routeIndex??0]);}
+window.togglePlanBranch=function(button){
+  const key=button.dataset.foldKey;
+  if(planFoldedBranches.has(key))planFoldedBranches.delete(key);
+  else planFoldedBranches.add(key);
+  const top=button.getBoundingClientRect().top;
+  const tree=document.querySelector('.plan-tree');
+  const left=tree?.scrollLeft||0;
+  renderPlan();
+  const next=[...document.querySelectorAll('.plan-fold-toggle')].find(b=>b.dataset.foldKey===key);
+  const nextTree=document.querySelector('.plan-tree');
+  if(nextTree)nextTree.scrollLeft=left;
+  if(next){
+    scrollTo({top:window.scrollY+next.getBoundingClientRect().top-top,behavior:'auto'});
+    next.focus({preventScroll:true});
+  }
+};
 function planNodeHtml(node,depth=0){
+  const folded=planFoldedBranches.has(planFoldKey(node));
   const manualChecked=
     Boolean(
       planState.checked[
@@ -394,6 +414,7 @@ function planNodeHtml(node,depth=0){
           : ''
       }
 
+      ${!checked&&node.children.length?'<button type="button" class="plan-fold-toggle" data-fold-key="'+esc(planFoldKey(node))+'" aria-expanded="'+String(!folded)+'" aria-label="'+esc(node.name)+'の配合枝を'+(folded?'展開':'収納')+'" onclick="togglePlanBranch(this)">'+(folded?'▶ 配合枝を開く':'▼ 配合枝をしまう')+'（親 '+node.children.length+'体）</button>':''}
       ${routeSelect}
 
       ${
@@ -410,6 +431,7 @@ function planNodeHtml(node,depth=0){
     ${
       (
         !checked
+        && !folded
         &&
         node.children.length
       )
@@ -837,7 +859,7 @@ function renderSavedPlans(){
 }
 
 function visiblePlanDepth(node,depth=0){
-  if(!node.children?.length){
+  if(!node.children?.length||planFoldedBranches.has(planFoldKey(node))||planState.checked[node.key]||(node.monster&&shouldStopAtMinRank(node.monster))){
     return depth;
   }
 
@@ -990,6 +1012,7 @@ function renderPlan(){
       </h2>
 
       <p class="plan-legend">✓ 入手済みは所持の目印です。素材の除外は「作成済み」チェック、または最低ランク自動チェックで決まります。</p>
+      <p class="plan-legend">「配合枝をしまう」は表示だけを折り畳みます。作成済みチェックや必要素材数には影響しません。</p>
       <div
         class="plan-tree"
         aria-label="配合系統図。深い階層は横にスクロールできます"
