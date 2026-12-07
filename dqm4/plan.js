@@ -163,21 +163,17 @@ function shortEgg(monster){
 // View-only folding: never changes checked, routes, saved plans or material counts.
 const planFoldedBranches=new Set();
 function planFoldKey(node){return JSON.stringify([node.key,node.name,node.routeIndex??0]);}
+// Fold only this DOM subtree; do not rebuild the plan or recalculate materials.
 window.togglePlanBranch=function(button){
-  const key=button.dataset.foldKey;
-  if(planFoldedBranches.has(key))planFoldedBranches.delete(key);
-  else planFoldedBranches.add(key);
-  const top=button.getBoundingClientRect().top;
-  const tree=document.querySelector('.plan-tree');
-  const left=tree?.scrollLeft||0;
-  renderPlan();
-  const next=[...document.querySelectorAll('.plan-fold-toggle')].find(b=>b.dataset.foldKey===key);
-  const nextTree=document.querySelector('.plan-tree');
-  if(nextTree)nextTree.scrollLeft=left;
-  if(next){
-    scrollTo({top:window.scrollY+next.getBoundingClientRect().top-top,behavior:'auto'});
-    next.focus({preventScroll:true});
-  }
+  const branch=button.closest('.plan-branch');
+  const children=branch?.querySelector(':scope > .plan-children');
+  if(!children)return;
+  const key=button.dataset.foldKey,folded=!children.hidden;
+  if(folded)planFoldedBranches.add(key);else planFoldedBranches.delete(key);
+  children.hidden=folded;
+  button.textContent=folded?'🔽':'🔼';
+  button.setAttribute('aria-expanded',String(!folded));
+  button.setAttribute('aria-label',button.dataset.foldName+'の配合枝を'+(folded?'展開':'収納'));
 };
 function planNodeHtml(node,depth=0){
   const folded=planFoldedBranches.has(planFoldKey(node));
@@ -252,6 +248,7 @@ function planNodeHtml(node,depth=0){
       style="--depth:${indent}"
     >
       <div class="plan-node-head">
+        ${!checked&&node.children.length?'<button type="button" class="plan-fold-toggle" data-fold-key="'+esc(planFoldKey(node))+'" data-fold-name="'+esc(node.name)+'" aria-expanded="'+String(!folded)+'" aria-label="'+esc(node.name)+'の配合枝を'+(folded?'展開':'収納')+'" onclick="togglePlanBranch(this)">'+(folded?'🔽':'🔼')+'</button>':''}
         <input
           type="checkbox"
           class="plan-check"
@@ -317,7 +314,7 @@ function planNodeHtml(node,depth=0){
           : ''
       }
 
-      ${!checked&&node.children.length?'<button type="button" class="plan-fold-toggle" data-fold-key="'+esc(planFoldKey(node))+'" aria-expanded="'+String(!folded)+'" aria-label="'+esc(node.name)+'の配合枝を'+(folded?'展開':'収納')+'" onclick="togglePlanBranch(this)">'+(folded?'▶ 配合枝を開く':'▼ 配合枝をしまう')+'（親 '+node.children.length+'体）</button>':''}
+
       ${routeSelect}
       ${node.recipe?recipeRankConditionHtml(node.recipe):''}
       ${node.recipe?.note?`<div class="plan-location">条件：${esc(node.recipe.note)}</div>`:''}
@@ -336,11 +333,10 @@ function planNodeHtml(node,depth=0){
     ${
       (
         !checked
-        && !folded
         &&
         node.children.length
       )
-        ? '<div class="plan-children">'+node.children
+        ? '<div class="plan-children"'+(folded?' hidden':'')+'>'+node.children
             .map(
               child=>
                 planNodeHtml(
@@ -946,7 +942,7 @@ function renderPlan(){
       </h2>
 
       <p class="plan-legend">入手済みは図鑑の記録です。作成済みと最低ランク自動チェックは素材集計に反映します。</p>
-      <p class="plan-legend">「配合枝をしまう」は表示だけを折り畳みます。作成済みチェックや必要素材数には影響しません。</p>
+      <p class="plan-legend">🔼／🔽は表示だけを開閉します。作成済みチェックや必要素材数には影響しません。</p>
       <div
         class="plan-tree"
         aria-label="配合系統図。深い階層は横にスクロールできます"
@@ -1058,7 +1054,7 @@ function preserveAutoRankChecks(){
 
 
 function visiblePlanDepth(node,depth=0){
-  if(!node.children?.length||planFoldedBranches.has(planFoldKey(node))||planState.checked[node.key]||(node.monster&&shouldStopAtMinRank(node.monster))){
+  if(!node.children?.length||planState.checked[node.key]||(node.monster&&shouldStopAtMinRank(node.monster))){
     return depth;
   }
 

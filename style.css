@@ -1722,6 +1722,6 @@ footer{
 }
 
 /* Independent branch folding control, separate from completion checkboxes. */
-.plan-tree .plan-fold-toggle{display:block;width:max-content;max-width:100%;margin:7px 0 4px;padding:9px 12px;min-height:44px;border:1px solid #527496;border-radius:8px;background:#eaf2fb;color:#173c60;font-size:14px;font-weight:700;text-align:left;white-space:normal;cursor:pointer}
-.plan-tree .plan-fold-toggle[aria-expanded=false]{background:#245a86;color:#fff;border-color:#245a86}
+.plan-tree .plan-fold-toggle{display:inline-grid;place-items:center;flex:0 0 30px;width:30px;height:30px;min-height:30px;max-width:30px;margin:0;padding:0;border:0;background:transparent;color:inherit;font-size:18px;line-height:1;cursor:pointer;touch-action:manipulation}
+.plan-tree .plan-children[hidden]{display:none!important}
 .plan-tree .plan-fold-toggle:focus-visible{outline:3px solid #eaad42;outline-offset:2px}

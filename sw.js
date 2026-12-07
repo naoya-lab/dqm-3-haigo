@@ -1,16 +1,16 @@
-const C='dqm3-v54';
+const C='dqm3-v55';
 
 const CORE=[
   './',
   './index.html',
-  './style.css?v=54',
+  './style.css?v=55',
   './app.js?v=52',
   './common.js?v=52',
   './monsters.js?v=52',
   './skills.js?v=52',
   './recommend.js?v=53',
   './storage.js?v=52',
-  './plan.js?v=54',
+  './plan.js?v=55',
 
   './data.json?v=52',
   './skills.json?v=52','./ability_details.json?v=52','./trait_details.json?v=52','./monster_recommendations.json?v=52',
