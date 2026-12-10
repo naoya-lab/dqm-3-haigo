@@ -1844,3 +1844,5 @@ h2,.plan-title{font-size:17px;line-height:1.5;margin:0 0 14px;color:#173c50}.car
 .plan-tree .plan-name-stack{display:flex;flex-direction:column;align-items:flex-start;gap:3px;min-width:0;max-width:100%}
 .plan-tree .plan-name-stack .plan-name{max-width:100%;text-align:left}
 .plan-tree .plan-name-stack .acquired-badge{align-self:flex-start;white-space:nowrap;margin:0}
+
+.plan-tree-navigation{padding:12px;background:#edf7f8;border-radius:10px;margin-bottom:12px}.plan-tree-navigation button,.plan-next-layer{min-height:44px;padding:8px 12px;margin:4px}.plan-tree-navigation button:disabled{opacity:.45}.plan-tree-navigation p{margin:8px 0}.plan-next-layer{white-space:normal;max-width:260px}

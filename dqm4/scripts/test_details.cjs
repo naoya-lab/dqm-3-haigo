@@ -19,7 +19,7 @@ assert(context.traitRows(slime.traits.S).includes(details.traits['電撃のコ�
 assert(context.traitRows([{name:'unknown',level:null}]).includes('習得Lv未確認'));
 const sw=fs.readFileSync(path.join(root,'sw.js'),'utf8');
 assert(sw.includes("'./details.json?v=37'"));
-assert(sw.includes("CACHE='dqm4-v44'"));
+assert(sw.includes("CACHE='dqm4-v45'"));
 const app=fs.readFileSync(path.join(root,'app.js'),'utf8');
 context.detailData=details;
 context.DB={monsters:[{name:'スライム',traits:{S:[{name:'電撃のコツ',level:null},{name:'別の特性',level:null}],L:[]}}]};
@@ -31,7 +31,7 @@ console.log('PASS descriptions, SP, trait levels by size, unknown values, escapi
 (async()=>{
   const listeners={},cached=new Map();
   const cache={addAll:async urls=>{for(const url of urls){const local=url.split('?')[0].replace(/^\.\//,'')||'index.html';cached.set(new URL(url,'https://example.test/dqm4/').href,fs.readFileSync(path.join(root,local),'utf8'));}},match:async request=>cached.get(typeof request==='string'?new URL(request,'https://example.test/dqm4/').href:request.url),put:async()=>{}};
-  const swContext={URL,caches:{open:async()=>cache,keys:async()=>['dqm3-v52','dqm4-v8','dqm4-v44'],delete:async key=>assert.equal(key,'dqm4-v8')},self:{addEventListener:(name,fn)=>listeners[name]=fn,skipWaiting:async()=>{},clients:{claim:async()=>{}},location:{origin:'https://example.test'},registration:{scope:'https://example.test/dqm4/'}},fetch:async()=>{throw Error('offline');}};
+  const swContext={URL,caches:{open:async()=>cache,keys:async()=>['dqm3-v52','dqm4-v8','dqm4-v45'],delete:async key=>assert.equal(key,'dqm4-v8')},self:{addEventListener:(name,fn)=>listeners[name]=fn,skipWaiting:async()=>{},clients:{claim:async()=>{}},location:{origin:'https://example.test'},registration:{scope:'https://example.test/dqm4/'}},fetch:async()=>{throw Error('offline');}};
   vm.runInNewContext(sw,swContext);
   let done;listeners.install({waitUntil:p=>done=p});await done;
   listeners.activate({waitUntil:p=>done=p});await done;
