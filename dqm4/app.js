@@ -416,7 +416,7 @@ Promise.all(['data.json','skills.json','recommendations.json','details.json','re
     if(option&&!DB.monsters.some(m=>Number(m.stats?.[key])>0)){option.disabled=true;option.textContent=label+'（数値未登録）';}
   }
   monsterOptions.innerHTML=DB.monsters.map(m=>`<option value="${esc(m.name)}"></option>`).join('');
-  updateTabs();render();
+  restorePlanView();updateTabs();render();
 })
 .catch(error=>{
   console.error(error);

@@ -294,7 +294,7 @@ function planNodeHtml(node,depth=0,maxDepth=Infinity){
         <div class="plan-name-stack">
         <button
           class="plan-name"
-          onclick='jumpMonster(
+          onclick='openMonsterDetails(
             ${JSON.stringify(node.name)}
           )'
           ${!node.monster?'disabled':''}
@@ -451,9 +451,7 @@ function remainingHtml(stats,rankSummary=null){
       return `
         <div class="material-row">
           <div>
-            <strong>
-              ${esc(name)}
-            </strong>
+            ${materialDetailButton(name)}
 
             <span class="material-count">
               \u00d7${count}
@@ -622,7 +620,7 @@ function materialAggregateRows(items){
     return `
       <div class="material-row material-total-row">
         <div class="material-total-head">
-          <strong>${esc(name)}</strong>
+          ${materialDetailButton(name)}
           <span class="material-count">×${count}</span>
         </div>
 
@@ -1156,7 +1154,7 @@ function savedMaterialChecklistHtml(){
       const ranks=node.children.map(child=>saved.materialRanks?.[child.key]||child.defaultMaterialRank||child.monster?.rank||'');
       const satisfied=required&&ranks.some(value=>value&&(required[2]==='以上'?PLAN_RANK_ORDER[value]>=PLAN_RANK_ORDER[required[1]]:required[2]==='以下'?PLAN_RANK_ORDER[value]<=PLAN_RANK_ORDER[required[1]]:value===required[1]));
       const assessment=required?(satisfied?' ✓ 選択ランクで条件達成':ranks.every(Boolean)?' ⚠ 選択ランクでは条件を満たしません':' ／ 親のランク条件を確認してください'):'';
-      return `<div id="${esc(materialProgressRowId(index,node.key))}" class="material-progress-row" style="margin-left:${Math.min(depth,5)*12}px"><label><input type="checkbox" ${checked||auto?'checked':''} ${auto?'disabled':''} onchange='toggleSavedMaterial(${index},${JSON.stringify(node.key)},${JSON.stringify(node.name)},this.checked)'> ${esc(node.name)}${node.monster?.rank?'（'+esc(node.monster.rank)+'）':''} ${planFamilyBadgeHtml(node)} ${checked?'✓ 入手・作成済み':''}</label> ${select}${condition&&!checked&&!auto?`<div class="small">${node.recipe?.plusAfterMin?'子の＋値条件':'親の条件'}：${esc(condition)}${esc(assessment)}</div>`:''}</div>`+(!checked&&!auto?node.children.map(child=>row(child,depth+1)).join(''):'');
+      return `<div id="${esc(materialProgressRowId(index,node.key))}" class="material-progress-row" style="margin-left:${Math.min(depth,5)*12}px"><label><input type="checkbox" ${checked||auto?'checked':''} ${auto?'disabled':''} onchange='toggleSavedMaterial(${index},${JSON.stringify(node.key)},${JSON.stringify(node.name)},this.checked)'> ${esc(node.name)}${node.monster?.rank?'（'+esc(node.monster.rank)+'）':''} ${planFamilyBadgeHtml(node)} ${checked?'✓ 入手・作成済み':''}</label> ${node.monster?materialDetailButton(node.name):''} ${select}${condition&&!checked&&!auto?`<div class="small">${node.recipe?.plusAfterMin?'子の＋値条件':'親の条件'}：${esc(condition)}${esc(assessment)}</div>`:''}</div>`+(!checked&&!auto?node.children.map(child=>row(child,depth+1)).join(''):'');
     }
     html+=`<details class="material-progress-route" open><summary>${esc(saved.target)}</summary>${row(root)}</details>`;
   });}finally{planState=original;}
