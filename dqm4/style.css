@@ -1846,3 +1846,33 @@ h2,.plan-title{font-size:17px;line-height:1.5;margin:0 0 14px;color:#173c50}.car
 .plan-tree .plan-name-stack .acquired-badge{align-self:flex-start;white-space:nowrap;margin:0}
 
 .plan-tree-navigation{padding:12px;background:#edf7f8;border-radius:10px;margin-bottom:12px}.plan-tree-navigation button,.plan-next-layer{min-height:44px;padding:8px 12px;margin:4px}.plan-tree-navigation button:disabled{opacity:.45}.plan-tree-navigation p{margin:8px 0}.plan-next-layer{white-space:normal;max-width:260px}
+
+/* v46: illustrated expedition journal. Solid reading surfaces, no web fonts. */
+:root{--accent:#146b67;--border:#d9cfb9;background:#f1eddf;color:#253e46}
+body{background:linear-gradient(135deg,#f7f3e8,#e7eee7);color:#253e46}
+header{background:#153c4a;border-bottom:3px solid #c5a667;box-shadow:0 3px 12px #193c4920}
+header nav{color:#d2dcd6}header nav a,header nav a:visited{color:#f0d895}
+h1{font-weight:800;letter-spacing:.05em}.headrow h1::before{content:'✦';color:#eccb7d;margin-right:9px}
+#net{background:#294f58;border:1px solid #718f8d;color:#f0f5e9}
+.adventure-intro{position:relative;min-height:166px;isolation:isolate;overflow:hidden;border:1px solid #3c6970;border-radius:16px;margin-bottom:20px;padding:24px;color:#fff9e9;background:#204f5b url('./adventure-landscape.svg') center/cover no-repeat;box-shadow:0 5px 16px #244e5120}
+.adventure-intro::before{content:'';position:absolute;inset:0;z-index:-1;background:linear-gradient(90deg,#123c4af0 0%,#123c4ad9 35%,transparent 68%)}
+.adventure-intro .journal-kicker{font-size:11px;color:#f3d998;font-weight:700;letter-spacing:.16em;margin:0 0 8px}.adventure-intro h2{color:#fff8e3;font-size:24px;line-height:1.45;margin:0 0 8px;font-weight:800}.adventure-intro p{font-size:13px;color:#d9e8df;margin:0;max-width:350px}
+main{max-width:1000px;padding-top:20px}
+.tabs .tab{background:#244f5a;border:1px solid #638289;color:#ecf0e6;border-radius:12px;box-shadow:none;transition:background .12s}
+.tabs .tab.active{background:#f6e7b9;color:#29414a;border-color:#d7b76c;box-shadow:inset 0 -3px #c49d48}
+#monsterTab::before{content:'◈';display:block;color:inherit;font-size:18px;line-height:1.3}#skillTab::before{content:'✧';display:block;font-size:18px;line-height:1.3}#planTab::before{content:'⚒';display:block;font-size:18px;line-height:1.3}#recommendTab::before{content:'⚑';display:block;font-size:18px;line-height:1.3}
+.card{background:#fffdf7;border:1px solid #d9cfb9;border-radius:14px;box-shadow:0 3px 10px #4b4b3010}
+.name a,.plan-tree .plan-name,h2,.plan-title,.skillname{color:#254f57}.card h3{color:#365e61}.small,.plan-legend{color:#526765}
+.monster-card-header{padding-bottom:4px}.collapse-button{border:1px solid #d3c8a9;background:#f4ecd7;color:#45605e;border-radius:9px}
+.badge,.mini-badge{border-radius:6px;background:#eaf0e7;color:#355a52}.plan-family-badge{background:#eaf1ea;border-color:#c1d2c4;color:#345c51}
+.mainbutton,.save-plan-button,.plan-next-layer{background:#176b64;color:#fffaf0;border:1px solid #11574f;border-radius:9px;box-shadow:inset 0 1px #ffffff25}
+.plan-subtabs{background:#10323f;border:1px solid #52717a}.plan-subtab.active{background:#f4e5b9;color:#314b50}
+.plan-tree-navigation{background:#edf2e9;border:1px solid #ccd6c4;border-left:4px solid #ab945b}.plan-tree .plan-node{background:#fffdf7;border-color:#d8cfba}.plan-tree .plan-node.is-manual-checked{background:#e8f2e5}.plan-tree .plan-node.is-auto-checked{background:#edf0f2}
+.plan-children{border-color:#bdab7f}.plan-tree .plan-name{font-weight:750}.progressbar{background:#e8e1cf}.progressbar-inner{background:#388579}
+.breed-slot{background:#f6f5ed;border-color:#c9cbb4}.breed-slot legend{color:#36594f}.breed-table th{background:#edf0e3}.breed-table td{background:#fffdf8}
+.breed-family-guide,.breed-personality-guide{padding:4px 12px;margin:10px 0;background:#f7f3e6;border:1px solid #ded3b8;border-radius:10px}
+.skill-search-tags .badge{background:#e3eee4}.skillroute{background:#f3f4e8;border-color:#c9d5bd}.optimizer-options,.optimizer-method,.recommend-notice{background:#edf2e9;color:#294c48;border:1px solid #cbd7c5}
+.preparation-note{background:#f8f4e7;border:1px solid #ded4ba;color:#5c604b;border-left:3px solid #b79b60}.data-settings{background:#fffdf7}.result-pages button{border:1px solid #c4b68e;background:#fffaf0;color:#36564e;border-radius:8px}.result-pages span{font-size:13px;font-weight:600;color:#49605b}
+button:focus-visible,select:focus-visible,input:focus-visible,summary:focus-visible{outline:3px solid #a97220;outline-offset:3px}footer{color:#5c7169}
+@media(max-width:600px){.adventure-intro{min-height:145px;padding:18px;background-position:57% center}.adventure-intro h2{font-size:21px}.adventure-intro p{max-width:205px;font-size:12px}.adventure-intro::before{background:linear-gradient(90deg,#123c4af0,#123c4ac9 42%,transparent 82%)}.tabs{background:#153c4a;border-top:2px solid #bba16d;padding-top:7px}.tabs .tab{font-size:12px;min-height:57px}.tabs .tab::before{font-size:17px}main{padding:16px 12px}.headrow h1{font-size:20px}}
+@media(prefers-reduced-motion:reduce){.tabs .tab{transition:none}}
