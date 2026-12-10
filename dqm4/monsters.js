@@ -292,7 +292,32 @@ function monsterStatsHtml(monster){
   `;
 }
 
-function monsterRecommendationHtml(){return '<div class="small">DQM4のおすすめスキルは確認待ちです。</div>'; }
+let monsterBuildCache=null;
+function monsterRecommendationHtml(m){return '<div class="small" data-monster-build="'+esc(m.name)+'">詳細を開くと候補を計算します。</div>';}
+function populateMonsterBuild(panel){
+ if(!panel||panel.dataset.ready)return;
+ const m=DB.monsters.find(x=>x.name===panel.dataset.monsterBuild);if(!m)return;
+ try{
+ if(!monsterBuildCache){
+  monsterBuildCache=new Map();
+  const result=DQM4Optimizer.prepare({monsters:DB.monsters,skills:SKILL_DB.skills,abilities:ABILITY_DETAILS,traits:TRAIT_DETAILS,config:{level:100,maxRank:'X'}});
+  for(const c of result.candidates){if(!monsterBuildCache.has(c.name))monsterBuildCache.set(c.name,[]);monsterBuildCache.get(c.name).push(c);}
+ }
+ const rows=monsterBuildCache.get(m.name)||[];
+ const roles={attack:'攻撃',heal:'回復',tank:'壁役',control:'妨害・補助'};
+ const curated=(RECOMMEND_DB.teams||[]).flatMap(t=>t.members.filter(x=>x.name===m.name&&x.skills?.length).map(x=>({x,t})));
+ const known=new Set(SKILL_DB.skills.filter(s=>s.abilities?.length).map(s=>s.name));
+ let html=curated.map(({x,t})=>'<div class="route"><strong>攻略記事の編成例：'+esc(x.role)+'（'+esc(x.size)+'）</strong><div>'+x.skills.filter(n=>known.has(n)).map(skillButton).join(' ／ ')+'</div>'+sourceLink(t.sourceUrl)+'</div>').join('');
+ for(const size of ['S','L']){
+  const best=rows.filter(c=>c.size===size).sort((a,b)=>b.score-a.score).slice(0,2);
+  if(!best.length)continue;
+  html+='<div class="route"><strong>'+size+'サイズ・能力と特性から計算</strong>'+best.map(c=>'<p>'+esc(roles[c.role])+'：'+(c.role==='attack'?(c.physical?'物理寄り':'呪文寄り'):'役割適性')+'<br>'+c.skills.map(s=>skillButton(s.name)).join(' ／ ')+'</p>').join('')+'</div>';
+ }
+ if(!rows.length)html+='<p>能力値未確認のため個別計算は保留。確認済み所持スキル：'+(m.talents||[]).filter(t=>known.has(t.name)).map(t=>skillButton(t.name)).join(' ／ ')+'</p>';
+ panel.innerHTML=html+'<p class="small">自動候補はLv100までの登録能力・特性・スキル効果に基づく参考案。対戦勝率・入手可能性・最適構成の保証ではありません。 '+sourceLink('https://gamewith.jp/monsters4/589619')+' '+sourceLink('https://game8.jp/dqm4/850256')+'</p>';
+ panel.dataset.ready='1';
+ }catch(e){console.error(e);panel.textContent='候補の計算に失敗しました。再度詳細を開いてください。';}
+}
 
 const RESISTANCE_COLUMNS=[
   ['🔥 火','💧 水','🌪️ 風','⛰️ 地','💥 爆発','❄️ 氷結','⚡ 電撃','☀️ 光','🌑 闇'],
@@ -464,6 +489,7 @@ window.toggleMonsterCard=function(id,button){
 
   const willOpen=body.hidden;
   body.hidden=!willOpen;
+  if(willOpen)populateMonsterBuild(body.querySelector('[data-monster-build]'));
 
   button.textContent=
     willOpen
