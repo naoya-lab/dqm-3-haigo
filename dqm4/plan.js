@@ -175,7 +175,35 @@ window.togglePlanBranch=function(button){
   button.setAttribute('aria-expanded',String(!folded));
   button.setAttribute('aria-label',button.dataset.foldName+'の配合枝を'+(folded?'展開':'収納'));
 };
-function planNodeHtml(node,depth=0){
+// Navigation is display-only. Stable node keys continue to identify checks/routes.
+const planTreePages=new Map();
+function planTreePage(root){
+  const history=planTreePages.get(planState.target)||[];
+  let node=root;const valid=[];
+  for(const entry of history){
+    const find=n=>n.key===entry.key&&n.name===entry.name?n:(planState.checked[n.key]?null:n.children.map(find).find(Boolean));
+    const next=find(node);
+    if(!next||next===node)break;
+    valid.push(entry);node=next;
+  }
+  planTreePages.set(planState.target,valid);
+  return {node,history:valid};
+}
+window.openPlanTreePage=function(key,name){
+  const history=planTreePages.get(planState.target)||[];
+  history.push({key,name});planTreePages.set(planState.target,history);
+  renderPlan();document.querySelector('.plan-tree-navigation')?.scrollIntoView({block:'start'});
+};
+window.backPlanTreePage=function(first=false){
+  const history=planTreePages.get(planState.target)||[];
+  if(first)history.length=0;else history.pop();
+  planTreePages.set(planState.target,history);renderPlan();
+  document.querySelector('.plan-tree-navigation')?.scrollIntoView({block:'start'});
+};
+function planTreeNavigationHtml(page){
+  return `<nav class="plan-tree-navigation" aria-label="配合ツリーのページ"><button type="button" onclick="backPlanTreePage()" ${page.history.length?'':'disabled'}>前の層へ</button><button type="button" onclick="backPlanTreePage(true)" ${page.history.length?'':'disabled'}>最初に戻る</button><p>表示中：${esc(page.node.name)} ／ ${page.history.length+1}枚目</p><p class="small">1枚に3世代ずつ表示します。続きを見たい枝の「次の層へ」を押してください。</p>${page.history.length?`<p class="small">経路：${[planState.target,...page.history.map(x=>x.name)].map(esc).join(' → ')}</p>`:''}</nav>`;
+}
+function planNodeHtml(node,depth=0,maxDepth=Infinity){
   const folded=planFoldedBranches.has(planFoldKey(node));
   const manualChecked=
     Boolean(
@@ -338,12 +366,13 @@ function planNodeHtml(node,depth=0){
         &&
         node.children.length
       )
-        ? '<div class="plan-children"'+(folded?' hidden':'')+'>'+node.children
+        ? depth>=maxDepth ? `<div class="plan-children" ${folded?'hidden':''}><button type="button" class="plan-next-layer" onclick='openPlanTreePage(${JSON.stringify(node.key)},${JSON.stringify(node.name)})'>${esc(node.name)}の次の層へ →</button></div>` : '<div class="plan-children"'+(folded?' hidden':'')+'>'+node.children
             .map(
               child=>
                 planNodeHtml(
                   child,
-                  depth+1
+                  depth+1,
+                  maxDepth
                 )
             )
             .join('')+'</div>'
@@ -856,8 +885,8 @@ function renderPlan(){
   const root=
     buildPlanNode(target);
 
-  const treeDepth=
-    visiblePlanDepth(root);
+  const treePage=planTreePage(root);
+  const treeDepth=Math.min(2,visiblePlanDepth(treePage.node));
 
   const stats={
     total:0,
@@ -937,6 +966,7 @@ function renderPlan(){
 
       <p class="plan-legend">入手済みは図鑑の記録です。作成済みと最低ランク自動チェックは素材集計に反映します。</p>
       <p class="plan-legend">🔼／🔽は表示だけを開閉します。作成済みチェックや必要素材数には影響しません。</p>
+      ${planTreeNavigationHtml(treePage)}
       <div
         class="plan-tree"
         aria-label="配合系統図。深い階層は横にスクロールできます"
@@ -945,7 +975,7 @@ function renderPlan(){
           class="plan-tree-canvas"
           style="--tree-depth:${treeDepth}"
         >
-          ${planNodeHtml(root)}
+          ${planNodeHtml(treePage.node,0,2)}
         </div>
       </div>
     </section>
