@@ -435,7 +435,7 @@ Promise.all(['data.json','skills.json','recommendations.json','details.json','re
 if('serviceWorker' in navigator){
   navigator.serviceWorker
     .register(
-      './sw.js?v=50'
+      './sw.js?v=51'
     )
     .catch(error=>
       console.warn(

@@ -391,6 +391,7 @@ function skillCard(name){
       ${abilityTable(skill)}
       ${POSTGAME_PROOFS[name]?`<h2>証での入手方法</h2><div class="route"><strong>${esc(POSTGAME_PROOFS[name].proof)}</strong><p>クリア後・愁嘆の魔巣 ${esc(POSTGAME_PROOFS[name].floor)} ${esc(POSTGAME_PROOFS[name].boss)} の報酬候補。弱点：${esc(POSTGAME_PROOFS[name].weak)}。別マップ移動で再戦可能。</p>${sourceLink(POSTGAME_GUIDE.sourceUrl)}</div>`:""}
 
+      ${typeof accessorySkillHtml==="function"?accessorySkillHtml(name):""}
       <h2>このスキルの作り方・進化条件</h2>
       ${
         recipes.length
@@ -455,11 +456,12 @@ function renderSkills(resetPage=true){
   if(resetPage)resultPage=0;
   const get=id=>document.getElementById(id);
   const scope=get('skillSearchScope')?.value||'all',tag=get('skillSearchTag')?.value||'all',updated=get('skillUpdatedOnly')?.checked||false;
-  const found=searchSkillRecords(q.value,scope,tag,updated);
+  const found=scope==="accessory"?[]:searchSkillRecords(q.value,scope,tag,updated);
   statusEl.textContent=`スキル検索：${found.length}件 / 全${allSkillNames().length}件`;
   const summary=SKILL_DB.contentsSummary;
   const info=`<p class="small">習得表の確認日：${esc(SKILL_DB.contentsCheckedAt||SKILL_DB.checkedAt||'未確認')}${summary?' · 個別確認 '+summary.verified+'件':''}。複数語は空白で区切って絞り込めます。</p>`;
-  results.innerHTML=(found.length?renderResultPage(found,row=>`<div class="skill-search-result"><p class="skill-search-tags">${row.tags.map(t=>`<span class="badge">${esc(t)}</span>`).join(' ')}</p>${skillCard(row.name)}</div>`,info):info+'<div class="empty">該当するスキルがありません。キーワードを減らすか、検索対象・分類の条件を戻してください。</div>');
+  const accessory=typeof accessorySearchHtml==="function"?accessorySearchHtml(q.value,scope):"";
+  results.innerHTML=accessory+(scope==="accessory"?"":(found.length?renderResultPage(found,row=>`<div class="skill-search-result"><p class="skill-search-tags">${row.tags.map(t=>`<span class="badge">${esc(t)}</span>`).join(' ')}</p>${skillCard(row.name)}</div>`,info):info+'<div class="empty">該当するスキルがありません。キーワードを減らすか、検索対象・分類の条件を戻してください。</div>'));
 }
 window.setSkillQuickSearch=function(value){q.value=value;skillSearchValue=value;renderSkills();};
 window.resetSkillSearch=function(){q.value='';skillSearchValue='';document.getElementById('skillSearchScope').value='all';document.getElementById('skillSearchTag').value='all';document.getElementById('skillUpdatedOnly').checked=false;renderSkills();};
