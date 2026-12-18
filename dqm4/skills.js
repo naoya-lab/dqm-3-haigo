@@ -1,3 +1,4 @@
+const POSTGAME_PROOFS={"超回復SP":{"boss":"ジャミ","floor":"1階","proof":"超回復の証","weak":"なし"},"衝撃ガードSP":{"boss":"ジャミ","floor":"1階","proof":"衝撃ガードの証","weak":"なし"},"けんごうSP":{"boss":"ゴンズ","floor":"4階","proof":"けんごうの証","weak":"氷結"},"爆風ガードSP":{"boss":"ゴンズ","floor":"4階","proof":"爆風ガードの証","weak":"氷結"},"闇の爆炎SP":{"boss":"ゲマ","floor":"7階","proof":"闇の爆炎の証","weak":"電撃・幻惑"},"流氷ガードSP":{"boss":"ゲマ","floor":"7階","proof":"流氷ガードの証","weak":"電撃・幻惑"},"聖なる吹雪SP":{"boss":"イブール","floor":"9階","proof":"聖なる吹雪の証","weak":"水・地"},"白黒ガードSP":{"boss":"イブール","floor":"9階","proof":"白黒ガードの証","weak":"水・地"},"グランドブレスSP":{"boss":"ミルドラース","floor":"13階","proof":"グランドブレスの証","weak":"水"},"溶岩ガードSP":{"boss":"ミルドラース","floor":"13階","proof":"溶岩ガードの証","weak":"水"},"グランスペルSP":{"boss":"エスターク","floor":"頂上","proof":"グランスペルの証","weak":"爆発"},"稲妻ガードSP":{"boss":"エスターク","floor":"頂上","proof":"稲妻ガードの証","weak":"爆発"}};
 function allSkillNames(){
   const names=new Set();
 
@@ -389,6 +390,7 @@ function skillCard(name){
       ${skill?.dataStatus==='evolutionConditionsOnly'?'<p class="small">進化条件を先行登録しています。習得特技・効果の詳細は確認待ちです。</p>':''}
       <h2>覚える特技・効果</h2><div class="small">技・効果は必要SPで習得します。特性の習得Lvはモンスター詳細に表示します。</div>
       ${abilityTable(skill)}
+      ${POSTGAME_PROOFS[name]?`<h2>証での入手方法</h2><div class="route"><strong>${esc(POSTGAME_PROOFS[name].proof)}</strong><p>クリア後・愁嘆の魔巣 ${esc(POSTGAME_PROOFS[name].floor)} ${esc(POSTGAME_PROOFS[name].boss)} の報酬候補。弱点：${esc(POSTGAME_PROOFS[name].weak)}。別マップ移動で再戦可能。</p>${sourceLink("https://gamewith.jp/monsters4/591734")}</div>`:""}
 
       <h2>このスキルの作り方・進化条件</h2>
       ${
