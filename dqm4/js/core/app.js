@@ -382,6 +382,7 @@ addEventListener(
 );
 
 updateNet();
+renderPostgameGuide();
 loadPlanState();
 loadSavedPlans();
 loadAcquiredMonsters();
@@ -434,7 +435,7 @@ Promise.all(['data.json','skills.json','recommendations.json','details.json','re
 if('serviceWorker' in navigator){
   navigator.serviceWorker
     .register(
-      './sw.js?v=37'
+      './sw.js?v=50'
     )
     .catch(error=>
       console.warn(

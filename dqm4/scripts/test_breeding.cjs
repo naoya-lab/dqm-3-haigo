@@ -1,7 +1,7 @@
 const fs=require('node:fs'),vm=require('node:vm'),assert=require('node:assert/strict'),path=require('node:path');
 const root=path.resolve(__dirname,'..'),elements={},values=new Map();
 const c={console,window:{},document:{getElementById:id=>elements[id]||(elements[id]={addEventListener(){}}),addEventListener(){}},localStorage:{getItem:k=>values.get(k)??null,setItem:(k,v)=>values.set(k,v),removeItem:k=>values.delete(k)},scrollTo(){},updateTabs(){},setTimeout,Date};vm.createContext(c);
-for(const f of ['common.js','storage.js','breeding.js','plan.js'])vm.runInContext(fs.readFileSync(path.join(root,f),'utf8'),c);
+for(const f of ['js/core/common.js','js/core/storage.js','js/breeding/breeding.js','js/breeding/plan.js'])vm.runInContext(fs.readFileSync(path.join(root,f),'utf8'),c);
 c.data=JSON.parse(fs.readFileSync(path.join(root,'data.json')));vm.runInContext('DB=data',c);
 const plain=x=>JSON.parse(JSON.stringify(x));
 // Worked public example: slime/nature parents and four distinct agility families.

@@ -1,5 +1,5 @@
-const CACHE='dqm4-v49';
-const CORE=['./usability.js?v=47','./adventure-landscape.svg','./','./index.html','./style.css?v=47','./common.js?v=37','./maps.js?v=37','./monsters.js?v=48','./skills.js?v=49','./optimizer.js?v=38','./recommend.js?v=38','./storage.js?v=37','./plan.js?v=47','./breeding.js?v=44','./app.js?v=47','./data.json?v=37','./skills.json?v=37','./recommendations.json?v=37','./details.json?v=37','./recipe_conditions.json?v=37','./manifest.webmanifest','./icon-192.png','./icon-512.png'];
+const CACHE='dqm4-v50';
+const CORE=['./guide/postgame-data.js?v=50','./guide/postgame-view.js?v=50','./js/core/usability.js?v=50','./adventure-landscape.svg','./','./index.html','./style.css?v=47','./js/core/common.js?v=50','./js/monsters/maps.js?v=50','./js/monsters/monsters.js?v=50','./js/skills/skills.js?v=50','./js/recommendations/optimizer.js?v=50','./js/recommendations/recommend.js?v=50','./js/core/storage.js?v=50','./js/breeding/plan.js?v=50','./js/breeding/breeding.js?v=50','./js/core/app.js?v=50','./data.json?v=37','./skills.json?v=37','./recommendations.json?v=37','./details.json?v=37','./recipe_conditions.json?v=37','./manifest.webmanifest','./icon-192.png','./icon-512.png'];
 self.addEventListener('install',event=>{
   event.waitUntil(caches.open(CACHE).then(cache=>cache.addAll(CORE)).then(()=>self.skipWaiting()));
 });

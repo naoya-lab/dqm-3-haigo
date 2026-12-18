@@ -1,7 +1,7 @@
 const fs=require('node:fs'),vm=require('node:vm'),path=require('node:path'),assert=require('node:assert/strict');
 const root=path.resolve(__dirname,'..'),elements={};
 const c={URL,window:{},document:{getElementById:id=>elements[id]||(elements[id]={})}};vm.createContext(c);
-for(const f of ['common.js','monsters.js','skills.js'])vm.runInContext(fs.readFileSync(path.join(root,f),'utf8'),c);
+for(const f of ['js/core/common.js','js/monsters/monsters.js','guide/postgame-data.js','js/skills/skills.js'])vm.runInContext(fs.readFileSync(path.join(root,f),'utf8'),c);
 const skills=JSON.parse(fs.readFileSync(path.join(root,'skills.json'))),monsters=JSON.parse(fs.readFileSync(path.join(root,'data.json'))),rules=JSON.parse(fs.readFileSync(path.join(root,'skill_evolutions.json')));
 c.skills=skills;c.monsters=monsters;vm.runInContext('SKILL_DB=skills;DB=monsters',c);
 assert.equal(rules.routes.length,68);

@@ -2,7 +2,7 @@ const fs=require('node:fs'),vm=require('node:vm'),path=require('node:path'),asse
 const root=path.resolve(__dirname,'..');
 const DB=JSON.parse(fs.readFileSync(path.join(root,'data.json')));
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
-const context={DB,window:{},URL,esc};vm.createContext(context);vm.runInContext(fs.readFileSync(path.join(root,'maps.js'),'utf8'),context);
+const context={DB,window:{},URL,esc};vm.createContext(context);vm.runInContext(fs.readFileSync(path.join(root,'js/monsters/maps.js'),'utf8'),context);
 const p=context.parseHabitat({name:'カレキ地方-カラット荒野(昼夜/強敵)\n※体験版ではスカウト不可'});
 assert.equal(p.area,'カラット荒野');assert.equal(p.condition,'昼夜/強敵');assert(p.note.includes('スカウト不可'));
 assert(context.habitatMatchesTime(p,'day')&&context.habitatMatchesTime(p,'night'));
@@ -32,8 +32,8 @@ let rendered=0;const canvas={style:{}};const panel={dataset:{},querySelector:()=
 for(let i=0;i<10;i++)context.window.zoomHabitat(button,1);assert.equal(canvas.style.width,'200%');
 for(let i=0;i<10;i++)context.window.zoomHabitat(button,-1);assert.equal(canvas.style.width,'100%');
 context.window.zoomHabitat(button,1);context.window.zoomHabitat(button,0);assert.equal(canvas.style.width,'100%');
-assert(fs.readFileSync(path.join(root,'sw.js'),'utf8').includes("'./maps.js?v=37'"));
-assert(fs.readFileSync(path.join(root,'index.html'),'utf8').indexOf('maps.js?v=37')<fs.readFileSync(path.join(root,'index.html'),'utf8').indexOf('monsters.js?v=37'));
+assert(fs.readFileSync(path.join(root,'sw.js'),'utf8').includes("'./js/monsters/maps.js?v=50'"));
+assert(fs.readFileSync(path.join(root,'index.html'),'utf8').indexOf('js/monsters/maps.js?v=50')<fs.readFileSync(path.join(root,'index.html'),'utf8').indexOf('js/monsters/monsters.js?v=50'));
 console.log('PASS area parsing, condition preservation, day/night residents, unknown map links, escaping, zoom bounds, script order and offline manifest');
 
 assert(!display.includes('<select'));

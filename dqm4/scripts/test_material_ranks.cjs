@@ -2,8 +2,8 @@ const fs=require('node:fs'),vm=require('node:vm'),path=require('node:path'),asse
 const root=path.resolve(__dirname,'..'),elements={};
 const context={window:{},document:{getElementById:id=>elements[id]||(elements[id]={})},planState:{target:'デビルアーマー',routes:{},checked:{},minRankEnabled:false,minRank:'D'},savedPlans:[],clonePlanState:x=>JSON.parse(JSON.stringify(x)),updatePlanSavedTabLabel:()=>{},MAX_SAVED_PLANS:16};
 vm.createContext(context);
-vm.runInContext(fs.readFileSync(path.join(root,'common.js'),'utf8'),context);
-vm.runInContext(fs.readFileSync(path.join(root,'plan.js'),'utf8'),context);
+vm.runInContext(fs.readFileSync(path.join(root,'js/core/common.js'),'utf8'),context);
+vm.runInContext(fs.readFileSync(path.join(root,'js/breeding/plan.js'),'utf8'),context);
 const data=JSON.parse(fs.readFileSync(path.join(root,'data.json'))),conditions=JSON.parse(fs.readFileSync(path.join(root,'recipe_conditions.json')));
 context.database=data;vm.runInContext('DB=database',context);context.applyRecipeRankConditions(data,conditions);
 function summary(){const out=context.createMaterialRankSummary();context.collectMaterialRanks(context.buildPlanNode(context.planState.target),out);return out;}
@@ -84,7 +84,7 @@ context.savedPlans[0].materialRanks['G自動テスト::0.1']='E';assert(context.
 context.savedPlans=[{target:'デビルアーマー',routes:{},checked:{}}];assert(context.savedMaterialChecklistHtml().includes('親のランクを選んでください'));
 console.log('PASS automatic G defaults, explicit override, exact-G validation, no false acquisition or saved-data mutation, higher-rank conditions unchanged');
 // Partial planning search, kana normalization, and half-width input.
-vm.runInContext(fs.readFileSync(path.join(root,"monsters.js"),"utf8"),context);
+vm.runInContext(fs.readFileSync(path.join(root,"js/monsters/monsters.js"),"utf8"),context);
 assert.equal(context.norm('ｽﾗｲﾑ'),context.norm('すらいむ'));assert.equal(context.norm('メタル'),context.norm('めたる'));
 assert(context.planSearchCandidates('らいむ').some(m=>m.name==='スライム'));
 assert(context.planSearchCandidates('ｽﾗｲﾑ').some(m=>m.name==='スライム'));

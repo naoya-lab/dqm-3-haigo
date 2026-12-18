@@ -1,7 +1,7 @@
 const fs=require('node:fs'),vm=require('node:vm'),assert=require('node:assert/strict'),path=require('node:path');
 const root=path.resolve(__dirname,'..'),elements={};
 const c={window:{},document:{getElementById:id=>elements[id]||(elements[id]={})},planState:{target:'キラーマシン2',routes:{},checked:{},minRankEnabled:false,minRank:'D'},savedPlans:[],clonePlanState:x=>JSON.parse(JSON.stringify(x))};vm.createContext(c);
-for(const f of ['common.js','plan.js','monsters.js'])vm.runInContext(fs.readFileSync(path.join(root,f),'utf8'),c);
+for(const f of ['js/core/common.js','js/breeding/plan.js','js/monsters/monsters.js'])vm.runInContext(fs.readFileSync(path.join(root,f),'utf8'),c);
 const data=JSON.parse(fs.readFileSync(path.join(root,'data.json'))),conditions=JSON.parse(fs.readFileSync(path.join(root,'recipe_conditions.json')));
 c.database=data;vm.runInContext('DB=database',c);c.applyRecipeRankConditions(data,conditions);
 const specs=[['もりもりスライム','スライム',3],['ジャンボドラキー','ドラキー',2],['もりもりベス','スライムベス',5],['ドラゴン','ドラゴンキッズ',5],['キラーマシン2','キラーマシン',20]];

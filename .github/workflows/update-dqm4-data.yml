@@ -4,7 +4,7 @@ on:
   workflow_dispatch:
   push:
     paths:
-      - 'dqm4/scripts/**'
+      - 'dqm4/scripts/*.py'
       - '.github/workflows/update-dqm4-data.yml'
 
 permissions:
@@ -31,7 +31,8 @@ jobs:
           python dqm4/scripts/enrich_details.py
           python dqm4/scripts/update_recipe_conditions.py
           python dqm4/scripts/build_data.py
-          node --check dqm4/app.js
+          find dqm4/js dqm4/guide -name '*.js' -exec node --check {} \;
+          node dqm4/scripts/test_layout.cjs
           node dqm4/scripts/test_skill_search.cjs
           node dqm4/scripts/test_breeding.cjs
           python dqm4/scripts/test_skill_contents.py

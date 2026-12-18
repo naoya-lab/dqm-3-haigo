@@ -2,7 +2,7 @@ const fs=require('node:fs'),vm=require('node:vm'),assert=require('node:assert/st
 const root=path.resolve(__dirname,'..');const read=f=>JSON.parse(fs.readFileSync(path.join(root,f)));
 const db=read('recommendations.json'),monsters=new Set(read('data.json').monsters.map(x=>x.name)),skills=new Set(read('skills.json').skills.map(x=>x.name));
 const esc=x=>String(x).replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('"','&quot;');
-const ctx={RECOMMEND_DB:db,recommendTarget:{value:'all'},recommendStrategy:{value:'all'},recommendFormation:{value:'all'},statusEl:{},results:{},esc,monsterButton:esc,skillButton:esc,sourceLink:url=>'<a href="'+esc(url)+'">出典</a>'};vm.createContext(ctx);vm.runInContext(fs.readFileSync(path.join(root,'recommend.js'),'utf8'),ctx);
+const ctx={RECOMMEND_DB:db,recommendTarget:{value:'all'},recommendStrategy:{value:'all'},recommendFormation:{value:'all'},statusEl:{},results:{},esc,monsterButton:esc,skillButton:esc,sourceLink:url=>'<a href="'+esc(url)+'">出典</a>'};vm.createContext(ctx);vm.runInContext(fs.readFileSync(path.join(root,'js/recommendations/recommend.js'),'utf8'),ctx);
 assert.equal(db.game,'DQM4');assert.equal(new Set(db.teams.map(t=>t.id)).size,db.teams.length);
 for(const t of db.teams){
  assert(t.sourceUrl.startsWith('https://'));assert(t.checkedAt&&t.sizeBasis);

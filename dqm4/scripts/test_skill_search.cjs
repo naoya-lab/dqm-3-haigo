@@ -1,5 +1,5 @@
 const fs=require('node:fs'),vm=require('node:vm'),assert=require('node:assert/strict'),path=require('node:path');const root=path.resolve(__dirname,'..'),rd=n=>JSON.parse(fs.readFileSync(path.join(root,n))),elements={};
-const c={URL,window:{},document:{getElementById:id=>elements[id]||(elements[id]={})}};vm.createContext(c);for(const f of ['common.js','monsters.js','skills.js'])vm.runInContext(fs.readFileSync(path.join(root,f),'utf8'),c);
+const c={URL,window:{},document:{getElementById:id=>elements[id]||(elements[id]={})}};vm.createContext(c);for(const f of ['js/core/common.js','js/monsters/monsters.js','guide/postgame-data.js','js/skills/skills.js'])vm.runInContext(fs.readFileSync(path.join(root,f),'utf8'),c);
 c.skills=rd('skills.json');c.monsters=rd('data.json');c.details=rd('details.json');vm.runInContext('SKILL_DB=skills;DB=monsters;ABILITY_DETAILS=details.abilities;TRAIT_DETAILS=details.traits;',c);
 assert.equal(c.searchSkillRecords('すらふぉーす','name')[0].name,'スラフォース');
 assert.equal(c.searchSkillRecords('ｽﾗﾌｫｰｽ','name')[0].name,'スラフォース');

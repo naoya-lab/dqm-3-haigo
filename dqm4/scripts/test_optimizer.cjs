@@ -1,6 +1,6 @@
 const fs=require('node:fs'),vm=require('node:vm'),assert=require('node:assert/strict'),path=require('node:path');
 const root=path.resolve(__dirname,'..'),rd=n=>JSON.parse(fs.readFileSync(path.join(root,n)));
-const context={};vm.createContext(context);vm.runInContext(fs.readFileSync(path.join(root,'optimizer.js'),'utf8')+'\nthis.engine=DQM4Optimizer',context);const engine=context.engine;
+const context={};vm.createContext(context);vm.runInContext(fs.readFileSync(path.join(root,'js/recommendations/optimizer.js'),'utf8')+'\nthis.engine=DQM4Optimizer',context);const engine=context.engine;
 const db=rd('data.json'),details=rd('details.json');db.monsters.forEach(m=>{const d=details.monsters[m.name];m.resistances=d?.resistances;m.traits=d?.traits||m.traits;});
 const base={monsters:db.monsters,skills:rd('skills.json').skills,abilities:details.abilities,traits:details.traits};
 const config={target:'fire',strategy:'stable',formation:'all',level:100,maxRank:'X'};
@@ -24,7 +24,7 @@ console.log('PASS optimizer: all 19 themes, sizes, owned/rank/Lv limits, four sl
 // A quick tab switch before fetch completion must not cache an empty solution.
 const fields={optimizerRank:{value:'X'},optimizerLevel:{value:'100'},optimizerDanger:{value:''},optimizerOwned:{checked:false}};
 Object.assign(context,{DB:{monsters:[]},SKILL_DB:{skills:[]},ABILITY_DETAILS:base.abilities,TRAIT_DETAILS:base.traits,acquiredMonsters:new Set(),document:{getElementById:id=>fields[id]},recommendTarget:{value:'all'},recommendStrategy:{value:'all'},recommendFormation:{value:'all'},statusEl:{},results:{},esc:x=>String(x),monsterButton:x=>x,skillButton:x=>x,sourceLink:()=>'',traitDetail:()=>null});
-vm.runInContext(fs.readFileSync(path.join(root,'recommend.js'),'utf8'),context);
+vm.runInContext(fs.readFileSync(path.join(root,'js/recommendations/recommend.js'),'utf8'),context);
 context.renderOptimizer();assert(context.statusEl.textContent.includes('読み込み中'));
 context.DB={monsters:base.monsters};context.SKILL_DB={skills:base.skills};context.renderOptimizer();assert(context.statusEl.textContent.includes('3案'));
 context.DB={monsters:base.monsters.filter(m=>m.rank==='G')};context.renderOptimizer();assert(context.statusEl.textContent.includes('候補'+context.DB.monsters.length+'体'));

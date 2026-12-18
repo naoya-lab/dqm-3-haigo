@@ -1,6 +1,6 @@
 const fs=require('node:fs'),vm=require('node:vm'),assert=require('node:assert/strict'),path=require('node:path');
 const root=path.resolve(__dirname,'..');
-const ctx={window:{},esc:s=>String(s).replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('"','&quot;')};vm.createContext(ctx);vm.runInContext(fs.readFileSync(path.join(root,'monsters.js'),'utf8'),ctx);
+const ctx={window:{},esc:s=>String(s).replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('"','&quot;')};vm.createContext(ctx);vm.runInContext(fs.readFileSync(path.join(root,'js/monsters/monsters.js'),'utf8'),ctx);
 const details=JSON.parse(fs.readFileSync(path.join(root,'details.json')));
 let count=0;
 for(const [name,m]of Object.entries(details.monsters)){

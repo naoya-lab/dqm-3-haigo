@@ -1,8 +1,8 @@
 const fs=require('node:fs'),vm=require('node:vm'),assert=require('node:assert/strict'),path=require('node:path');
 const root=path.resolve(__dirname,'..');
 const context={window:{},document:{getElementById:()=>({})}};vm.createContext(context);
-vm.runInContext(fs.readFileSync(path.join(root,'common.js'),'utf8'),context);
-vm.runInContext(fs.readFileSync(path.join(root,'monsters.js'),'utf8'),context);
+vm.runInContext(fs.readFileSync(path.join(root,'js/core/common.js'),'utf8'),context);
+vm.runInContext(fs.readFileSync(path.join(root,'js/monsters/monsters.js'),'utf8'),context);
 const data=JSON.parse(fs.readFileSync(path.join(root,'data.json'))),conditions=JSON.parse(fs.readFileSync(path.join(root,'recipe_conditions.json')));
 const original=JSON.stringify(data.monsters.map(m=>[m.id,m.recipes.map(r=>[r.parents,r.note])]));
 context.applyRecipeRankConditions(data,conditions);
@@ -23,5 +23,5 @@ const fixture={monsters:[{name:'結果',recipes:[{parents:['悪魔系','物質�
 context.applyRecipeRankConditions(fixture,{recipes:[{result:'結果',parents:['物質系','悪魔系'],condition:'どちらかE以上'}]});
 assert.equal(fixture.monsters[0].recipes[0].rankCondition,'どちらかE以上');
 assert.equal(fixture.monsters[1].uses[0].rankCondition,'どちらかE以上');
-const plan=fs.readFileSync(path.join(root,'plan.js'),'utf8');assert(plan.includes('recipeRankConditionHtml(node.recipe)'));assert(plan.includes('recipeRankCondition(recipe)'));
+const plan=fs.readFileSync(path.join(root,'js/breeding/plan.js'),'utf8');assert(plan.includes('recipeRankConditionHtml(node.recipe)'));assert(plan.includes('recipeRankCondition(recipe)'));
 console.log('PASS '+count+' family recipes: verified ranks, exact/at-least distinctions, unknown conditions, reverse routes, plan labels and existing data preservation');

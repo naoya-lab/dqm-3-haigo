@@ -1,7 +1,7 @@
 const fs=require('node:fs'),vm=require('node:vm'),assert=require('node:assert/strict'),path=require('node:path');
 const root=path.resolve(__dirname,'..');
 const c={console,window:{},document:{getElementById:()=>({}),addEventListener(){}},localStorage:{getItem:()=>null},Date};vm.createContext(c);
-for(const f of ['common.js','plan.js','breeding.js'])vm.runInContext(fs.readFileSync(path.join(root,f),'utf8'),c);
+for(const f of ['js/core/common.js','js/breeding/plan.js','js/breeding/breeding.js'])vm.runInContext(fs.readFileSync(path.join(root,f),'utf8'),c);
 c.data=JSON.parse(fs.readFileSync(path.join(root,'data.json')));vm.runInContext("DB=data;planState={target:'ケイローン',routes:{},checked:{},materialRanks:{},minRankEnabled:false}",c);
 const count=n=>1+n.children.reduce((s,x)=>s+count(x),0);
 const full=c.buildPlanNode('ケイローン'),shallow=c.breedRouteRoot();
