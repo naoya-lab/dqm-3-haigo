@@ -1,4 +1,4 @@
-// 2026-12-18 checked. 魔力暴走率アップ大は資料間不一致につき保留。
+// 2026-12-18 checked. 魔力暴走率アップ大はGameWithとhyperWikiで照合。
 const ACCESSORY_RECIPES=[
   {
     "name": "ときどきバイキルト",
@@ -2161,9 +2161,10 @@ const ACCESSORY_RECIPES=[
     ]
   }
 ];
+ACCESSORY_RECIPES.push({name:'魔力暴走率アップ大',gold:5000,materials:[{name:'まほうの樹木',count:6},{name:'ふしぎな海草',count:10},{name:'こうもりのはね',count:10}]});
 const ACCESSORY_SOURCE='https://hyperwiki.jp/dqm4/equip/';
 function accessoryNorm(v){return String(v||'').normalize('NFKC').toLowerCase().replace(/眠り/g,'ねむり').replace(/混乱/g,'こんらん').replace(/毒/g,'どく').replace(/癒し/g,'癒やし').replace(/\s/g,'');}
 function accessoryMatches(q){const terms=String(q||'').trim().split(/\s+/).map(accessoryNorm);return ACCESSORY_RECIPES.filter(r=>terms.every(t=>accessoryNorm(r.name+' '+r.materials.map(m=>m.name).join(' ')).includes(t)));}
 function accessoryRecipeHtml(r){return '<div class="route"><strong>'+esc(r.name)+'</strong><div class="small">アクセサリー強化1回：'+r.gold.toLocaleString('ja-JP')+'G</div><table style="width:100%;text-align:left"><tbody>'+r.materials.map(m=>'<tr><td>'+esc(m.name)+'</td><td style="text-align:right">×'+m.count+'</td></tr>').join('')+'</tbody></table></div>';}
-function accessorySkillHtml(name){if(typeof ACCESSORY_RECIPES==='undefined')return '';const skill=findSkill(name);const names=[name,...(skill?.abilities||[]).map(a=>a.name)].map(accessoryNorm);const rows=ACCESSORY_RECIPES.filter(r=>names.includes(accessoryNorm(r.name)));return rows.length?'<h2>アクセサリーへの付与素材</h2><p class="small">スキルそのものではなく、対応する特性を装備に付与します。</p>'+rows.map(accessoryRecipeHtml).join('')+sourceLink(ACCESSORY_SOURCE):'';}
-function accessorySearchHtml(q,scope){if(scope!=='all'&&scope!=='accessory'&&scope!=='name'&&scope!=='ability')return '';if(!q.trim()&&scope!=='accessory')return '';const rows=accessoryMatches(q);return '<section class="card"><h2>アクセサリー付与素材（'+rows.length+'件）</h2><p class="small">カレキの町の強化屋。素材・必要Gは1回分。特性名・素材名で検索できます。</p>'+ (rows.length?rows.map(accessoryRecipeHtml).join(''):'<p>該当する確認済みレシピはありません。</p>')+'<p class="small">魔力暴走率アップ大は資料間に不一致があるため未登録。</p>'+sourceLink(ACCESSORY_SOURCE)+'</section>';}
+function accessorySkillHtml(name){if(typeof ACCESSORY_RECIPES==='undefined')return '';const skill=findSkill(name);const names=[name,...(skill?.abilities||[]).map(a=>a.name)].map(accessoryNorm);const rows=ACCESSORY_RECIPES.filter(r=>names.includes(accessoryNorm(r.name)));return rows.length?'<h2>アクセサリーへの付与素材</h2><p class="small">スキルそのものではなく、対応する特性を装備に付与します。</p>'+rows.map(accessoryRecipeHtml).join('')+sourceLink(ACCESSORY_SOURCE)+sourceLink('https://gamewith.jp/monsters4/563430'):'';}
+function accessorySearchHtml(q,scope){if(scope!=='all'&&scope!=='accessory'&&scope!=='name'&&scope!=='ability')return '';if(!q.trim()&&scope!=='accessory')return '';const rows=accessoryMatches(q);return '<section class="card"><h2>アクセサリー付与素材（'+rows.length+'件）</h2><p class="small">カレキの町の強化屋。素材・必要Gは1回分。特性名・素材名で検索できます。</p>'+ (rows.length?rows.map(accessoryRecipeHtml).join(''):'<p>該当する確認済みレシピはありません。</p>')+''+sourceLink(ACCESSORY_SOURCE)+'</section>';}
